@@ -49,9 +49,9 @@ Chamber of Commerce
 Tourist Development Council
 Property Appraiser
 School Board
-Sheriffs Office
+Sheriff's Office
 Tax Collector
-Supervisior of Elections
+Supervisor of Elections
 State Agencies
 MyFlorida.com
 Florida Department of Revenue
@@ -115,9 +115,9 @@ Chamber of Commerce
 Tourist Development Council
 Property Appraiser
 School Board
-Sheriffs Office
+Sheriff's Office
 Tax Collector
-Supervisior of Elections
+Supervisor of Elections
 State Agencies
 MyFlorida.com
 Florida Department of Revenue
@@ -212,7 +212,6 @@ Online Services
 Fee Calculators
 Pay Online
 Online Records
-Pay Online
 Physical Address
 (FedEx & UPS):
 214 NE Highway 351

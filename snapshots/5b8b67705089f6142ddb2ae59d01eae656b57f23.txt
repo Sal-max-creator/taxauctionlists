@@ -155,7 +155,7 @@ Tax Sales Flyer Conditions of Tax Sale Form
 Basic Property Description Bidder Advance Registration
 Stay Connected
 Get the latest monthly newsletter and important updates about the Tax Commissioner’s Office.
-LinkedIn
+Company
 This field is for validation purposes and should be left unchanged. Name (Required)
 First
 Last
@@ -193,3 +193,11 @@ South Office
 BACK TO TOP
 Search for:
 Search
+HOLIDAY SCHEDULE:
+All tax office locations will close at 12 PM on Wednesday, Dec. 23 and will reopen Monday, Dec. 28. Kiosk and online services are available daily, including weekends and holidays when offices are closed.
+TAX BILL NOTICE: The Nov. 16 deadline for county property taxes has passed. Property tax bills for City of Atlanta parcels located in DeKalb County were mailed Nov. 19, with a due date of Jan. 27.
+HERE TO SERVE:
+All Motor Vehicle Offices: 8am-4:30pm
+Central Property Tax Office: 8am-5pm
+Open Monday-Friday
+Phone: 404-298-4000

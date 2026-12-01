@@ -66,8 +66,6 @@ Closed Holidays
 Translate Language Translate Website
 powered by
 Upcoming Holiday Closure Schedule
-Thanksgiving (November 26, 2026)
-Day after Thanksgiving (November 27, 2026)
 Christmas Eve (December 24, 2026)
 Christmas (December 25, 2026)
 New Years Day (January 1, 2027)
@@ -76,3 +74,5 @@ Independence Day (July 5, 2027)
 Labor Day (September 6, 2027)
 Veteran&#039;s Day (November 11, 2027)
 Thanksgiving (November 25, 2027)
+Day after Thanksgiving (November 26, 2027)
+Christmas Eve (December 24, 2027)

@@ -183,13 +183,13 @@ Close
 View Details
 1215 E 32ND 1/2 ST
 HOUSTON TX 77022
-Precinct 1 / Type: SALE 3
-For Sale
+Precinct 1 / Type: Sale 3
+Cancelled
 Account#: 0561150000006
 Cause#: 202419987
 Adjudged Value: $ 112,000.00
 Minimum Bid: $ 8,563.30
-1215 E 32ND 1/2 ST, HOUSTON, TX 77022
+1215 E 32ND 1/2 ST HOUSTON TX 77022
 &times;
 Click here to open in Google Maps
 Precinct:
@@ -197,7 +197,7 @@ Precinct 1
 Sale#:
 3
 Type:
-SALE
+Sale
 Cause#:
 202419987
 Judgment:
@@ -213,7 +213,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Lot Six (6), In Block One (1), Of Airline Heights, A Subdivision In Harris County, Texas, According To The Map Or Plat Thereof, Recorded In Volume 6, Page 67 Of The Map Records Of Harris County, Texas.
 Close
@@ -471,7 +471,7 @@ View Details
 231 HAMBRICK RD.
 HOUSTON TX 77060
 Precinct 1 / Type: Sale 4
-For Sale
+Cancelled
 Account#: 0452020030049
 Cause#: 202489814
 Adjudged Value: $ 634,218.00
@@ -500,14 +500,14 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Close
 View Details
 13644 SH 249
 HOUSTON TX 77086
 Precinct 1 / Type: Sale 5
-For Sale
+Cancelled
 Account#: 1149730010012
 Cause#: 202489814
 Sold with Account#
@@ -532,14 +532,14 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Close
 View Details
 513 BUSCH ST.
 HOUSTON TX 77060
 Precinct 1 / Type: Sale 6
-For Sale
+Cancelled
 Account#: 0710550020110
 Cause#: 202536785
 Adjudged Value: $ 74,380.00
@@ -568,14 +568,14 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Close
 View Details
 0 DRUID ST.
 HOUSTON TX 77091
 Precinct 1 / Type: Sale 6
-For Sale
+Cancelled
 Account#: 0162660000089
 Cause#: 202590308
 Adjudged Value: $ 82,288.00
@@ -603,7 +603,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Close
 View Details
@@ -784,7 +784,7 @@ View Details
 915 SPENCER HWY
 SOUTH HOUSTON TX 77587
 Precinct 2 / Type: Sale 1
-For Sale
+Cancelled
 Account#: 0341840650015
 Cause#: 202152099
 Adjudged Value: $ 264,425.00
@@ -813,7 +813,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOTS 15 AND 16, IN BLOCK 365 OF SOUTH HOUSTON, AN ADDITION IN HARRIS COUNTY TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 2, PAGE 42 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -894,7 +894,7 @@ View Details
 1906 7TH ST
 GALENA PARK TX 77547
 Precinct 2 / Type: Sale 4
-For Sale
+Cancelled
 Account#: 0381130620022
 Cause#: 202546853
 Adjudged Value: $ 69,810.00
@@ -923,7 +923,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 4 IN BLOCK 62 OF CLINTON ANNEX NUMBER 1, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 5, PAGE 16 IN THEMAP RECORDS OF HARRIS COUNTY, TEXAS
 Close
@@ -931,7 +931,7 @@ View Details
 2510 5TH ST
 GALENA PARK TX 77547
 Precinct 2 / Type: Sale 5
-For Sale
+Cancelled
 Account#: 0771950030004
 Cause#: 202562112
 Adjudged Value: $ 106,751.00
@@ -960,7 +960,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FOUR (4) IN BLOCK THREE (3) OF REPLAT OF GALENA MANOR ADDITION, AN ADDITION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 36, PAGE 55 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -968,7 +968,7 @@ View Details
 9214 WOLCOTT PARK LN
 HOUSTON TX 77075
 Precinct 2 / Type: Sale 6
-For Sale
+Cancelled
 Account#: 1265460020013
 Cause#: 202572388
 Adjudged Value: $ 288,082.00
@@ -997,7 +997,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 ACCT. NO. 1265460020013: LOT 13 IN BLOCK 2 OF CLEARWOOD CROSSING, SECTION 3, A SUBDIVISION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN FILM CODE NO. 577219 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -1075,7 +1075,7 @@ View Details
 12106 TEANECK DRIVE
 HOUSTON TX 77089
 Precinct 2 / Type: EOS 2
-For Sale
+Cancelled
 Account#: 1051330000018
 Cause#: 202234721
 Sold with Account#
@@ -1100,7 +1100,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT EIGHTEEN (18) BLOCK TWENTY-SIX (26) OF SCARSDALE SECTION THREE (3) AN ADDITION IN HARRIS COUNTY TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 188 PAGE 78 OF THE MAP OR PLAT RECORDS OF HARRIS COUNTY, TEXAS; MORE COMMONLY KNOWN AS 12106 TEANECK DRIVE HOUSTON TEXAS 77089
 Close
@@ -1141,7 +1141,7 @@ View Details
 10038 KATHERINE CT.
 HOUSTON TX 77089
 Precinct 2 / Type: EOS 4
-For Sale
+Cancelled
 Account#: 1201520010014
 Cause#: 202602978
 Sold with Account#
@@ -1166,9 +1166,42 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FOURTEEN (14) IN BLOCK ONE (1) OF MEADOWS OF CLEAK CREEK SECTION ONE A SUBDIVISION IN HARRIS COUNTY TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNDER FILM CODE NO 420023 OF THE MAP RECORDS OF HARRIS COUNTY TEXAS
+Close
+View Details
+2505 11TH ST
+GALENA PARK TX 77547
+Precinct 2 / Type: EOS 5
+For Sale
+Account#: 0771950100009
+Cause#: 202579409
+Sold with Account#
+2505 11TH ST GALENA PARK TX 77547
+&times;
+Click here to open in Google Maps
+Precinct:
+Precinct 2
+Sale#:
+5
+Type:
+EOS
+Cause#:
+202579409
+Judgment:
+05/05/2026
+Tax Years in Judgement:
+yyyy - yyyy
+Sold with Account#
+HCAD Account:
+Click to open HCAD Page
+Tax Sale
+Property Information
+Click for Details
+For Sale
+Description
+LOT NINE (9), BLOCK TEN (10) REPLAT OF GALENA MANOR, A SUBDIVISION IN THE EZEKIEL THOMAS SURVEY, IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT RECORDED IN VOLUME 36 PAGES 55 AND 56, MAP RECORDS HARRIS COUNTY TEXAS
 Close
 View Details
 0 E ARCHER RD
@@ -1317,20 +1350,20 @@ Close
 View Details
 0 E MOUNT HOUSTON RD
 HOUSTON TX 77050
-Precinct 3 / Type: SALE 5
-For Sale
+Precinct 3 / Type: Sale 5
+Cancelled
 Account#: 0172080060052
 Cause#: 202437723
 Adjudged Value: $ 39,570.00
 Minimum Bid: $ 8,231.00
-0 E MOUNT HOUSTON RD, HOUSTON, TX 77050
+0 E MOUNT HOUSTON RD HOUSTON TX 77050
 &times;
 Precinct:
 Precinct 3
 Sale#:
 5
 Type:
-SALE
+Sale
 Cause#:
 202437723
 Judgment:
@@ -1346,7 +1379,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 A portion of Lot 12 in Block 6 of Houston Suburban Heights, a subdivision in Harris County, Texas, according to the map or plat thereof recorded in Volume 3, Page 10 in the Map Records of Harris County, Texas; this property is bounded as follows:
 a) On the North by a tract of land containing 4.698 acres, more or less, described in a deed recorded under Clerk's File No. 2012027466 in the Official Public Records of Real Property of Harris County, Texas;
@@ -1357,7 +1390,7 @@ View Details
 0 METHVIN RD
 CROSBY TX 77532
 Precinct 3 / Type: Sale 1
-For Sale
+Cancelled
 Account#: 0402170000131
 Cause#: 202049080
 Adjudged Value: $ 16,170.00
@@ -1385,7 +1418,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 TRACT 4C-1 BEING A 8,085 SQUARE FOOT TRACT OF LAND, MORE OR LESS, OUT OF TRACT 13, IN THE MEREDITH DUNCAN SURVEY ABSTRACT NO. 17, HARRIS COUNTY, TEXAS AND BEING MORE PARTICULARLY DESCRIBED IN A WARRANTY DEED RECORDED UNDER CLERK’S FILE NO. T680783 REAL PROPERTY RECORDS OF HARRIS COUNTY, TEXAS
 Close
@@ -1430,7 +1463,7 @@ View Details
 913 HOLBECH LN
 CHANNELVIEW TX 77530
 Precinct 3 / Type: Sale 3
-For Sale
+Cancelled
 Account#: 1148100010014
 Cause#: 202443453
 Adjudged Value: $ 148,369.00
@@ -1459,7 +1492,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FOURTEEN (14) IN BLOCK ONE (1) OF STERLING GREEN SOUTH, SECTION THREE (3) A PARTIAL REPLAT, A SUBDIVISION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 304, PAGE 119 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -1504,7 +1537,7 @@ View Details
 13826 COLD SPRING ST
 HUMBLE TX 77396
 Precinct 3 / Type: Sale 5
-For Sale
+Cancelled
 Account#: 0835580000034
 Cause#: 202519980
 Adjudged Value: $ 384,012.00
@@ -1533,7 +1566,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 34, BLOCK 6, HUMBLE ROAD PLACE, SECTION 2, HARRIS COUNTY, TEXAS MORE PARTICULARLY DESCRIBED IN AN INSTRUMENT FILED IN THE REAL PROPERTY RECORDS OF HARRIS COUNTY, TEXAS UNDER HARRIS COUNTY CLERK'S FILE NUMBER RP-2016-337679.
 Close
@@ -1541,7 +1574,7 @@ View Details
 0 COLD SPRING ST
 HUMBLE TX 77396
 Precinct 3 / Type: Sale 6
-For Sale
+Cancelled
 Account#: 0835580000035
 Cause#: 202519980
 Sold with Account# 0835580000035
@@ -1566,7 +1599,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 35, BLOCK 6, HUMBLE ROAD PLACE, SECTION 2, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF FILED IN VOLUME 47, PAGE 44 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -1574,7 +1607,7 @@ View Details
 15609 ELGIN ST
 CHANNELVIEW TX 77530
 Precinct 3 / Type: Sale 7
-For Sale
+Cancelled
 Account#: 0760590060007
 Cause#: 202528027
 Adjudged Value: $ 620,576.00
@@ -1603,7 +1636,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT SEVEN (7), IN BLOCK SIX (6) OF WEST ACRES, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 30, PAGE 43 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -1611,7 +1644,7 @@ View Details
 17118 ARGYLE RD
 HOUSTON TX 77049
 Precinct 3 / Type: Sale 8
-For Sale
+Cancelled
 Account#: 0921790000016
 Cause#: 202531111
 Adjudged Value: $ 107,868.00
@@ -1640,7 +1673,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 16 IN BLOCK 3 OF SHELDON WOODS, SECTION 1, AN ADDITION IN HARRIS COUNTY, TEXAS AS SHOWN ON THE MAP OR PLAT THEREOF AS RECORDED IN VOLUME 61, PAGE 67 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -1684,7 +1717,7 @@ View Details
 1830 LORI LN
 CHANNELVIEW TX 77530
 Precinct 3 / Type: Sale 10
-For Sale
+Cancelled
 Account#: 1145460020022
 Cause#: 202535483
 Adjudged Value: $ 41,432.00
@@ -1713,7 +1746,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT TWENTY-TWO (22), IN THE PETER J. DUNCAN SURVEY, A-232, IN HARRIS COUNTY, TEXAS, BEING MORE PARTICULARLY DESCRIBED IN AN INSTRUMENT FILED IN THE HARRIS COUNTY CLERK'S OFFICE PUBLIC RECORDS DIVISION, UNDER CLERK'S FILM CODE NUMBER N018228, IN HARRIS COUNTY, TEXAS.
 Close
@@ -1790,7 +1823,7 @@ View Details
 13339 LAKESIDE TERRACE DRIVE
 HOUSTON TX 77044
 Precinct 3 / Type: EOS 1
-For Sale
+Cancelled
 Account#: 0904820080012
 Cause#: 202622741
 Adjudged Value: $ 60,000.00
@@ -1819,7 +1852,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 13339 LAKESIDE TERRACE DRIVE, HOUSTON, HARRIS COUNTY, TEXAS 77044, ALSO KNOWN AS LAKESIDE TERRACE, REVISED PLAT, BLOCK 8, LOTS 11,12,13, AND 14 (THE "PROPERTY")
 Close
@@ -1938,7 +1971,7 @@ View Details
 16214 PELICAN BEACH LN.
 HOUSTON TX 77044
 Precinct 3 / Type: EOS 5
-For Sale
+Cancelled
 Account#: 1304220010056
 Cause#: 202386938
 Adjudged Value: $ 1,421,639.00
@@ -1967,7 +2000,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FIFTY SIX (56), IN BLOCK ONE (1), LAKESHORE SECTION NINE (9) PARTIAL REPLAT NO. 1, AN ADDITION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNDER FILM CODE NO. 622174 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS. MORE COMMONLY KNOWN AS 16214 PELICAN BEACH LN., HOUSTON, TEXAS 77044
 Close
@@ -1975,7 +2008,7 @@ View Details
 4518 PAINTED BUNTING LANE
 BAYTOWN TX 77521
 Precinct 3 / Type: EOS 6
-For Sale
+Cancelled
 Account#: 1504050020004
 Cause#: 202515224
 Adjudged Value: $ 296,254.00
@@ -2004,7 +2037,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FOUR (4), IN BLOCK TWO (2) OF GOOSE CREEK LANDING, SECTION FIVE, A SUBDIVISION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNDER FILM CODE NO. 690117 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS (THE "PROPERTY"); THE PROPERTY BEING MORE COMMONLY KNOWN AS 4518 PAINTED BUNTING LANE, BAYTOWN, TX 77521
 Close
@@ -2049,7 +2082,7 @@ View Details
 5902 SPRING STUEBNER RD
 SPRING TX 77389
 Precinct 4 / Type: Sale 1
-For Sale
+Cancelled
 Account#: 0421420000196
 Cause#: 202216648
 Adjudged Value: $ 120,284.00
@@ -2078,7 +2111,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 ACCT. NO.0421420000196; A 2.93 ACRE TRACT OF LAND SITUATED IN THE L. GOSLING SURVEY, ABSTRACT 280, HARRIS COUNTY, TEXAS AS RECORDED IN VOLUME 684, PAGE 35 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS AND BEING MORE PARTICULARLY DESCRIBED BY METES AND BOUNDS IN CLERK FILE NUMBER 201900232557; ALSO KNOWN AS TRACTS 8A-1 AND A-1, ABSTRACT 280, L GOSLING BY THE HARRIS COUNTY APPRAISAL DISTRICT.
 Close
@@ -2086,7 +2119,7 @@ View Details
 20414 SUNNY SHORES DR
 HUMBLE TX 77346
 Precinct 4 / Type: Sale 2
-For Sale
+Cancelled
 Account#: 1065610000012
 Cause#: 202228694
 Adjudged Value: $ 360,572.00
@@ -2115,7 +2148,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 12 IN BLOCK 12 OF PINEHURST OF ATASCOCITA, SECTION TWO, A SUBDIVISION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 212, PAGE 77 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -2416,7 +2449,7 @@ View Details
 0 MIRABEAU DR
 HUMBLE TX 77338
 Precinct 4 / Type: Sale 11
-For Sale
+Cancelled
 Account#: 0991850000008
 Cause#: 202561769
 Adjudged Value: $ 49,376.00
@@ -2444,7 +2477,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 8, BLOCK 6, BELLEAU WOOD, SECTION 1, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 144, PAGE 93 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -2452,7 +2485,7 @@ View Details
 0 MIRABEAU DR
 HUMBLE TX 77338
 Precinct 4 / Type: Sale 12
-For Sale
+Cancelled
 Account#: 0991850000006
 Cause#: 202561769
 Sold with Account# 0991850000006
@@ -2477,7 +2510,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 7 AND THE SOUTH ONE-HALF OF LOT 6, BLOCK 6, BELLEAU WOOD, SECTION 1, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 144, PAGE 93 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -2485,7 +2518,7 @@ View Details
 0 MIRABEAU DR
 HUMBLE TX 77338
 Precinct 4 / Type: Sale 13
-For Sale
+Cancelled
 Account#: 0991850000009
 Cause#: 202561769
 Sold with Account# 0991850000009
@@ -2510,7 +2543,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 9, BLOCK 6, BELLEAU WOOD, SECTION 1, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 144, PAGE 93 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -2518,7 +2551,7 @@ View Details
 12502 WATERFOWL CT
 HOUSTON TX 77014
 Precinct 4 / Type: Sale 14
-For Sale
+Cancelled
 Account#: 1214720010047
 Cause#: 202578094
 Adjudged Value: $ 271,776.00
@@ -2547,7 +2580,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FORTY-SEVEN (47) IN BLOCK ONE (1) OF SILVERGLEN WEST, SECTION ONE, AN ADDITION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF, RECORDED IN FILM CODE NO. 460062 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS, AND MORE FULLY DESCRIBED IN THE WARRANTY DEED DATED AUGUST 14, 2003, HARRIS COUNTY CLERK FILE NO. W 945962.
 Close
@@ -2629,7 +2662,7 @@ View Details
 3154 RENDEZVOUS CT
 SPRING TX 77373
 Precinct 4 / Type: Sale 17
-For Sale
+Cancelled
 Account#: 1247200020007
 Cause#: 202600780
 Adjudged Value: $ 228,421.00
@@ -2658,7 +2691,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 7, BLOCK 2, BRECKENRIDGE FOREST, SECTION 4, HARRIS COUNTY, TEXAS MORE PARTICULARLY DESCRIBED IN AN INSTRUMENT FILED IN THE REAL PROPERTY RECORDS OF HARRIS COUNTY, TEXAS UNDER HARRIS COUNTY CLERK'S FILE NUMBER RP-2023-190271.
 Close
@@ -2776,7 +2809,7 @@ View Details
 18806 FOX KESTREL TRAIL
 CYPRESS TX 77429
 Precinct 4 / Type: EOS 3
-For Sale
+Cancelled
 Account#: 1369460010019
 Cause#: 202268541
 Adjudged Value: $ 434,070.00
@@ -2805,7 +2838,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 19, BLOCK 1, HAYDEN LAKES SEC 7, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNDER FILM CODE NO. 675445, MAP AND/OR PLAT RECORDS, HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 18806 FOX KESTREL TRAIL, CYPRESS, TEXAS 77429
 Close
@@ -2850,7 +2883,7 @@ View Details
 3923 EBURY DRIVE
 HOUSTON TX 77066
 Precinct 4 / Type: EOS 5
-For Sale
+Cancelled
 Account#: 1152970010029
 Cause#: 202377647
 Adjudged Value: $ 197,271.00
@@ -2879,7 +2912,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT TWENTY-NINE (29), IN BLOCK ONE (1), OF NORTHCLIFFE MANOR, SECTION SIX (6), AN ADDITION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 309, PAGE 136 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS, MORE COMMONLY KNOWN AS 3923 EBURY DRIVE, HOUSTON, TEXAS 77066 (THE "PROPERTY," INCLUDING THE REAL PROPERTY AND ALL IMPROVEMENTS SITUATED THEREON).
 Close
@@ -2957,7 +2990,7 @@ View Details
 12022 SWEET HALL LANE
 HOUSTON TX 77067
 Precinct 4 / Type: EOS 8
-For Sale
+Cancelled
 Account#: 1227510030029
 Cause#: 202431288
 Adjudged Value: $ 278,666.00
@@ -2986,7 +3019,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 29, BLOCK 3, HERITAGE VILLAGE SEC. 4, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN FILM CODE NO. 511094, OF THE MAP AND/OR PLAT RECORDS OF HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 12022 SWEET HALL LANE, HOUSTON, TEXAS 77067 ("PROPERTY")
 Close
@@ -3031,7 +3064,7 @@ View Details
 2910 CEDARVILLE DRIVE
 KINGWOOD TX 77345
 Precinct 4 / Type: EOS 10
-For Sale
+Cancelled
 Account#: 1149580040007
 Cause#: 202487555
 Adjudged Value: $ 516,680.00
@@ -3060,7 +3093,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 7, IN BLOCK 4, OR REPLAT OF SAND CREEK VILLAGE, SECTION TWO, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 311, PAGE 17, OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS, MORE COMMONLY KNOWN AS 2910 CEDARVILLE DRIVE, KINGWOOD, TEXAS 77345
 Close
@@ -3068,7 +3101,7 @@ View Details
 25206 BURGH CASTLE DR
 SPRING TX 77389
 Precinct 4 / Type: EOS 11
-For Sale
+Cancelled
 Account#: 1206180020005
 Cause#: 202510247
 Adjudged Value: $ 335,439.00
@@ -3097,7 +3130,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FIVE (5), IN BLOCK TWO (2), OF LONDONBERRY, SECTION THREE (3), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED AT FILM CODE NO(S). 435108 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS, MORE COMMONLY KNOWN AS 25206 BURGH CASTLE DR, SPRING, TEXAS 77389
 Close
@@ -3105,7 +3138,7 @@ View Details
 15318 LOYS COVES CT
 HUMBLE TX 77396
 Precinct 4 / Type: EOS 12
-For Sale
+Cancelled
 Account#: 1377560010018
 Cause#: 202516038
 Adjudged Value: $ 359,281.00
@@ -3134,7 +3167,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT EIGHTEEN (18), IN BLOCK ONE (1), OF BALMORAL PARK LAKES EAST, SEC TWO (2), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNDER FILM CODE NO. 678919 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 15318 LOYS COVES CT, HUMBLE, TEXAS 77396
 Close
@@ -3216,7 +3249,7 @@ View Details
 4107 PINEBRIDGE LN.
 SPRING TX 77388
 Precinct 4 / Type: EOS 15
-For Sale
+Cancelled
 Account#: 1151840040015
 Cause#: 202543963
 Adjudged Value: $ 206,243.00
@@ -3245,7 +3278,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 15, BLOCK 4, BRIDGESTONE, SECTION V, ACCORDING TO MAP OR PLAT THEREOF RECORDED IN VOLUME 306, PAGE 116, OF THE MAP REOCRDS OF HARRIS COUNTY, TEXAS, ALSO KNOWN AS 4107 PINEBRIDGE LN., SPRING, TEXAS 77388.
 Close
@@ -3290,7 +3323,7 @@ View Details
 4211 BROOKHEAD TRAIL
 HOUSTON TX 77066
 Precinct 4 / Type: EOS 17
-For Sale
+Cancelled
 Account#: 1117570000007
 Cause#: 202566031
 Adjudged Value: $ 247,420.00
@@ -3319,7 +3352,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 07, BLOCK 09, OF NORTHCLIFFE, SECTION TWO, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OF PLAT THEREOF RECORDED IN THE MAP RECORDS OF HARRIS COUNTY, TEXAS, UNDER VOLUME 256, PAGE 6, AS MODIFIED BY ANY SUPPLEMENTS THERETO OR REPLATS THEREOF, MORE COMMONLY KNOWN AS 4211 BROOKHEAD TRAIL, HOUSTON, TEXAS 77066
 Close
@@ -3512,7 +3545,7 @@ View Details
 13106 CANDLEWOOD GLEN LANE
 HOUSTON TX 77014
 Precinct 4 / Type: EOS 23
-For Sale
+Cancelled
 Account#: 1251080040041
 Cause#: 202585996
 Adjudged Value: $ 253,573.00
@@ -3541,7 +3574,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 13106 CANDLEWOOD GLEN LANE, HOUSTON, HARRIS COUNTY, TEXAS 77014, ALSO KNOWN AS SILVERGLEN NORTH, SECTION 5, BLOCK 4, LOT 41 ("THE PROPERTY")
 Close
@@ -3623,7 +3656,7 @@ View Details
 23719 BRECKENRIDGE FOREST DRIVE
 SPRING TX 77373
 Precinct 4 / Type: EOS 26
-For Sale
+Cancelled
 Account#: 1255250010024
 Cause#: 202588817
 Adjudged Value: $ 266,500.00
@@ -3652,7 +3685,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT TWENTY-FOUR (24), IN BLOCK ONE (1), OF BRECKENRIDGE FOREST, SECTION SIX (6), AN ADDITION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN FILM CODE NO. 560098 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 23719 BRECKENRIDGE FOREST DRIVE, SPRING, TEXAS 77373 (HEREINAFTER THE "PROPERTY")
 Close
@@ -3770,13 +3803,13 @@ Close
 View Details
 8720 WINDSWEPT LN
 HOUSTON TX 77063
-Precinct 5 / Type: SALE 1
-For Sale
+Precinct 5 / Type: Sale 1
+Cancelled
 Account#: 0710330060015
 Cause#: 202144600
 Adjudged Value: $ 150,000.00
 Minimum Bid: $ 35,353.99
-8720 WINDSWEPT LN, HOUSTON, TX 77063
+8720 WINDSWEPT LN HOUSTON TX 77063
 &times;
 Click here to open in Google Maps
 Precinct:
@@ -3784,7 +3817,7 @@ Precinct 5
 Sale#:
 1
 Type:
-SALE
+Sale
 Cause#:
 202144600
 Judgment:
@@ -3800,7 +3833,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 The East One-half of Lot 15 in Block 6 of Blossom Heights, a subdivision in Harris County, Texas according to the map or plat thereof recorded in Volume 20, Page 34 of the Map Records of Harris County, Texas.
 Close
@@ -3845,7 +3878,7 @@ View Details
 19418 CYPRESS FLOWER DR.
 KATY TX 77449
 Precinct 5 / Type: Sale 1
-For Sale
+Cancelled
 Account#: 1150540120014
 Cause#: 202480000
 Adjudged Value: $ 209,584.00
@@ -3874,7 +3907,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FOURTEEN (14), IN BLOCK TWELVE (12) OF CYPRESS MEADOW, SECTION TWO AN ADDITION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 304 PAGE 23 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS, TOGETHER WITH ALL IMPROVEMENTS THEREON SITUATED.
 Close
@@ -3882,7 +3915,7 @@ View Details
 9815 CASTLE CREST DR.
 HOUSTON TX 77083
 Precinct 5 / Type: EOS 1
-For Sale
+Cancelled
 Account#: 1227980030002
 Cause#: 1236053
 Sold with Account#
@@ -3907,7 +3940,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 WITH A FORECLOSURE LIEN ON THE FOLLOWING DESCRIBED PROPERTY: LOT TWO (2), IN BLOCK THREE (3) OF KINGSVILLE PARK, SECTION TWO (2), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED AT FILM CODE NO. 506063, OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS
 Close
@@ -4014,7 +4047,7 @@ View Details
 7314 FLISER DR
 HOUSTON TX 77041
 Precinct 5 / Type: AliasEOS 5
-For Sale
+Cancelled
 Account#: 1181730090024
 Cause#: 202235349
 Sold with Account#
@@ -4039,7 +4072,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 24, IN BLOCK 9, OF ELDRIDGE MEADOW, SECTION 1, A PARTIAL REPLAT OF CHIMNEY HILL, SECTION 6, AN ADDITION IN HARRIS COUNTY, TEXAS ACCORDING TO THE MAP OR PLAY THEREOF RECORDED IN FILE CODE NO, 360147 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -4080,7 +4113,7 @@ View Details
 7302 BURKRIDGE DR.
 HOUSTON TX 77041
 Precinct 5 / Type: EOS 7
-For Sale
+Cancelled
 Account#: 1181730070023
 Cause#: 202320125
 Sold with Account#
@@ -4105,7 +4138,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT TWENTY-THREE (23), IN BLOCK SEVEN (7), OF ELDRIDGE MEADOW, SECTION ONE (1), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF, RECORDED UNDER FILM CODE NO(S). 360147 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -4179,7 +4212,7 @@ View Details
 16530 WAX MALLOW DR.
 HOUSTON TX 77095
 Precinct 5 / Type: PluriesEOS 10
-For Sale
+Cancelled
 Account#: 1223640010009
 Cause#: 202363951
 Sold with Account#
@@ -4204,7 +4237,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT NINE (9), IN BLOCK ONE (1), OF STONE GATE SECTION TEN (10), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED AT FILM CODE NO.494110 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -4245,7 +4278,7 @@ View Details
 16710 PINE CASTLE DR.
 HOUSTON TX 77095
 Precinct 5 / Type: AliasEOS 12
-For Sale
+Cancelled
 Account#: 1254000010037
 Cause#: 202470103
 Sold with Account#
@@ -4270,7 +4303,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 37, BLOCK 01, OF CANYON LAKES AT STONE GATE, SECTION 9, AN ADDITION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN THE MAP RECORDS OF HARRIS COUNTY, TEXAS, UNDER CLERK'S FILE NO. X606462 AND FILM CODE NO. 558010, AS MODIFIED BY ANY AMENDMENTS, SUPPLEMENTS AND REPLATS THEREOF.
 Close
@@ -4278,7 +4311,7 @@ View Details
 802 CROSSROADS DRIVE
 HOUSTON TX 77079
 Precinct 5 / Type: EOS 13
-For Sale
+Cancelled
 Account#: 1075190000001
 Cause#: 202476773
 Sold with Account#
@@ -4303,7 +4336,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT ONE (1), IN BLOCK SEVEN (7), OF REPLAT OF FLEETWOOD SECTION THREE (3), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF, RECORDED IN VOLUME 224, PAGE 91, OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 802 CROSSROADS DRIVE, HOUSTON, TX 77079 ("PROPERTY");
 Close
@@ -4311,7 +4344,7 @@ View Details
 18602 WILLOW COVE DRIVE
 KATY TX 77449
 Precinct 5 / Type: AliasEOS 14
-For Sale
+Cancelled
 Account#: 1157600060006
 Cause#: 202483116
 Sold with Account#
@@ -4336,7 +4369,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 DEFENDANT'S PROPERTY AT 18602 WILLOW COVE DRIVE, KATY, HARRIS COUNTY, TEXAS 77449, ALSO KNOWN AS AUTUMN RUN, SECTION 3, BLOCK 6, LOT 6 (THE "PROPERTY")
 Close
@@ -4377,7 +4410,7 @@ View Details
 12763 MEMORIAL DRIVE
 HOUSTON TX 77024
 Precinct 5 / Type: AliasEOS 16
-For Sale
+Cancelled
 Account#: 0843210000001
 Cause#: 202535554
 Sold with Account#
@@ -4402,7 +4435,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT NO. ONE (1), IN BLOCK NO. THREE (3), OF MEMORIAL BEND, SECTION ONE (1). A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP THEREOF RECORDED IN VOLUME 49, PAGE 40 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS, TOGETHER WITH ALL IMPROVEMENTS THEREON, THERE BEING SPECIFICALLY INCLUDED WITHIN THE MEANING OF THE TERM "IMPROVEMENTS", BUT THE SAME SHALL NOT BE DEEMED LIMITED BY THE FOLLOWING SPECIFIC ENUMERATION, ALL WALL TO WALL CARPETING, DRAPERIES AND WINDOW COVERING LOCATED IN, UPON AND USED IN CONNECTION WITH THE DWELLING HOUSE ON THE ABOVE DESCRIBED LOT, SAID PROPERTY AND PREMISES BEING SOMETIMES DESIGNATED AS 12763 MEMORIAL DRIVE, HOUSTON, HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 12763 MEMORIAL DRIVE, HOUSTON, TX 77024 ("PROPERTY"):
 Close
@@ -4410,7 +4443,7 @@ View Details
 18819 BENE VISTA DRIVE
 HOUSTON TX 77084
 Precinct 5 / Type: EOS 17
-For Sale
+Cancelled
 Account#: 1359440030005
 Cause#: 202568226
 Sold with Account#
@@ -4435,7 +4468,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT FIVE (5), IN BLOCK THREE (3), OF GRAND OAKS, SECTION TEN (10), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNDER FILM CODE NO. 669040, OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 18819 BENE VISTA DRIVE, HOUSTON, TX 77084 ("PROPERTY");
 Close
@@ -4608,7 +4641,7 @@ View Details
 7930 COCO VERDE DR
 CYPRESS TX 77433
 Precinct 5 / Type: EOS 23
-For Sale
+Cancelled
 Account#: 1464130030001
 Cause#: 202622891
 Sold with Account#
@@ -4633,7 +4666,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 1, BLOCK 3, MARVIDA SEC 21, A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNER FILM CODE NO. 700947, MAP RECORDS, HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 7930 COCO VERDE DR, CYPRESS, TX 77433 ("PROPERTY");
 Close
@@ -4858,13 +4891,13 @@ Close
 View Details
 9113 NOEL ST
 HOUSTON TX 77033-3913
-Precinct 7 / Type: SALE 1
-For Sale
+Precinct 7 / Type: Sale 1
+Cancelled
 Account#: 0751990250018
 Cause#: 202163448
 Adjudged Value: $ 102,000.00
 Minimum Bid: $ 16,179.52
-9113 NOEL ST, HOUSTON, TX 77033-3913
+9113 NOEL ST HOUSTON TX 77033-3913
 &times;
 Click here to open in Google Maps
 Precinct:
@@ -4872,7 +4905,7 @@ Precinct 7
 Sale#:
 1
 Type:
-SALE
+Sale
 Cause#:
 202163448
 Judgment:
@@ -4888,7 +4921,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Lot 18 in Block 25 of Sunnyside Gardens, a subdivision in Harris County, Texas according to the map or plat thereof recorded in Volume 26, Page 71 of the Map Records of Harris County, Texas.
 Close
@@ -4932,20 +4965,20 @@ Close
 View Details
 0 WENDA WAY
 HOUSTON TX 77033
-Precinct 7 / Type: SALE 3
-For Sale
+Precinct 7 / Type: Sale 3
+Cancelled
 Account#: 0440370000045
 Cause#: 202231048
 Adjudged Value: $ 113,256.00
 Minimum Bid: $ 17,025.44
-0 WENDA WAY, HOUSTON, TX 77033
+0 WENDA WAY HOUSTON TX 77033
 &times;
 Precinct:
 Precinct 7
 Sale#:
 3
 Type:
-SALE
+Sale
 Cause#:
 202231048
 Judgment:
@@ -4961,20 +4994,20 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 All That Certain Tract Or Parcel Of Land Containing 6.5 Acres Out Of A 9.3 Acre Tract, More Or Less, Located In The J. Onery Survey, Abstract 613, In Harris County, Texas; Said 9.3 Acre Tract Being More Particularly Described By Metes And Bounds In The General Warranty Deed From Willis Madison To Thomas F. Cooper And Wife, Casaner Cooper Dated October 7, 1917 And Recorded In Volume 393, Page 169 Of The Deed Records Of Harris County, Texas; Also Known As Tract 6, Of The J. Onery Survey, Abstract 613, By The Harris County Appraisal District.
 Close
 View Details
 8150 PANAY DR
 HOUSTON TX 77033
-Precinct 7 / Type: SALE 4
-For Sale
+Precinct 7 / Type: Sale 4
+Cancelled
 Account#: 0831140000013
 Cause#: 202440933
 Adjudged Value: $ 65,245.00
 Minimum Bid: $ 11,671.26
-8150 PANAY DR, HOUSTON, TX 77033
+8150 PANAY DR HOUSTON TX 77033
 &times;
 Click here to open in Google Maps
 Precinct:
@@ -4982,7 +5015,7 @@ Precinct 7
 Sale#:
 4
 Type:
-SALE
+Sale
 Cause#:
 202440933
 Judgment:
@@ -4998,7 +5031,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Lot Thirteen (13), In Block Thirty-One (31), Of Inwood Terrace, Section Four (4), A Subdivision In Harris County, Texas According To The Map Or Plat Thereof, Recorded In Volume 44, Page 49 Of The Map Records Of Harris County, Texas.
 Close
@@ -5299,7 +5332,7 @@ View Details
 3516 WEISER DR
 PASADENA TX 77503
 Precinct 8 / Type: Sale 1
-For Sale
+Cancelled
 Account#: 0910620000008
 Cause#: 202221795
 Adjudged Value: $ 232,736.00
@@ -5328,7 +5361,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT 8, IN BLOCK 22, OF TANGLEBRIAR, SECTION FOUR (4), A SUBDIVISION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF, RECORDED IN VOLUME 56, PAGE 54, OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -5336,7 +5369,7 @@ View Details
 5214 DANIELLE DR
 PASADENA TX 77505
 Precinct 8 / Type: Sale 2
-For Sale
+Cancelled
 Account#: 1242800020009
 Cause#: 202462528
 Adjudged Value: $ 292,119.00
@@ -5365,7 +5398,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT NINE (9), IN BLOCK TWO (2), OF LAURTNNBROOK PARK, AN ADDITION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED UNDER FILM CODE NO. 537258 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS.
 Close
@@ -5554,7 +5587,7 @@ View Details
 0 AMERICAN AVE.
 BAYTOWN TX 77520
 Precinct 8 / Type: Sale 1
-For Sale
+Cancelled
 Account#: 0500570000003
 Cause#: 202036030
 Adjudged Value: $ 17,745.00
@@ -5582,7 +5615,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 Close
 View Details
@@ -5625,7 +5658,7 @@ View Details
 10015 RUSTIC ROCK ROAD
 LA PORTE TX 77571
 Precinct 8 / Type: EOS 1
-For Sale
+Cancelled
 Account#: 1131250000035
 Cause#: 202531413
 Sold with Account#
@@ -5650,7 +5683,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT THIRTY-FIVE (35), IN BLOCK THIRTY-TWO (32), OF FAIRMONT PARK WEST, SECTION THREE (3), AN ADDITION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF RECORDED IN VOLUME 32, PAGE 35 OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 10015 RUSTIC ROCK ROAD, LA PORTE, TX 77571 ("PROPERTY");
 Close
@@ -5658,7 +5691,7 @@ View Details
 10118 ROCKY HOLLOW ROAD
 LA PORTE TX 77571
 Precinct 8 / Type: EOS 2
-For Sale
+Cancelled
 Account#: 1131300000012
 Cause#: 202592418
 Sold with Account#
@@ -5683,7 +5716,7 @@ Click to open HCAD Page
 Tax Sale
 Property Information
 Click for Details
-For Sale
+Cancelled
 Description
 LOT TWELVE (12), IN BLOCK FORTY-ONE (41), OF FAIRMONT PARK WEST, SECTION THREE (3), AN ADDITION IN HARRIS COUNTY, TEXAS, ACCORDING TO THE MAP OR PLAT THEREOF, RECORDED IN VOLUME 270, PAGE 63, OF THE MAP RECORDS OF HARRIS COUNTY, TEXAS MORE COMMONLY KNOWN AS 10118 ROCKY HOLLOW ROAD, LA PORTE, TX 77571 ("PROPERTY");
 Close

@@ -21,11 +21,12 @@ Wastewater Treatment Facility
 Fire Department
 Human Resources
 Planning &#038; Zoning Department
-Planning and Community Development
-Smart Growth
-Permit Applications
 Land Development Regulations
 Architectural Guidelines
+Permit Applications
+Planning and Community Development
+Smart Growth
+DRB Staff Reports
 Police Department
 Recreation Department
 Treasurer’s Office
@@ -123,14 +124,6 @@ Local Option Tax Information
 Local Option Tax &#8211; Sales and Use
 Local Options Tax &#8211; Rooms & Meals
 Local Option Tax &#8211; Sales & Entertainment
-Tax Sale Information
-The following properties will be up for tax sale on Tuesday, November 17,2026 :
-64 Merchants Row
-164 Baxter Street
-440 West Street
-The following properties will be up for tax sale on Thursday, November 19,2026 :
-37 Water Street
-26 Hopkins Street
 Resources
 Abatement Information
 Change of Address Submission Form
@@ -182,6 +175,7 @@ Employee News
 Employee Wellness
 Current Job Openings
 Planning &#038; Zoning Department
+DRB Staff Reports
 Land Development Regulations
 Smart Growth
 Appealing Zoning Permits

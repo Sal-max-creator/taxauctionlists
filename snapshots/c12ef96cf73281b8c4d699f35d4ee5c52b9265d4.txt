@@ -1,5 +1,5 @@
 Property Tax - Treasurer's Office - Tama County, Iowa
-Clear &middot; 27&deg;
+Cloudy &middot; 41&deg;
 Calendar
 Courts
 Employment
@@ -98,8 +98,6 @@ Holidays
 &copy;2026 Tama County, Iowa
 powered by
 Upcoming Holiday Closure Schedule
-Thanksgiving (November 26, 2026)
-Black Friday (November 27, 2026)
 Christmas Eve (December 24, 2026)
 Christmas Day (December 25, 2026)
 New Year&#039;s Eve (December 31, 2026)

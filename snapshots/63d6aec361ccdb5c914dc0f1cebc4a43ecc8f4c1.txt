@@ -27,7 +27,7 @@ Treasurer
 Veteran Affairs
 All Departments
 Contact
-Clear &middot; 25&deg;
+Cloudy &middot; 39&deg;
 Calendar
 Courts
 Employment
@@ -64,8 +64,6 @@ Department Hours May Vary
 &copy;2026 Cerro Gordo County &middot; Employee Portal
 powered by
 Upcoming Holiday Closure Schedule
-Thanksgiving Day (November 26, 2026)
-Day After Thanksgiving (November 27, 2026)
 Christmas Eve (December 24, 2026)
 Christmas Day (December 25, 2026)
 New Year&#039;s Day (January 1, 2027)

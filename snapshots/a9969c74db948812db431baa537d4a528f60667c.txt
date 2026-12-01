@@ -166,7 +166,7 @@ United States
 Veterans Day (Closed) &raquo;
 Stay Connected
 Get the latest monthly newsletter and important updates about the Tax Commissioner’s Office.
-Company
+URL
 This field is for validation purposes and should be left unchanged. Name (Required)
 First
 Last
@@ -205,7 +205,7 @@ BACK TO TOP
 Search for:
 Search
 HOLIDAY SCHEDULE:
-In observance of Thanksgiving, all tax office locations will close at 12 PM on Wednesday, Nov. 25 and will reopen Monday, Nov. 30. Kiosk and online services are available daily, including weekends and holidays when offices are closed.
+All tax office locations will close at 12 PM on Wednesday, Dec. 23 and will reopen Monday, Dec. 28. Kiosk and online services are available daily, including weekends and holidays when offices are closed.
 TAX BILL NOTICE: The Nov. 16 deadline for county property taxes has passed. Property tax bills for City of Atlanta parcels located in DeKalb County were mailed Nov. 19, with a due date of Jan. 27.
 HERE TO SERVE:
 All Motor Vehicle Offices: 8am-4:30pm

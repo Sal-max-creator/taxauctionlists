@@ -1,6 +1,6 @@
 Property Tax - Treasurer's Office - Jasper County, Iowa
 Search
-Clear &middot; 28&deg;
+Cloudy &middot; 43&deg;
 Calendar
 Courts
 Employment
@@ -39,7 +39,6 @@ Employment
 FAQ
 Search Jasper County
 Search
-Our phones are back up and working! The source of the issue has been identified and corrected.
 Treasurer
 Property Tax
 Due Dates
@@ -101,5 +100,4 @@ Closed Holidays
 &copy;2026 Jasper County, Iowa
 powered by
 Upcoming Holiday Closure Schedule
-THANKSGIVING HOLIDAY (Thursday and Friday) (November 26, 2026)
 CHRISTMAS HOLIDAY (Thursday & Friday) (December 25, 2026)

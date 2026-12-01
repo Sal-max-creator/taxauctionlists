@@ -1,0 +1,654 @@
+Connecticut Judicial Branch Law Libraries
+Copyright © 2008-2026, Judicial Branch, State of Connecticut. All rights reserved.
+2026 Edition
+Municipal Tax Sales (Extra-Judicial)
+A Guide to Resources in the Law Library
+Table of Contents
+Municipal Tax Sales (Extra-Judicial) .................................................................... 1
+Section 1: Municipal Tax Sales (Extra Judicial) .................................................. 3
+Constitutionality of Tax Sale ......................................................................... 4
+Proper Notice .............................................................................................. 5
+Redemption ................................................................................................ 7
+Actions Contesting Tax Sale or Collector’s Deed .............................................. 7
+Distribution of Excess Proceeds from Tax Sale ................................................ 9
+Attorney’s Fees ......................................................................................... 11
+Miscellaneous Issues ................................................................................. 11
+Prepared by Connecticut Judicial Branch, Superior Court Operations,
+Judge Support Services, Law Library Services Unit
+lawlibrarians@jud.ct.gov
+Tax Sales-1
+These guides are provided with the understanding that they represent only a
+beginning to research. It is the responsibility of the person doing legal research to
+come to one’s own conclusions about the authoritativeness, reliability, validity, and
+currency of any resource cited in this research guide.
+View our other research guides.
+This guide links to advance release opinions on the Connecticut Judicial Branch website
+and to case law hosted on Google Scholar and Harvard’s Case Law Access Project.
+The online versions are for informational purposes only.
+References to online legal research databases refer to in-library use of these databases.
+Remote access is not available.
+See also:
+• Collection of Delinquent Property Taxes in Connecticut
+• Property Tax Appeals (Municipal)
+Connecticut Judicial Branch Website Policies and Disclaimers
+Tax Sales-2
+Section 1: Municipal Tax Sales (Extra Judicial)
+A Guide to Resources in the Law Library
+SCOPE: Bibliographic resources related to extra-judicial tax sales of
+real property by municipalities.
+DEFINITIONS: • Tax Sale: “The statutory method for collection of unpaid
+real estate taxes with which this case is concerned is the
+public auction, or ‘tax sale,’ pursuant to General Statutes
+§ 12-157, as amended by Public Act No. 95-228 § 3.
+Unlike a statutory tax foreclosure; General Statutes §§
+12-181, 12-182; or a civil action in debt to collect the tax;
+General Statutes § 12-161; a public auction of real estate
+pursuant to General Statutes § 12-157 is entirely extra-
+judicial.” Pace Motor Lines, Inc. v. Biagiarelli, Superior
+Court, Judicial District of Fairfield at Bridgeport, No.
+318117S (June 24, 1996) (17 Conn. L. Rptr. 77) (1996
+Conn. Super. Lexis 1689) (1996 WL 383398).
+• “…Tax Collector Sales Procedure only permits sales to be
+conducted following repeated newspaper advertisements,
+public postings and multiple mailings to affected persons
+followed by a public auction with competitive bidding and
+sale to the highest bidder. Additional advertising and
+mailings to affected persons are also mandated following
+the sale and must contain detailed information about the
+outcome of the sale as well as the redemption date. And
+in Connecticut, unlike in other jurisdictions, see p. 21, fn.
+12, infra, title to the property does not pass until after the
+sale has taken place and the redemption period has
+expired. Further, although there is no judicial oversight
+throughout the process, recourse to judicial review is
+possible.” In re Jacobson, 523 B.R. 13, 21 (2014).
+• “The power to sell land for delinquent taxes is strictly
+construed; the tax collector must substantially, if not
+strictly, comply with all statutory provisions.” Associates
+Financial Services of America, Inc. v. Sorenson, 46 Conn.
+App. 721, 726-727, 700 A.2d 107, 111 (1997).
+STATUTES: • Conn. Gen. Stat. (2025).
+Chapter 204. Local Levy and Collection of Taxes
+You can visit your
+local law library or
+§ 12-140. Fees, costs and expenses of tax
+search the most collectors and tax sales.
+recent statutes and § 12-155. Demand and levy for the collection of
+public acts on the taxes and water or sanitation charges.
+Connecticut General
+Assembly website to
+§ 12-157. Method of selling real estate for taxes.
+confirm that you are § 12-158. Form of collector’s deed. Liability of
+using the most up- municipalities for breach of warranty.
+to-date statutes. § 12-159. Collector’s deed as evidence.
+Irregularities.
+Tax Sales-3
+§ 12-159a. Court orders in actions to contest
+validity of collector’s deed or to enjoin tax sale.
+§ 12-159b. Time for action contesting validity of
+collector’s deed.
+§ 12-167a. Affidavit concerning facts within
+personal knowledge of affiant re giving of notice of
+tax sales. Recording and indexing.
+LEGISLATIVE: • John Rappa, Municipal Authorization to Tax Property.
+Office of Legislative Research Report, 2014-R-0037.
+Office of Legislative (February 6, 2014).
+Research reports
+summarize and
+analyze the law in • Christopher Reinhart, State Marshals and Selling
+effect on the date of Residential Real Estate for Delinquent Taxes. Office of
+each report’s
+publication. Current
+Legislative Research Report, 2008-R-0518. (September
+law may be different 10, 2008).
+from what is
+discussed in the • Kevin E. McCarthy, Tax Sales of Abandoned Property.
+reports.
+Office of Legislative Research Report, 2000-R-0161.
+(February 3, 2000).
+FORMS: • Conn. Gen. Stat. (2025).
+§ 12-158(a). Form of collector’s deed.
+§ 12-162(b)(1). Alias tax warrant.
+• 16B Am. Jur. Legal Forms State and Local Taxation
+Thomson West, 2019 (Also available on Westlaw).
+III. Sale of land for nonpayment of taxes
+§§ 238:15-238:21. In general
+§ 238.22. Tax deeds
+§§ 238:23-238:25. Redemption
+• 22B Am. Jur. Pleading & Practice Forms State and Local
+Taxation Thomson West, 2024 (Also available on
+Westlaw).
+II. Property taxes
+D. Sale of property for nonpayment of taxes
+§§ 136-150. In general
+§§ 151-179. Invalid sale or delivery of property
+§§ 169-179. Redemption
+CASES: Constitutionality of Tax Sale
+• Associates Financial Services of America, Inc. v.
+Sorenson, 46 Conn. App. 721, 726, 700 A.2d 107, 111
+(1997). “We next address Ford Finance’s claims that § 12-
+157 is unconstitutional because it fails to provide for a
+hearing or judicial review of the valuation and sale.
+Although our appellate courts have never addressed the
+constitutionality of § 12-157, that issue has been raised
+and addressed in the Superior Court . . . In Pace Motor
+Lines, the court offered the following analysis that we find
+Tax Sales-4
+Once you have to be persuasive: ‘[T]he procedural due process
+identified useful requirement for a hearing applies only where a
+cases, it is important governmental body or official has engaged, or should
+to update the cases have engaged, in factfinding. Mathews v. Eldridge, 424
+before you rely on
+them. Updating case U.S. 319, 344, 96 S. Ct. 893, 47 L. Ed. 2d 18 (1976)
+law means checking (procedural due process rules shaped by risk of error
+to see if the cases inherent in truth finding process). In a tax sale pursuant
+are still good law. to General Statutes § 12-157, the tax collector does not
+You can contact your
+local law librarian to find facts, other than the fact of nonpayment of taxes ...’”
+learn about the tools
+available to you to • Pace Motor Lines, Inc. v. Biagiarelli, Superior Court,
+update cases.
+Judicial District of Fairfield at Bridgeport, No. 318117S
+(June 24, 1996) (17 Conn. L. Rptr. 77) (1996 Conn.
+Super. Lexis 1689) (1996 WL 383398). “Even if the tax
+collector were to misuse his authority and to subvert the
+fairness of the tax sale, that would not render General
+Statutes § 12-157 violative of procedural due process.
+Rather, the plaintiffs’ remedy would be a common law
+action, such as an action for a declaratory judgment and
+injunction. General Statutes § 52-483.; see also Newton
+v. Schott, 87 Conn. 142, 87 A. 271 (1913) (action to set
+aside tax levy and sale of real estate and deed);
+Townsend Savings Bank v. Todd, supra, 47 Conn. 190
+(action for ejectment); see also Curtis Building Co. v.
+Tunstall, 36 Pa. Commw. 233, 236 n.2, 387 A.2d 1370
+(1978) (if statutory remedy inadequate, action in equity
+to enjoin tax sale would lie; statute not unconstitutional).”
+Proper Notice
+• Commercial Funding, LLC v. Sam Walker McCullough, Jr.,
+et al., Superior Court, Judicial District of Hartford, Housing
+Session at Hartford, HFH-CV23-6027467-S, H-1777 (May
+23, 2024) (2024 Conn. Super. Lexis 56024) (2024 WL
+2716503) “In general, a conveyance of property occurs
+upon a ‘closing,’ and the formality of the recording of a
+deed is when the world is placed on notice of the closing.
+The operative time for a real estate transaction is usually
+when the deed is formally given to the grantee from the
+grantor. A Tax Collector’s Deed, however, is a creation of
+statute. It is not a traditional closing, but a statutory
+procedure set forth in Connecticut General Statute § 12-
+157, et. seq.” p. 3
+Accordingly, unlike an arm’s length closing where the
+recordation of the deed is solely evidence to the world of
+the transaction, in a tax deed sale, the transfer of the
+deed from grantor . . . to the grantee (successful bidder)
+is not effective and does not have ‘full effect’ until the
+deed is recorded. The moment of recordation is the
+moment of title/ownership transfer.” p. 4
+Tax Sales-5
+“This does not mean that the successful bidder may not
+have other interests in the premises, subject to
+redemption, prior to the recording of the deed – and it
+probably had an insurable interest in the premises – but it
+didn’t have OWNERSHIP until recordation.” footnote 1
+• Hayden v. Gardner, Superior Court, Judicial District of
+New London at New London, No. CV14-6023034-S
+(January 22, 2016) (2016 Conn. Super. Lexis 208) (2016
+WL 673231). “In this case implicit in the execution of the
+tax collector’s deed is that statutory notice requirements
+pursuant to C.G.S. 12–157 have been followed. The
+plaintiff alleges that the statutory notice requirements
+were not followed. The plaintiff was entitled to rely upon
+the Town to follow the statutory framework. The principal
+benefit to the plaintiff from the following of the statutory
+procedures would be that the plaintiff would have had
+notice of the imminent intent of the Town to sell her
+property to satisfy the municipal tax obligations. Having
+notice of the Town’s intent the plaintiff would then have
+had a period of time to put her finances in order to
+acquire the funds to satisfy the municipal tax obligation.”
+• Cornelius v. Rosario, 138 Conn. App. 1, 16-17, 51 A. 3d
+1144, 1153 (2012). “The plaintiff argued before the trial
+court that due process required the defendants to do
+more to ascertain his unrecorded interest in the property
+than to satisfy the requirements of § 12-157(a). The court
+disagreed and concluded that the plaintiff’s interest was
+not reasonably ascertainable and, thus, he was not
+entitled to mail notice under § 12-157(a). Because of his
+own failure to record his deed, he was not an owner of
+record and, of course, did not pay taxes. The court noted
+that the plaintiff received constructive notice of the tax
+sale via publication in the Hartford Courant and a posting
+at city hall.”
+• Rivera v. Tax Collector of Bridgeport, Superior Court,
+Judicial District of Fairfield at Bridgeport, No. CV96-
+0329949-S (March 29, 2000) (2000 Conn. Super. Lexis
+802) (2000 WL 371488). “Considering the record as a
+whole, this court finds that probable cause exists to
+sustain the validity of the plaintiff’s claim that the tax
+collector failed to give proper notice pursuant to § 12-
+157. Therefore, the motion for discharge of lis pendens is
+denied.”
+• Berger v. Fitzgerald, 55 Conn. App. 138, 149, 739 A.2d.
+287, 293 (1999). “…§ 12-159 prevents Fitzgerald III from
+questioning the plaintiffs’ title to the property. Section 12-
+159 provides in relevant part: ‘Any deed, or the certified
+copy of the record of any deed, purporting to be executed
+Tax Sales-6
+by a tax collector ... shall be prima facie evidence of a
+valid and unencumbered title in the grantee to the
+premises.... No act done or omitted relative to the
+assessment or collection of a tax, including everything
+connected therewith ... shall in any way affect or impair
+... the validity of such sale, unless the person contesting
+such validity shows that ... the collector neglected to mail
+to him the notice by law required, or to those with whom
+he is in privity of title, and who have a right to notice of
+such sale, and that he or they in fact did not know of such
+sale within one year [now six months] after it was made,
+provided such property was by law liable to be sold to
+satisfy such tax....’ Thus, unless Fitzgerald III can show
+that (1) the tax collector failed to mail him notice of the
+sale and that he did not have actual notice of the sale one
+year [now six months] after it was made, or (2) that the
+property was not by law liable to be sold to satisfy the
+tax, then the plaintiffs’ proffer of the tax collector’s deed
+is prima facie evidence of their valid and unencumbered
+title to the subject property.”
+Redemption
+• In re Jacobson, 523 B.R. 13, (2014). “In connection with
+the Transfer, the Debtor was provided by law, see Conn.
+Gen. Stat. § 12-157(f), with a six-month ‘redemption’
+period with respect to the Property.” (p. 16)
+“The Tax Collector’s Deed was subject to cancellation, but
+only if the subject property was timely redeemed through
+payment of the amounts required by Conn. Gen. Stat. §
+12–157(f). Accordingly, although at that time conveyance
+of the Property to A1Z7 did not deprive the Debtor of all
+right and interest in her Property, it did strip her of fee
+simple interest, and left her holding a bare redemption
+interest. However, because the Debtor thereafter failed to
+exercise her redemption rights by the date set forth in the
+notice sent to her in accordance with Conn. Gen. Stat. §
+12–157(f), the Tax Collector’s Deed was recorded, and full
+title to the Property vested in A1Z7.” (p. 20)
+Actions Contesting Tax Sale or Collector’s Deed
+• Speer v. New London Prop. Group Trust., Superior Court,
+Judicial District of New London, No. KNLCV205021660S, ,
+(Aug. 18, 2021) (2021 WL 4506343), aff'd sub nom.
+Speer v. New London Prop. Group., 212 Conn. App. 901,
+274 A.3d 268 (2022). “The plaintiff does not possess
+standing in the present proceeding, and therefore the
+court lacks subject matter jurisdiction. First, the plaintiff
+does not contest the validity of the tax collector's deeds to
+the defendant. Additionally, the defendant has provided
+evidence of the collector's deeds, which is ‘prima facie
+Tax Sales-7
+evidence of a valid title in the grantee to the premises
+therein purported to be conveyed ...’ General Statutes §
+12-159. Further, the plaintiff has not presented any
+evidence that she redeemed any of the properties under
+General Statutes § 12-189. Section 12-189 provides in
+relevant part that ‘[i]n the event of a failure to redeem
+the property within the period allowed ... all parties and
+their ... successors in title ... having any interest therein
+shall be barred and forever foreclosed of their rights, title
+and interest in and to such property.’ All interest the
+plaintiff possessed in the four properties were terminated
+following her failure to redeem, and is further evinced by
+the collector's deeds in favor of the defendant.
+Accordingly, the plaintiff lacks standing to bring the
+present action, and therefore the court lacks subject
+matter jurisdiction.”
+• Peterson v. City of Torrington, 196 Conn. App. 52, 55,
+229 A. 3d 119, 121 (2020). “The operative complaint
+alleged, inter alia, that (1) the temporary restraining
+order prevented the tax collector from taking actions so
+as to render the tax sale void, and (2) the tax sale was
+voidable and the deed was invalid.”
+• Hayden v. Gardner, Superior Court, Judicial District of
+New London at New London, No. CV14-6023034-S
+(January 22, 2016) (2016 Conn. Super. Lexis 208) (2016
+WL 673231). “This section [12-159a(a)] of the General
+Statutes has not been the subject of litigation which
+would clarify the necessary allegations necessary to
+support a successful challenge to a tax collector’s sale.
+What is clear from the review of this statute is that if the
+challenge is successful the court has the power to require
+the successful party to pay the underlying tax obligations
+and other expenses attendant to the sale as detailed in
+the statute. In this case the plaintiff asserts that the
+defendant has acted fraudulently and thus the court will
+look at what must alleged to establish an actionable claim
+of fraud.”
+• Sandra Caldrello, Trustee v. FDIC, Superior Court, Judicial
+District of New London at New London, No. 555134
+(November 7, 2001) (2001 Conn. Super. Lexis 3154)
+(2001 WL 1468909). “‘After a suit becomes lis pendens,
+the statute of limitations will no longer run in favor of a
+pendente lite purchaser, or other person acquiring his
+rights during the pendency of the suit, regardless of the
+question whether he was or was not a party to the action,
+until after final judgment or decree has been rendered.’
+54 C.J.S., Lis Pendens § 39 (1987). If service on the FDIC
+was proper on May 23, 2000, and Republic subsequently
+acquired its interest in the property from the FDIC,
+Republic would not be able to claim the benefit of the
+Tax Sales-8
+limitation period contained in General Statutes § 12-
+159b.”
+• Republic Credit Corp. v. Caldrello, Superior Court, Judicial
+District of New London at New London, No. CV1016332
+(September 11, 2000) (28 Conn. L. Rptr. 40) (2000 Conn.
+Super. Lexis 2404) (2000 WL 1409814). “By statute,
+therefore, there are only two grounds upon which a tax
+sale may be attacked. ‘[U]nless [the defendants] can
+show that (1) the tax collector failed to mail [them] notice
+of the sale and that [they] did not have actual notice of
+the sale [six months] after it was made, or (2) that the
+property was not by law liable to be sold to satisfy the
+tax, then the [plaintiff’s] proffer of the tax collector’s deed
+is prima facie evidence of [its] valid and unencumbered
+title to the subject property.’ Berger v. Fitzgerald, 55
+Conn.App. 138, 149, 739 A.2d 287, cert. denied, 251
+Conn. 922, 742 A.2d 358 (1999).”
+• John Mulqueen & Associates, Inc. v. Miller et al., Superior
+Court, Judicial District of Danbury, No. 313890 (April 18,
+1996) (1996 Conn. Super. Lexis 1008) (1996 WL
+383321). “Failure to record on time does not, however,
+invalidate the transaction unless the plaintiff proves that
+notice of sale was not mailed to him and that he did not
+have actual knowledge of the sale. Clearly, the court
+believes that notice was sent to him and that he had
+actual knowledge. Connecticut General Statutes § 12-158,
+which is a savings clause, clearly corrected the technical
+error in recordation of the deed.”
+Distribution of Excess Proceeds from Tax Sale
+• A1Z7, LLC v. Mollo, Superior Court, Judicial District of
+Stamford-Norwalk at Stamford, No. FST-CV15-5015040-S
+(April 15, 2016) (62 Conn. L. Rptr. 151) (2016 Conn.
+Super. Lexis 804) (2016 WL 2602672). “If anyone with a
+claim—‘any person’— could make a claim against these
+proceeds, then what is the purpose of the earlier sentence
+authorizing claims by ‘the delinquent taxpayer, any
+mortgagee, lien holder or other encumbrancer ... ?’ The
+first sentence identifies the parties who may file an
+application, the subsequent sentence addresses how such
+an application is to be filed.
+This also is consistent with the purpose of the statute.
+Parties with a perfected claim against the property no
+longer have the same security interest in the property, as
+the defendant-debtor no longer owns the property. In
+effect, the security against which a security interest
+previously existed has been liquidated, and the statute
+converts a claim against the property into a claim against
+the surplus funds resulting from the sale of the property.
+Tax Sales-9
+That is consistent with the statutory requirement that any
+claimant have a perfected (‘choate’) lien or interest.
+Instead of a lien or security interest that potentially could
+be the subject of a foreclosure action, a claimant now has
+a summary procedure for obtaining the value of its claim
+out of the cash that has been substituted for the real
+estate that previously had been security for a claim.
+Clearly, the unpaid amount due under a lease, the
+amount paid for dumpsters to haul away trash, etc., have
+no relationship to the purpose of the statute. These are
+not ‘choate’ claims, they were not perfected prior to a trial
+of this matter.”
+• Town of Columbia v. Lake Columbia, LLC et al, Superior
+Court, Judicial District of Tolland at Rockville, No. CV14-
+5005820-S (August 27, 2014) (2014 Conn. Super. Lexis
+2107) (2014 WL 4921576). “It would be unjust for the
+sole applicant in this case, who performed his end of the
+bargain, to be barred from collecting moneys owed to him
+in accordance with his agreement with the record owner
+of the property. Therefore, given the applicant’s
+contributions to the property, as well as the fact that the
+record owner of the property has not been in
+communication and has failed to hold up her end of the
+bargain, this court finds that the applicant also qualifies as
+an equitable lienholder whose interest in such property is
+affected by the tax sale of the property, pursuant to
+General Statutes (Rev. to 2013) § 12–157(i)(2).”
+• Messina v. Mt. Olive Towers, Superior Court, Judicial
+District of Waterbury at Waterbury, Docket No. CV04-
+4002106-S (June 28, 2005) (2005 Conn. Super. Lexis
+1691) (2005 WL 1805604). “Connecticut General Statutes
+Section 12-157(d) authorizes a municipal tax collector to
+‘retain the services of auctioneers and other persons to
+assist the tax collector in the conduct of the sale and the
+cost of such persons paid for their services shall be added
+to the taxes due from the delinquent taxpayer.’ . . . .
+Connecticut General Statutes Sections 12-140 and 12-157
+provide that all fees, including those of an auctioneer, are
+to be paid from the proceeds of the tax sale.”
+• AR International Properties v. Town of Litchfield, Superior
+Court, Judicial District of Litchfield at Litchfield, No. CV04-
+0092875-S (September 22, 2004) (2004 Conn. Super.
+Lexis 2693) (2004 WL 2284364). “This court in
+interpreting General Statute § 12-157(i)(2) finds that it is
+not ambiguous. The court finds that the two sentences
+which are the subject of this controversy are separate and
+distinct. The court finds the first sentence which
+enumerates the parties who may make application and
+the second sentence which starts with ‘Any person’ are
+Tax Sales-10
+not interrelated. The basis for the court’s finding is that if
+the legislature intended only certain named parties to
+have the right to claim the excess funds there is no
+reason for the second sentence. In addition, the sentence
+which allows any person to make a claim for the money
+specifically allows the court to exercise its equitable
+powers in determining a party’s interest. If the legislature
+intended to limit who could make an application they
+could have simply said the following parties only may
+make application for the excess funds.”
+• Federal Deposit Ins. Corp. v. Caldrello, 79 Conn. App.
+384, 830 A.2d 767 (2003). “Although the defendants
+claim that the statute does not set forth any particular
+form or manner for such an application, that assertion is
+contrary to the language of the statute. Section 12-157
+sets forth three requirements that must be satisfied by a
+party attempting to recover excess tax sale proceeds: (1)
+the party must file an application with the court, (2) the
+application must be filed within ninety days of the date
+the tax collector paid the moneys to the court and (3) the
+applicant must serve notice of the application in the same
+manner as to commence a civil action on all persons
+having an interest of record in such property.” (p. 393, p.
+773)
+“Section 12-157(i)(2) does not require that an applicant
+for the proceeds be a holder in due course.” (p. 396, p.
+775)
+Attorney’s Fees
+• Cornelius v. Rosario, 167 Conn. App. 120, 132, 143 A. 3d
+611, 618 (2016). “In light of the strong presumption
+against federal preemption of state and local legislation,
+particularly in areas traditionally occupied by the states,
+we decline to find that the recovery of attorney’s fees
+under § 12–140 is preempted by the application of §
+1988. See Fair Assessment in Real Estate Assn., Inc. v.
+McNary, 454 U.S. 100, 115–16, 102 S.Ct. 177, 70 L.Ed.2d
+271 (1981) (holding that taxpayers are barred from
+asserting § 1983 actions against validity of state tax
+systems in federal court when state law furnishes
+adequate legal remedy and stating: ‘The recovery of
+damages under the Civil Rights Act first requires a
+declaration or determination of the unconstitutionality of a
+state tax scheme that would halt its operation.’”
+Miscellaneous Issues
+• Speer v. City of New London, 537 F.Supp.3d 212 (2021)
+Property owner possessed sufficient state court remedies
+to trigger application of Tax Injunction Act bar to federal
+Tax Sales-11
+jurisdiction and considerations of comity, in § 1983 action
+against city seeking declaratory judgment that involuntary
+tax auction sale of two properties she owned, pursuant to
+Connecticut law, constituted taking and seeking
+temporary restraining order or preliminary injunction to
+prevent city from conducting sale; state had several tax-
+specific statutory procedures allowing taxpayers to
+contest tax liability as well as constitutional claims, state
+courts would also allow taxpayers to pursue declaratory
+judgment, injunctive relief, and damages for taxpayer
+claims and alleged constitutional harms, and owner could
+seek § 1983 damages in state court.
+• JJT & M, Inc. v. Town of Oxford, Superior Court, Judicial
+District of Ansonia-Milford at Milford, No. CV13-6013721-
+S (January 31, 2014) (57 Conn. L. Rptr. 569) (2014
+Conn. Super. Lexis 213) (2014 WL 783696). “In the
+present case, the central underlying allegations of the
+third count are that the tax collector engaged in a tax
+fraud scheme that included the manipulation and
+alteration of real estate tax assessments, the failure to
+credit property owners for payments submitted in
+payment of their real estate tax bills, and/or the theft of
+taxpayer funds, and as a result, this tax fraud scheme
+resulted in real estate taxes that were ‘inflated, false, and
+fraudulent.’ See Amended Complaint (#103) count 3,
+paras. 5-7. As these alleged acts go to whether the taxes
+placed upon the property were proper rather than
+whether it could be sold under applicable laws to satisfy
+the taxes in question, they are legally insufficient to
+constitute a basis on which to challenge the tax deed at
+issue.”
+• Singh v. City Of Hartford, 116 Conn. App. 50, 52, 974
+A.2d 810, 811-812 (2009). “…[T]he plaintiff filed a
+complaint in Superior Court in which he alleged that at
+the time of the transfer of the property on December 13,
+2002, the defendant was aware that the property
+contained asbestos and other hazardous material.
+Furthermore, he alleged, the defendant’s failure to
+disclose to the plaintiff that the property contained
+asbestos and other hazardous material required him to
+remove and to abate those materials at a considerable
+cost to him and that their presence also reduced the
+property’s value substantially. As a result, the plaintiff
+sought damages. On March 3, 2006, the defendant filed
+an answer that included a special defense alleging that
+the plaintiff was estopped from claiming any liability on
+the part of the defendant that resulted from the transfer
+of the property because of the ‘as is’ clause included in
+the contract for sale.”
+Tax Sales-12
+• Faught v. Edgewood Corners, Inc., 63 Conn. App. 164,
+175, 772 A.2d. 1142, 1150 (2001). “Our legislature,
+however, in the context of a tax sale, has evidenced that
+an easement appurtenant does not fall within the general
+category of encumbrances extinguished by the sale.
+Section 12-159 further provides in relevant part that title
+conveyed in a tax sale is ‘encumbered only by the lien of
+taxes … easements and similar interests appurtenant to
+other properties not thereby conveyed.…’ General
+Statutes § 12-159.”
+WEST KEY • Taxation
+NUMBERS: 2835-2870. Summary Remedies and Actions.
+2900-2999. Sale of Land for Nonpayment of Tax.
+3000-3059. Redemption From Tax Sale.
+3060-3084. Title and Rights of Purchaser at Tax Sale.
+ENCYCLOPEDIAS: • 72 Am. Jur. 2d State and Local Taxation, Thomson West,
+2023 (Also available on Westlaw).
+§§ 744-747. Sale of Land for Nonpayment of Taxes.
+• 85 C.J.S. Taxation Thomson West, 2022 (Also available
+on Westlaw).
+§§ 1185-1202. Sale of Land for Delinquent Taxes.
+• Robert L. Herrick, J.D., Proof of Circumstances Justifying
+the Setting Aside of Tax Sales of Real Property, 28 POF3d
+439 (1994).
+TEXTS & • 2 Connecticut Foreclosures: An Attorney’s Manual of
+TREATISES: Practice and Procedure, 16th ed., by Denis R. Caron and
+Geoffrey K. Milne, 2026, Connecticut Law Tribune.
+Each of our law
+Chapter 15. Tax Collector Sales
+libraries own the
+Connecticut treatises § 15-3. The Notice of Sale Requirements
+cited. You can § 15-3:1. Constitutionality Addressed
+contact us or visit § 15-3:2. The First Notice of Sale
+our catalog to
+§ 15-3:2.1. Disseminating the Notice
+determine which of
+our law libraries own § 15-3:3. The Second Notice of Sale
+the other treatises § 15-4. The Sale
+cited or to search for § 15-5. The Post-Sale Notice
+more treatises.
+§ 15-6. The Tax Collector’s Deed
+References to online § 15-6:1. The Status of Title
+databases refer to § 15-6:2. The Affidavit
+in-library use of § 15-6:3. The Warranty Covenants
+these databases.
+§ 15-7. Redemption
+Remote access is not
+available. § 15-7:1. The Redemption Process
+§ 15-7:1.1. The Redemption Amount
+§ 15-7:1.2. To Whom Paid
+§ 15-7:1.3. The Certificate of Satisfaction
+§ 15-8. Excess Proceeds
+§ 15-8:1. When There Is a Redemption
+§ 15-8:2. When There is No Redemption
+Tax Sales-13
+§ 15-9. Challenging Validity of Deed
+§ 15-10. Federal Tax Liens
+§ 15-11. New Standards of Title Relating to Tax
+Collector Sales
+• Connecticut Standards of Title, 1999, rev. to November
+11, 2013, Connecticut Bar Association.
+Chapter 29. Tax Collector Sales
+Standard 29.1. Effect of Tax Collector’s Deed Given
+Pursuant to Sale Occurring After July 6, 1995
+Standard 29.2. Effect of Tax Collector’s Deed Given
+Pursuant to Sale Occurring Before July 6, 1995
+Standard 29.3. Effect of a Tax Collector’s Deed on a
+Federal Tax Lien
+Standard 29.4. Effect of Redemption in a Tax
+Collector Sale
+• Home Foreclosures, 2nd ed., by Geoff Walsh et. al., 2023,
+National Consumer Law Center.
+Chapter 16. Tax Liens and Tax Foreclosures
+§ 16.1. An Overview of the Process
+§ 16.2. Real Property Taxation Process
+§ 16.3. Preventing Property Tax Foreclosures
+§ 16.4. Redemption Following Sale
+§ 16.5. Fraud by Tax Sale Speculators
+§ 16.6. Private Collection and Enforcement of Tax
+Liens
+§ 16.7. Property Assessed Clean Energy (PACE)
+Tax Assessments
+• 16 The Law of Municipal Corporations, 3d ed. rev., by
+Eugene McQuillin, 2023, Thomson West, with 2025
+supplement (also available on Westlaw).
+Chapter 44. Taxation
+XV Sale for Nonpayment of Taxes
+§§ 44:201-44:222
+• 5 Powell on Real Property, by Richard R. Powell, Matthew
+Bender, 1989, with 2026 supplement (also available on
+Lexis).
+Chapter 39. Governmental Security Interests: Tax
+Liens and Environmental Liens
+§ 39.04. Enforcement of State and Local Land Liens
+[4] The Tax Sale
+[5] Redemption
+[6] Tax Deeds
+[7] Invalidating Tax Titles
+• LexisNexis Tax Practice Insights: Connecticut, 2d ed., by
+David F. Sherwood, 2010, LexisNexis.
+Tax Sales-14
+The Redeeming Party in a Tax Sale Pays Simple, Not
+Compound Interest on the Sale Price Plus the Overdue
+Taxes, Interest and Costs (p. 992)
+LAW REVIEWS: • Lieberman, Alan E. & Schatz, Louis B., Recent Connecticut
+Tax Law Developments, 89 Connecticut Bar Journal 4, p.
+Public access to law 245, 274-275 (2016).
+review databases is
+available on-site at
+each of our law • Cohen, Adam J., Revisions to Connecticut’s Municipal
+libraries. Revenue Collection Statutes, 24 Connecticut Lawyer no.
+2, pp. 26-27 (September 2013).
+• Peterson, Lowell Lee, The Levy and Sale of Tax Warrants
+in Connecticut: Clarification, 10 Connecticut Real Estate
+Law Journal no. 4, pp. 67-68 (November/December
+1992).
+• Peterson, Lowell Lee, The Levy and Sale of Tax Warrants
+in Connecticut, 10 Connecticut Real Estate Law Journal
+no. 3, pp. 37-45 (September/October 1992).
+Tax Sales-15

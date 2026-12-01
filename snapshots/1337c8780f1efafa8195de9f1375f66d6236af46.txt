@@ -837,8 +837,10 @@ November 25, 2026
 2298 N. Three B&#8217;s and K Road Sunbury OH 43074
 Vol. 46, Pg. 972
 26-CVE-01-0148
-$420,000.00
-$10,000.00
+RESCHEDULED
+RESCHEDULED
+RESCHEDULED
+RESCHEDULED
 November 25, 2026
 6360 W. Mohican Drive Powell OH 43065
 Vol. 928, Pg. 1016
@@ -853,13 +855,27 @@ Vol. 637, Pg. 722
 26-CVE-05-0795
 n/a
 $22,429.55
+Third Party
+$35,500.00
 Terms of sale for 219 Center Street only: This is a tax sale and will be held in person at 145 N. Union St. Delaware, Ohio 43015 at 10:00. Deposit due at time of sale in cash or certified check. If the property does not sell for enough to cover all court costs, buyer will be responsible for additional payment to cover court costs.
+December 16, 2026
+28 Hedgerow Lane Delaware OH 43015
+Vol. 915, Pg. 2074
+26-CVE-01-0132
+$177,000.00
+$5,000.00
 January 6, 2027
 6360 W. Mohican Drive Powell OH 43065
 Vol. 928, Pg. 1016
 25-CVE-04-0486
 $90,000.00
 $5,000.00
+January 27, 2027
+2298 N. Three B&#8217;s and K Road Sunbury OH 43074
+Vol. 46, Pg. 972
+26-CVE-01-0148
+$420,000.00
+$10,000.00
 Contact Information
 Administration
 1776 State Route 521

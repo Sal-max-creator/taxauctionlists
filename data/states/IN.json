@@ -50,8 +50,28 @@
         "url": null
       },
       "schedule_rule": "Tax Sales must be held no later than 171 days after the list is certified to the Auditor.",
-      "sales": [],
-      "next_sale_note": "The 2026 Treasurer Tax Sale (Sept 4-8, 2026, online at zeusauction.com) and the 2026 Commissioners Tax Sale (May 4-7, 2026, via onyxelectronics.com) have both already taken place. No 2027 dates are posted.",
+      "sales": [
+        {
+          "date": "2026-05-04",
+          "end_date": "2026-05-07",
+          "label": "2026 commissioners' tax sale (online)",
+          "source_url": "https://lakecountyin.gov/departments/auditor-taxsales/lake-county-commissioners-tax-sale",
+          "quote": "May 4 – May 7, 2026",
+          "registration_deadline": "February 4 – February 20, 2026, open 24 hours a day",
+          "register_by": "2026-02-20"
+        },
+        {
+          "date": "2026-09-04",
+          "end_date": "2026-09-08",
+          "time": "5:30 PM",
+          "label": "2026 treasurer tax sale (online)",
+          "source_url": "https://lakecountyin.gov/news-events/events/2026-lake-county-treasurer-tax-sale",
+          "quote": "Sale Date Friday, September 4th 5:30 pm, 2026 through Tuesday, September 8th 10:00 pm, 2026",
+          "registration_deadline": "Wednesday, July 22 2026 through Friday, August 14, 2026 ONLINE ONLY at zeusauction.com",
+          "register_by": "2026-08-14"
+        }
+      ],
+      "next_sale_note": "Both 2026 sales are over: the commissioners' tax sale ran May 4-7, 2026 and the treasurer tax sale ran Sept 4-8, 2026, both online. No 2027 commissioners' or treasurer sale dates are posted yet.",
       "how_to_bid": "The sale is conducted entirely online, with no in-person sale. Bidders register on the vendor's auction website during the posted window and pay a non-refundable $100 paddle fee for the treasurer sale; the commissioners sale charged $600 ($100 paddle fee plus $500 applied toward the minimum bid).",
       "sources": [
         {
@@ -62,13 +82,13 @@
         },
         {
           "url": "https://lakecountyin.gov/news-events/events/2026-lake-county-treasurer-tax-sale",
-          "read_on": "2026-10-27",
+          "read_on": "2026-12-03",
           "terms": "Same site as above.",
           "terms_url": "https://lakecountyin.gov/privacy-policy"
         },
         {
           "url": "https://lakecountyin.gov/departments/auditor-taxsales/lake-county-commissioners-tax-sale",
-          "read_on": "2026-10-27",
+          "read_on": "2026-12-03",
           "terms": "Same site as above.",
           "terms_url": "https://lakecountyin.gov/privacy-policy"
         }
@@ -88,8 +108,19 @@
         "url": null
       },
       "schedule_rule": null,
-      "sales": [],
-      "next_sale_note": "The 2026 tax sale has already taken place (\"The 2026 Tax Sale will be held September 16, 2026\"). No 2027 date or commissioners' certificate sale is posted.",
+      "sales": [
+        {
+          "date": "2026-09-16",
+          "time": "9:00 AM",
+          "label": "2026 tax sale (online)",
+          "source_url": "https://www.allencounty.in.gov/DocumentCenter/View/14415/26TSINFO-General",
+          "quote": "DATE OF SALE: Wednesday, September 16, 2026",
+          "registration_deadline": "Registration closes on September 15, 2026, at 12:00 p.m. EST",
+          "register_by": "2026-09-15",
+          "note": "The info sheet gives the time as \"9:00 a.m. EST until done\"."
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Sept 16, 2026, online) is over. No commissioners' certificate sale or 2027 tax sale date is posted.",
       "how_to_bid": "The sale runs online only through GovEase. Bidders create an account, complete the online registration documents (an IRS W-9 is required) and wait for approval, and can enter maximum bids ahead of time. Winners pay by noon on the next business day.",
       "sources": [
         {
@@ -100,7 +131,7 @@
         },
         {
           "url": "https://www.allencounty.in.gov/DocumentCenter/View/14415/26TSINFO-General",
-          "read_on": "2026-10-27",
+          "read_on": "2026-12-03",
           "terms": "not found",
           "terms_url": null
         },
@@ -126,13 +157,21 @@
         "url": null
       },
       "schedule_rule": null,
-      "sales": [],
-      "next_sale_note": "The 2026 sale has already taken place (\"The Hamilton County Tax Sale will be held on Thursday, October 8, 2026, at 10:00 AM\", Second Floor Historic Courtroom, 33 North 9th Street, Noblesville). No 2027 date or commissioners' certificate sale is posted.",
+      "sales": [
+        {
+          "date": "2026-10-08",
+          "time": "10:00 AM",
+          "label": "2026 tax sale (in person)",
+          "source_url": "https://www.hamiltoncounty.in.gov/452/",
+          "quote": "The Hamilton County Tax Sale will be held on Thursday, October 8, 2026, at 10:00 AM"
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Oct 8, 2026, in person in Noblesville) is over and its results are posted. No commissioners' certificate sale or 2027 date is posted.",
       "how_to_bid": "The page lists the sale at a physical courtroom and links to a separate bidder registration page, which we did not read. Owners can avoid the sale by paying the Treasurer in full by noon on the day before the sale.",
       "sources": [
         {
           "url": "https://www.hamiltoncounty.in.gov/452/",
-          "read_on": "2026-10-27",
+          "read_on": "2026-12-03",
           "terms": "Terms of Use: no explicit clause on copying or scraping; county 'warrants' no accuracy and anyone relying on the information 'does so at his or her own risk'. Copyright notice: 'All content © 2006-2026 Hamilton County, IN and its representatives. All rights reserved.' The county's tax sale listing app (secure2.hamiltoncounty.in.gov/TaxSale) has a separate GIS Usage Agreement, which we did not read.",
           "terms_url": "https://www.hamiltoncounty.in.gov/125"
         }
@@ -141,34 +180,43 @@
     {
       "county": "Marion",
       "slug": "marion",
-      "office": "Marion County Treasurer",
-      "phone": null,
-      "address": "Room 1022 City-County Building 200 E Washington Street Indianapolis, IN 46204",
+      "office": "Marion County Treasurer's Office",
+      "phone": "(317) 327-4444",
+      "address": "City-County Building, 200 E. Washington St., Suite 1001, Indianapolis, IN 46204",
       "website": "https://www.indy.gov/activity/prepare-for-a-tax-sale",
       "sale_type": "hybrid",
-      "format": "online",
-      "platform": {
-        "name": "GovEase (registration, per 2025 procedures document)",
-        "url": null
-      },
-      "schedule_rule": null,
+      "format": "unknown",
+      "platform": null,
       "sales": [],
-      "next_sale_note": "Unverified: indy.gov tax sale pages render by script and returned no content to our fetch. The only official document we could read is the 2025 procedures (sale Oct 6-10, 2025). No 2026 or 2027 date was confirmed.",
-      "how_to_bid": "According to the 2025 procedures, bidders register at Govease.com for a bidder number and post a $2,500 deposit for the regular sale. Parcels are offered in item order and go to the highest bidder at or above the minimum bid, and all sales are final. Confirm current rules on indy.gov.",
+      "next_sale_note": null,
       "sources": [
         {
-          "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/cmcuqak0p0fyx07lj60dyqcq6",
-          "read_on": "2026-10-27",
-          "terms": "not found (PDF on indy.gov's asset host; titled 'MARION COUNTY, INDIANA 2025 ONLINE TAX SALE INFORMATION AND PROCEDURES')",
-          "terms_url": null
-        },
-        {
           "url": "https://www.indy.gov/activity/prepare-for-a-tax-sale",
-          "read_on": "2026-10-27",
-          "terms": "not found (page content not readable without JavaScript)",
-          "terms_url": null
+          "read_on": "2026-12-03",
+          "terms": "RESTRICTIVE: indy.gov Privacy Policy, Intellectual Property: content is copyrighted by the City of Indianapolis & Marion County, and 'Before reproducing or otherwise using any content from the site, including images and graphics, users must obtain permission from the appropriate copyright holder.' Link only.",
+          "terms_url": "https://www.indy.gov/activity/privacy-policy"
         }
-      ]
+      ],
+      "evidence": [
+        {
+          "url": "https://www.indy.gov/activity/privacy-policy",
+          "quote": "Before reproducing or otherwise using any content from the site, including images and graphics, users must obtain permission from the appropriate copyright holder."
+        }
+      ],
+      "link_only": {
+        "reason": "indy.gov's policy says users must get permission from the copyright holder before reproducing or otherwise using any content from the site."
+      },
+      "notes": {
+        "withheld_sales": [
+          {
+            "date": "2026-10-13",
+            "end_date": "2026-10-16",
+            "label": "2026 online tax lien sale (GovEase)",
+            "source_url": "https://www.indy.gov/activity/prepare-for-a-tax-sale",
+            "quote": "2026 Online Tax Lien sale is scheduled to take place Tuesday, October 13 through Friday, October 16 from 9:00 am to 4:00 pm."
+          }
+        ]
+      }
     },
     {
       "county": "St. Joseph",
@@ -184,7 +232,16 @@
         "url": null
       },
       "schedule_rule": "The County holds two Tax Sales a year. They are advertised in the newspaper and online.",
-      "sales": [],
+      "sales": [
+        {
+          "date": "2026-09-01",
+          "end_date": "2026-09-02",
+          "time": "9:00 AM",
+          "label": "2026 treasurer tax sale (online)",
+          "source_url": "https://www.sjcindiana.gov/395/Tax-Sale-Notice",
+          "quote": "The public auction will begin on September 1, 2026 at 9:00 AM local time"
+        }
+      ],
       "next_sale_note": "The 2026 Treasurer Tax Sale has already taken place (\"The public auction will begin on September 1, 2026 at 9:00 AM local time\", closing September 2, 2026, online at zeusauction.com). No date is posted for the next Commissioners' sale (\"typically in the spring\") or the 2027 tax sale.",
       "how_to_bid": "The 2026 sale was an electronic sale at zeusauction.com. Bidders register and view listings through the Zeus Auction site, and each property has its own closing time posted on the auction site. Deposits and fees are not stated on the county pages. Properties sold at the spring Commissioners' sale have a 120-day redemption period.",
       "sources": [
@@ -223,7 +280,7 @@
       },
       "schedule_rule": null,
       "sales": [],
-      "next_sale_note": "The treasurer page lists \"June 30, 2026 – Annual Tax Sale delinquent list created\", with \"TBD – Annual Tax Sale\" and \"TBD – Commissioners Certificate Sale\". The county's 2026 tax sale advertisement PDF could not be read by our fetch, so no sale date is confirmed.",
+      "next_sale_note": "The treasurer page still lists both the annual tax sale and the commissioners' certificate sale as \"TBD\"; no dated 2026 or 2027 sale is posted on a county page we could read.",
       "how_to_bid": "The list of eligible properties is posted on the SRI tax sale website and the county website, and published in The Goshen News and The Wakarusa Tribune. The treasurer page points to the SRI website for how to register, a buyer handout, redemption information and applicable laws. Deposits and fees are not stated on the county page.",
       "sources": [
         {
@@ -248,19 +305,33 @@
         "url": null
       },
       "schedule_rule": null,
-      "sales": [],
-      "next_sale_note": "The 2026 tax sale has already taken place (\"Beginning 10:00 AM Local Time, September 18, 2026\", Tippecanoe Room of the Tippecanoe County Office Building). The latest commissioners' sale listed is \"2025 Commissioners' Sale - April 23, 2026\", also past. No 2027 dates are posted.",
+      "sales": [
+        {
+          "date": "2026-04-23",
+          "label": "2025 commissioners' certificate sale",
+          "source_url": "https://www.tippecanoe.in.gov/199/Tax-Sales",
+          "quote": "2025 Commissioners' Sale - April 23, 2026"
+        },
+        {
+          "date": "2026-09-18",
+          "time": "10:00 AM",
+          "label": "2026 tax sale (in person)",
+          "source_url": "https://www.tippecanoe.in.gov/DocumentCenter/View/53944",
+          "quote": "Beginning 10:00 AM Local Time, September 18, 2026"
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Sept 18, 2026) and the last commissioners' sale (April 23, 2026) are both over. No commissioners' sale for the 2026 list or any 2027 date is posted yet.",
       "how_to_bid": "Per the 2026 notice, the sale was held in person at the Tippecanoe County Office Building, Tippecanoe Room, with SRI posting location updates and the property list. Bidders register online through SRI and should arrive at least 30 minutes before the start time. Deposits are not stated. For redemption or taking title, contact the Auditor's Office at 765-423-9207.",
       "sources": [
         {
           "url": "https://www.tippecanoe.in.gov/199/Tax-Sales",
-          "read_on": "2026-10-27",
+          "read_on": "2026-12-03",
           "terms": "No Terms of Use or Disclaimer link; copyright page says 'All content © 2006-2026 Tippecanoe County, IN and its representatives. All rights reserved.' with no clause on reuse. The Privacy Policy page returned an error to our fetch.",
           "terms_url": "https://www.tippecanoe.in.gov/site/copyright"
         },
         {
           "url": "https://www.tippecanoe.in.gov/DocumentCenter/View/53944",
-          "read_on": "2026-10-27",
+          "read_on": "2026-12-03",
           "terms": "Same site as above (2026 Tax Sale Ad).",
           "terms_url": "https://www.tippecanoe.in.gov/site/copyright"
         },
@@ -287,7 +358,7 @@
       },
       "schedule_rule": null,
       "sales": [],
-      "next_sale_note": "The county page shows only the last sale (\"Porter County's 2025 Tax Sale was held October 14th, 2025 at 10:00 CST\"). No 2026 or 2027 tax sale date and no certificate sale date are posted.",
+      "next_sale_note": "The county page still shows only the 2025 tax sale (Oct 14, 2025). No 2026 or 2027 tax sale or certificate sale date is posted.",
       "how_to_bid": "SRI Incorporated of Indianapolis conducts the sales, and the county urges bidders to read SRI's Lien Buyer Handout for noticing and other requirements. Under Porter County Ordinance No. 00-7, sale results are open to examination in person at the Auditor's office and are not distributed electronically. Owners can avoid the sale by paying the Treasurer ((219) 465-3470) in certified funds before the sale.",
       "sources": [
         {
@@ -325,7 +396,7 @@
       },
       "schedule_rule": "typically held each year in September or October at the Hendricks County Government Center.",
       "sales": [],
-      "next_sale_note": "The county page was last updated for 2025 (\"THE 2025 TAX SALE WILL BE HELD ON SEPTEMBER 26, 2025 AT 10:00 AM.\"). No 2026 or 2027 date and no commissioners' certificate sale information is posted.",
+      "next_sale_note": "The county page was last updated for the 2025 sale (Sept 26, 2025). No 2026 or 2027 tax sale or commissioners' certificate sale date is posted.",
       "how_to_bid": "Hendricks County partners with SRI Tax Sale Services to run the sale, and the current list is available through SRI. Registration, deposits and fees are not stated on the county pages. Owners whose property was sold can contact the Auditor's office at 317-745-9300 about redemption.",
       "sources": [
         {
@@ -362,14 +433,29 @@
         "url": null
       },
       "schedule_rule": null,
-      "sales": [],
-      "next_sale_note": "No 2026 or 2027 tax sale date is posted on the county page. The only dated item is a '03-09-2026 Notice of Commissioners' Certificate Sale' (past). The tax sale listing is on SRI's site.",
+      "sales": [
+        {
+          "date": "2026-03-09",
+          "time": "10:00 AM",
+          "label": "Commissioners' certificate sale",
+          "source_url": "https://www.madisoncounty.in.gov/_files/ugd/5a2bef_43345fbdf18a4e5392a889ef17dffd39.pdf",
+          "quote": "by public auction on March 9, 2026 at 10:00 AM Courthouse Time at Millcreek Civic Center,",
+          "note": "Held at Millcreek Civic Center, 403 W. Main St., Chesterfield; the notice (dated 01/16/2026) says officials could switch it to an online sale at zeusauction.com."
+        }
+      ],
+      "next_sale_note": "The last commissioners' certificate sale was March 9, 2026 (past). The county page posts no 2026 or 2027 tax sale date; listings are on SRI's site.",
       "how_to_bid": "The county's tax sale page links to the SRI Tax Sale listing for properties offered. Registration, deposits, fees and format are not stated on the county page. For tax sale help, call the county's tax sale contact at 765-641-9422.",
       "sources": [
         {
           "url": "https://www.madisoncounty.in.gov/tax-sale",
           "read_on": "2026-10-27",
           "terms": "Disclaimer page: information is 'for general information purposes only', with no warranties of completeness or accuracy and reliance 'strictly at your own risk'. Footer: '© Copyright 2026 Madison County Government'. No reuse, redistribution or scraping clause found.",
+          "terms_url": "https://www.madisoncounty.in.gov/disclaimer"
+        },
+        {
+          "url": "https://www.madisoncounty.in.gov/_files/ugd/5a2bef_43345fbdf18a4e5392a889ef17dffd39.pdf",
+          "read_on": "2026-12-03",
+          "terms": "Same site as above (Notice of Commissioners' Certificate Sale linked from the county tax sale page; the link redirects to the site's Wix file host).",
           "terms_url": "https://www.madisoncounty.in.gov/disclaimer"
         }
       ]
@@ -388,13 +474,22 @@
         "url": "https://zeusauction.com/"
       },
       "schedule_rule": null,
-      "sales": [],
-      "next_sale_note": "The 2026 online tax sale (Friday, September 18, 2026, payment due Tuesday, September 22, 2026) is past. No 2027 date and no tax certificate sale date are posted.",
+      "sales": [
+        {
+          "date": "2026-09-18",
+          "time": "10:00 AM",
+          "label": "2026 tax sale (online)",
+          "source_url": "https://hancockin.gov/606/Tax-Sale",
+          "quote": "The online sale will be held on Friday, September 18, 2026, starting at 10 am.",
+          "note": "Payment was due by noon EST Tuesday, September 22, 2026."
+        }
+      ],
+      "next_sale_note": "The 2026 online tax sale (Sept 18, 2026) is over. No tax certificate sale or 2027 date is posted.",
       "how_to_bid": "Hancock County holds an annual tax sale and tax certificate sale online at zeusauction.com, conducted by SRI Inc. Create an account, then register for the Hancock County sale specifically (SRI: 800-800-9588). Parcels close in batches. The minimum bid is the total of all delinquencies, the tax sale fee and the current year taxes. Payment is by cash, cashier's check, certified funds or wire transfer; no personal checks. In 2026, payment was due by noon on the Tuesday after the sale.",
       "sources": [
         {
           "url": "https://hancockin.gov/606/Tax-Sale",
-          "read_on": "2026-10-27",
+          "read_on": "2026-12-03",
           "terms": "Copyright Notices page: 'All content © 2006-2026 Hancock County, IN and its representatives. All rights reserved.' No reuse, redistribution or scraping clause found. Footer also links a Privacy Policy (not read); no disclaimer or terms link.",
           "terms_url": "https://hancockin.gov/copyright"
         },
@@ -430,13 +525,21 @@
         "url": "https://sriservices.com/"
       },
       "schedule_rule": "the annual tax sale is typically held in October",
-      "sales": [],
-      "next_sale_note": "No dated 2026 or 2027 tax sale is posted on the county's page; it says the annual tax sale is typically held in October. The Commissioner's Certificate Sale listed for March 18, 2026 is past.",
+      "sales": [
+        {
+          "date": "2026-03-18",
+          "label": "Commissioners' certificate sale",
+          "source_url": "https://laporteco.in.gov/residents/county-treasurer/real-estate-tax-sale/",
+          "quote": "Commissioner’s Certificate Sale 3_18_2026",
+          "note": "Date taken from the title of the linked notice on the county page; the notice itself (a .docx) could not be read."
+        }
+      ],
+      "next_sale_note": "The commissioners' certificate sale of March 18, 2026 is past, and the county has posted a 2026 tax sale advertisement (a Word file we could not read), so the 2026 sale date isn't confirmed here. No 2027 date is posted.",
       "how_to_bid": "Bidders must register with SRI before the sale; the property list is published on SRI's tax sale website as part of the required public notice. A $220.00 tax sale administration fee is added to a property's delinquent amount once it is scheduled. For tax sale procedures and redemption, call the Auditor's Office at 219-326-6808 Ext. 2004.",
       "sources": [
         {
           "url": "https://laporteco.in.gov/residents/county-treasurer/real-estate-tax-sale/",
-          "read_on": "2026-10-28",
+          "read_on": "2026-12-03",
           "terms": "No terms, disclaimer, legal, privacy or copyright link in the footer; footer reads 'Maintained by © La Porte County Online Government'. No reuse restriction found."
         }
       ],
@@ -466,7 +569,7 @@
       },
       "schedule_rule": null,
       "sales": [],
-      "next_sale_note": "No dated tax sale or commissioners' certificate sale is posted on the Treasurer's page; property listings are on SRI's site.",
+      "next_sale_note": "Neither the Treasurer's nor the Auditor's page posts a dated tax sale or commissioners' certificate sale; both point to SRI for sale information.",
       "how_to_bid": "Parcels with delinquent taxes are offered at a tax certificate sale; successful bidders get a lien on the parcel through a Tax Sale Certificate issued by the County Auditor. Listings of available properties are on SRI's site. Call the Treasurer's Office at 812-285-6205 with questions.",
       "sources": [
         {
@@ -501,13 +604,21 @@
         "url": "https://sriservices.com/"
       },
       "schedule_rule": null,
-      "sales": [],
-      "next_sale_note": "The 2026 tax sale was held Wednesday, September 16, 2026 (past). No date is posted for the next commissioners' certificate sale; the latest one listed is the 2024 Commissioners' Sale, advertised in April 2025.",
+      "sales": [
+        {
+          "date": "2026-09-16",
+          "label": "2026 tax sale (in person)",
+          "source_url": "https://www.co.steuben.in.us/departments/auditor/tax_sale.php",
+          "quote": "The 2026 Tax Sale will be held on Wednesday, September 16th, 2026",
+          "note": "The page says the redemption period for 2026 certificates expires Thursday, September 16th, 2027."
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Sept 16, 2026) is over. No commissioners' certificate sale is posted after the June 5, 2025 one, and no 2027 date is posted.",
       "how_to_bid": "The county tax sale is held in person in the Multi-Purpose Room in the basement of the Community Center Building, 317 S. Wayne St., Angola, and continues until all tracts have been offered. Register online through SRI, or on the morning of the sale if you have no internet access; arrive at least 30 minutes before the start to get a bid number, and bring the registration form and a W-9 if you registered online. Updates are posted on SRI's site before the sale. Deposit and fees are not stated. To redeem, call the Auditor's Office for the amount; only certified funds are accepted, payable to the Steuben County Treasurer. The page also has registration instructions for the online commissioners' sale.",
       "sources": [
         {
           "url": "https://www.co.steuben.in.us/departments/auditor/tax_sale.php",
-          "read_on": "2026-10-28",
+          "read_on": "2026-12-03",
           "terms": "No terms, disclaimer, legal, privacy or copyright link in the footer (site 'Powered by revize.', a link to the vendor's home page, not a terms page). No reuse restriction found.",
           "terms_url": null
         }
@@ -524,6 +635,810 @@
         {
           "url": "https://www.co.steuben.in.us/departments/auditor/tax_sale.php",
           "quote": "Cash, Cashiers Check, or Money Order."
+        }
+      ]
+    },
+    {
+      "county": "Vigo",
+      "slug": "vigo",
+      "office": "Vigo County Auditor",
+      "phone": null,
+      "address": null,
+      "website": "https://www.vigocounty.in.gov/egov/documents/1769177825_36315.pdf",
+      "sale_type": "hybrid",
+      "format": "in person",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [
+        {
+          "date": "2026-03-25",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2026 commissioners' certificate sale",
+          "source_url": "https://www.vigocounty.in.gov/egov/documents/1769177825_36315.pdf",
+          "quote": "by public auction on March 25, 2026 at 10:00 AM Courthouse Time at Terre Haute Convention Center",
+          "note": "Held in person at the Terre Haute Convention Center (Ballroom D, 800 Wabash Ave); the notice allowed officials to move it online."
+        }
+      ],
+      "next_sale_note": "The March 25, 2026 commissioners' certificate sale is past. The county also posted a 2026 tax sale notice, but it could not be read, and no 2027 commissioners' certificate sale date was found.",
+      "how_to_bid": "The commissioners' certificate sale is a live auction at the Terre Haute Convention Center, though county officials may switch it to an online sale on zeusauction.com. The property list and any location changes are posted through SRI, and later notices go on the county's website. Business-entity bidders must give the County Treasurer a Certificate of Existence or Foreign Registration Statement.",
+      "sources": [
+        {
+          "url": "https://www.vigocounty.in.gov/egov/documents/1769177825_36315.pdf",
+          "read_on": "2026-12-03",
+          "terms": "No terms of use, disclaimer or copyright link could be found on the Vigo County pages read (county-run CMS at vigocounty.in.gov); terms page could not be read. Kept as a plain county CMS site with no terms link.",
+          "terms_url": null
+        },
+        {
+          "url": "https://www.vigocounty.in.gov/category",
+          "read_on": "2026-12-03",
+          "terms": "Page text showed no terms, disclaimer or copyright links.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.vigocounty.in.gov/egov/documents/1769177825_36315.pdf",
+          "quote": "the public auction will be conducted as an electronic sale under IC 6-1.1-24-2(b)10 at www.zeusauction.com"
+        }
+      ]
+    },
+    {
+      "county": "Monroe",
+      "slug": "monroe",
+      "office": "Monroe County Treasurer",
+      "phone": null,
+      "address": "Monroe County Court House, 100 W Kirkwood Ave, Bloomington, IN 47404",
+      "website": "https://www.in.gov/counties/monroe/departments/auditor/tax-sale",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://www.in.gov/counties/monroe/departments/auditor/tax-sale",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Monroe County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Howard",
+      "slug": "howard",
+      "office": "Howard County Auditor",
+      "phone": "765-456-2215",
+      "address": "Howard County Administration Center, 220 North Main Street, Kokomo, IN 46901",
+      "website": "https://secure.in.gov/counties/howard/departments/auditors-office",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://secure.in.gov/counties/howard/departments/auditors-office",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Howard County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Floyd",
+      "slug": "floyd",
+      "office": "Floyd County Auditor",
+      "phone": "812-948-5433",
+      "address": "120 West Spring Street, Suite 200, New Albany, IN 47150",
+      "website": "https://www.in.gov/counties/floyd/department/auditors-office",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://www.in.gov/counties/floyd/department/auditors-office",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Floyd County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Grant",
+      "slug": "grant",
+      "office": "Grant County Auditor",
+      "phone": "765-668-6552",
+      "address": null,
+      "website": "https://www.in.gov/counties/grant/county-offices/treasurers/tax-sale/",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://www.in.gov/counties/grant/county-offices/treasurers/tax-sale/",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Grant County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Noble",
+      "slug": "noble",
+      "office": "Noble County Auditor",
+      "phone": null,
+      "address": "109 N York St, Albion, IN 46701",
+      "website": "https://www.in.gov/counties/noble/auditor/tax-information/",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://www.in.gov/counties/noble/auditor/tax-information/",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Noble County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Shelby",
+      "slug": "shelby",
+      "office": "Shelby County Auditor",
+      "phone": "317-392-6310",
+      "address": "25 W. Polk St., Room 104, Shelbyville, IN 46176",
+      "website": "https://www.in.gov/counties/shelby/auditor/tax-sale",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://www.in.gov/counties/shelby/auditor/tax-sale",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Shelby County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Decatur",
+      "slug": "decatur",
+      "office": "Decatur County Auditor",
+      "phone": "812-663-2570",
+      "address": "150 Courthouse Square, Suite 133, Greensburg, IN 47240",
+      "website": "https://decaturcounty.in.gov/wp-content/uploads/2026/08/2nd-Advertisement-08-18-26.pdf",
+      "sale_type": "hybrid",
+      "format": "in person",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [
+        {
+          "date": "2026-03-25",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2025 commissioners' certificate sale (held 2026)",
+          "source_url": "https://decaturcounty.in.gov/wp-content/uploads/2026/02/Decatur-County-2025-Certificate-Sale-Third-Advertisement.pdf",
+          "quote": "by public auction on 03/25/2026 at 10:00 AM",
+          "note": "Held in the County Courthouse meeting room by the Decatur County Commissioners; the notice said it could move online at local officials' discretion."
+        },
+        {
+          "date": "2026-09-25",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2026 tax sale",
+          "source_url": "https://decaturcounty.in.gov/wp-content/uploads/2026/08/2nd-Advertisement-08-18-26.pdf",
+          "quote": "Beginning 10:00 AM Local Time, September 25, 2026",
+          "note": "Set for the County Courthouse meeting room, with the option to switch to an online sale on the same date and time."
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Sept 25, 2026) and the spring 2026 commissioners' certificate sale (March 25, 2026) are past. No 2027 commissioners' certificate sale or 2027 tax sale date is posted on the county site yet.",
+      "how_to_bid": "Decatur County's sales are run with SRI: bidders register online through SRI and bring their registration form and a W-9 to the sale, arriving early to get a bid number. Sales are held in the County Courthouse meeting room in Greensburg but may be switched to an online auction at the county's discretion. Business entities must show a Certificate of Existence or Foreign Registration Statement. Contact the Decatur County Auditor's office at 812-663-2570.",
+      "sources": [
+        {
+          "url": "https://decaturcounty.in.gov/wp-content/uploads/2026/08/2nd-Advertisement-08-18-26.pdf",
+          "read_on": "2026-12-03",
+          "terms": "County-run WordPress site (Scheidler Web Solutions); footer has no terms of use, disclaimer or legal link, only a copyright line. No reuse restriction found.",
+          "terms_url": null
+        },
+        {
+          "url": "https://decaturcounty.in.gov/wp-content/uploads/2026/02/Decatur-County-2025-Certificate-Sale-Third-Advertisement.pdf",
+          "read_on": "2026-12-03",
+          "terms": "Same county site; no terms of use page found.",
+          "terms_url": null
+        },
+        {
+          "url": "https://decaturcounty.in.gov/auditor",
+          "read_on": "2026-12-03",
+          "terms": "Footer links only Sitemap, Employee Email Login, Machine Readable Files and the web designer; no terms of use or disclaimer.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://decaturcounty.in.gov/wp-content/uploads/2026/08/2nd-Advertisement-08-18-26.pdf",
+          "quote": "twenty-five dollars ($25) for postage and publication costs"
+        },
+        {
+          "url": "https://decaturcounty.in.gov/wp-content/uploads/2026/02/Decatur-County-2025-Certificate-Sale-Third-Advertisement.pdf",
+          "quote": "The Decatur County Commissioners will accept bids"
+        }
+      ]
+    },
+    {
+      "county": "Posey",
+      "slug": "posey",
+      "office": "Posey County Auditor",
+      "phone": "812-838-1300",
+      "address": null,
+      "website": "https://www.poseycountyin.gov/wp-content/uploads/2026/07/notice-of-real-property-tax-sale-2026.pdf",
+      "sale_type": "hybrid",
+      "format": "in person",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [
+        {
+          "date": "2026-08-31",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2026 tax sale",
+          "source_url": "https://www.poseycountyin.gov/wp-content/uploads/2026/07/notice-of-real-property-tax-sale-2026.pdf",
+          "quote": "Such sale will be held on 08/31/2026 at the Hovey House, Commissioners' Room",
+          "note": "In person at the Hovey House in Mount Vernon, with the option to switch to an online sale on the same date and time."
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Aug 31, 2026) is past. No 2027 tax sale or commissioners' certificate sale date is posted on the county site yet.",
+      "how_to_bid": "Posey County's tax sale is run with SRI. Bidders arrive at least 30 minutes early on sale day with their registration form and a W-9; the sale is held at the Hovey House Commissioners' Room in Mount Vernon but may switch to an online auction at local officials' discretion. Minimum bids include a $25 postage and publication charge. Contact the Posey County Auditor's office at 812-838-1300.",
+      "sources": [
+        {
+          "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/07/notice-of-real-property-tax-sale-2026.pdf",
+          "read_on": "2026-12-03",
+          "terms": "County-run site; footer has only a Privacy Policy link and 'Copyright © 2025 - POSEY COUNTY GOVERNMENT, INDIANA'. The privacy policy covers privacy only and says nothing about reusing site content.",
+          "terms_url": "https://www.poseycountyin.gov/privacy-policy/"
+        },
+        {
+          "url": "https://www.poseycountyin.gov/about-us/auditors-office/",
+          "read_on": "2026-12-03",
+          "terms": "Same site; no terms of use or disclaimer link.",
+          "terms_url": "https://www.poseycountyin.gov/privacy-policy/"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/07/notice-of-real-property-tax-sale-2026.pdf",
+          "quote": "Please bring your registration form and W9 form with you the morning of the tax sale."
+        },
+        {
+          "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/07/notice-of-real-property-tax-sale-2026.pdf",
+          "quote": "For certificates struck to the county, the period of redemption may expire Tuesday, December 29, 2026."
+        }
+      ]
+    },
+    {
+      "county": "Perry",
+      "slug": "perry",
+      "office": "Perry County Auditor",
+      "phone": "812-547-6427",
+      "address": "2219 Payne Street, Tell City, IN 47586",
+      "website": "https://perrycounty.in.gov/wp-content/uploads/2026/07/Perry-3rd-Ad-Updated.pdf",
+      "sale_type": "hybrid",
+      "format": "in person",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [
+        {
+          "date": "2026-08-26",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2026 tax sale",
+          "source_url": "https://perrycounty.in.gov/wp-content/uploads/2026/07/Perry-3rd-Ad-Updated.pdf",
+          "quote": "Such sale will be held on 08/26/2026 at the Commissioners' Meeting Room",
+          "note": "In person in the Commissioners' Meeting Room, with the option to switch to an online sale on the same date and time."
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Aug 26, 2026) is past. No 2027 tax sale or commissioners' certificate sale date is posted on the county site yet.",
+      "how_to_bid": "Perry County's tax sale is run with SRI: bidders can register online through SRI and bring their registration form and a W-9 on sale day, arriving at least 30 minutes early. Business entities must provide a Certificate of Existence or Foreign Registration Statement. Minimum bids include a $50 postage and publication charge, and the sale may switch to an online auction at local officials' discretion. Contact the Perry County Auditor's office in Tell City at 812-547-6427.",
+      "sources": [
+        {
+          "url": "https://perrycounty.in.gov/wp-content/uploads/2026/07/Perry-3rd-Ad-Updated.pdf",
+          "read_on": "2026-12-03",
+          "terms": "County-run site; footer has no terms of use, disclaimer or privacy link, only '2025 Perry County Government. All Rights Reserved.' No reuse restriction found.",
+          "terms_url": null
+        },
+        {
+          "url": "https://perrycounty.in.gov/wp-content/uploads/2026/07/Notice-of-Real-Property-Tax-Sale.pdf",
+          "read_on": "2026-12-03",
+          "terms": "Same county site; no terms page found.",
+          "terms_url": null
+        },
+        {
+          "url": "https://perrycounty.in.gov/?p=1368",
+          "read_on": "2026-12-03",
+          "terms": "Auditor's Office page; footer has copyright line only, no terms or disclaimer.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://perrycounty.in.gov/wp-content/uploads/2026/07/Notice-of-Real-Property-Tax-Sale.pdf",
+          "quote": "fifty dollars ($50) for postage and publication costs"
+        },
+        {
+          "url": "https://perrycounty.in.gov/wp-content/uploads/2026/07/Notice-of-Real-Property-Tax-Sale.pdf",
+          "quote": "Please bring your registration form and W9 form with you the morning of the tax sale."
+        }
+      ]
+    },
+    {
+      "county": "Wells",
+      "slug": "wells",
+      "office": "Wells County Treasurer",
+      "phone": "260-824-6512",
+      "address": "102 W. Market Street, Suite 204, Bluffton, IN 46714",
+      "website": "https://www.wellscounty.org/treasurer/",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": {
+        "name": "SRI",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [],
+      "next_sale_note": "The county's treasurer page says the 2027 tax sale date is still to be determined, with details to be posted through SRI when available. No 2026 sale date is posted on the county's own pages.",
+      "how_to_bid": "Wells County points bidders to SRI for tax sale information and registration once the sale is scheduled. For redemption amounts or questions, contact the Wells County Treasurer at 260-824-6512 or the Auditor at 260-824-6470, both at 102 W. Market Street in Bluffton.",
+      "sources": [
+        {
+          "url": "https://www.wellscounty.org/treasurer/",
+          "read_on": "2026-12-03",
+          "terms": "County-run site (Claghorn Designs); footer has only a Privacy Policy link and '© Copyright 2026 Wells County Government'. The privacy policy covers visitor data only and sets no terms on reusing site content.",
+          "terms_url": "https://wellscounty.org/privacy-policy/"
+        },
+        {
+          "url": "https://www.wellscounty.org/auditor/",
+          "read_on": "2026-12-03",
+          "terms": "Same site; no terms of use or disclaimer link.",
+          "terms_url": "https://wellscounty.org/privacy-policy/"
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.wellscounty.org/treasurer/",
+          "quote": "The 2027 tax sale is TBD"
+        },
+        {
+          "url": "https://www.wellscounty.org/auditor/",
+          "quote": "For information about Wells County Tax Sales log into SRI Inc."
+        }
+      ]
+    },
+    {
+      "county": "Ripley",
+      "slug": "ripley",
+      "office": "Ripley County Auditor",
+      "phone": "812-689-6311",
+      "address": "Ripley County Annex Building, 102 W. First North St., Versailles, IN 47042",
+      "website": "https://ripleycounty.in.gov/auditor/tax-sale-information/",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": {
+        "name": "SRI",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [],
+      "next_sale_note": "Ripley County's tax sale page links to SRI for auction details and does not post a 2026 or 2027 sale date. No upcoming tax sale or commissioners' certificate sale date is posted on the county site.",
+      "how_to_bid": "Ripley County runs its tax sale through SRI, and its tax sale page links to SRI's auction information. Buyers who later file Form 137B for costs must wait 30 days after the sale, and the county caps attorney/notice fees at $475 and title search costs at $250. Redemption amounts are available by calling the Auditor's office at 812-689-6311.",
+      "sources": [
+        {
+          "url": "https://ripleycounty.in.gov/auditor/tax-sale-information/",
+          "read_on": "2026-12-03",
+          "terms": "County-run site (Scheidler Web Solutions); footer has only 'Copyright © 2026 Ripley County, Indiana' and no terms, disclaimer or privacy link. No reuse restriction found.",
+          "terms_url": null
+        },
+        {
+          "url": "https://ripleycounty.in.gov/auditor",
+          "read_on": "2026-12-03",
+          "terms": "Same site; no terms page.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://ripleycounty.in.gov/auditor/tax-sale-information/",
+          "quote": "A 137B can not be filed with the Auditor's Office until 30 days after the tax sale."
+        },
+        {
+          "url": "https://ripleycounty.in.gov/auditor/tax-sale-information/",
+          "quote": "Tax Sale Redemption amounts can be given by calling our office."
+        }
+      ]
+    },
+    {
+      "county": "Delaware",
+      "slug": "delaware",
+      "office": "Delaware County Auditor, Tax Sale Department",
+      "phone": "(765) 747-7717",
+      "address": null,
+      "website": "https://delawarecounty.in.gov/tax-sale/",
+      "sale_type": "hybrid",
+      "format": "in person",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": "Delaware County conducts one tax sale each year in the fall, typically in October.",
+      "sales": [
+        {
+          "date": "2026-10-14",
+          "end_date": null,
+          "time": "9:00 AM",
+          "label": "2026 tax sale (in person)",
+          "source_url": "https://delawarecounty.in.gov/2026-delaware-county-tax-sale/",
+          "quote": "The 2026 Delaware County Tax Sale will be held in person on Wednesday, October 14, 2026, at 9:00 a.m. at the Delaware County Fairgrounds.",
+          "registration_deadline": "12:00 p.m. (noon) on Friday, October 9, 2026",
+          "register_by": "2026-10-09",
+          "note": "Held at Heartland Hall, Delaware County Fairgrounds, 1210 N. Wheeling Avenue, Muncie. Bidders registered through SRI's zeusauction.com."
+        }
+      ],
+      "next_sale_note": "The October 14, 2026 tax sale is past. The county says it holds one tax sale each fall, typically in October; no 2027 date is posted yet.",
+      "how_to_bid": "Pre-register with SRI on zeusauction.com before the county's deadline, then bid in person at the sale. The county posts a property list and a map of properties on its Tax Sale Department page before the sale. The Auditor's Tax Sale Department also handles commissioners' deed sales.",
+      "sources": [
+        {
+          "url": "https://delawarecounty.in.gov/tax-sale/",
+          "read_on": "2026-12-03",
+          "terms": "No terms of use, disclaimer or copyright link in the footer or sitemap of delawarecounty.in.gov (county-run ProudCity site). Kept as a plain county site with no terms.",
+          "terms_url": null
+        },
+        {
+          "url": "https://delawarecounty.in.gov/2026-delaware-county-tax-sale/",
+          "read_on": "2026-12-03",
+          "terms": "Same county site; no terms of use or disclaimer link found.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://delawarecounty.in.gov/tax-sale/",
+          "quote": "Delaware County conducts one tax sale each year in the fall, typically in October."
+        }
+      ]
+    },
+    {
+      "county": "DeKalb",
+      "slug": "dekalb",
+      "office": "DeKalb County Auditor",
+      "phone": "260-925-2362",
+      "address": "100 S Main St, Courthouse, Auburn, IN 46706",
+      "website": "https://www.co.dekalb.in.us/department/division.php?structureid=53",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [],
+      "next_sale_note": "DeKalb's 2026 tax sale has passed, but its 2026 notice could not be opened, so no 2026 date is listed here. No 2027 tax sale or commissioners' certificate sale date is posted yet.",
+      "how_to_bid": "The county's tax sale page points bidders to SRI's tax sale site for the property list and registration. The 2025 sale notice in the county's document center described an online auction on zeusauction.com with a registration window before the sale. Questions go to the Auditor's office in the Auburn courthouse at 260-925-2362.",
+      "sources": [
+        {
+          "url": "https://www.co.dekalb.in.us/department/division.php?structureid=53",
+          "read_on": "2026-12-03",
+          "terms": "No terms of use, disclaimer or legal link was found on the county site (plain county CMS); nothing restricting reuse was seen.",
+          "terms_url": null
+        },
+        {
+          "url": "https://www.co.dekalb.in.us/egov/apps/document/center.egov?view=item&id=9665",
+          "read_on": "2026-12-03",
+          "terms": "Same county site; no terms link found.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.co.dekalb.in.us/department/division.php?structureid=53",
+          "quote": "Use the links below for more information on property taxes and SRI Tax Sale:"
+        }
+      ]
+    },
+    {
+      "county": "Putnam",
+      "slug": "putnam",
+      "office": "Putnam County Auditor",
+      "phone": "765-653-5513",
+      "address": "Putnam County Courthouse, 1 West Washington, Greencastle, IN 46135",
+      "website": "https://co.putnam.in.us/auditor/tax-and-certificate-sale",
+      "sale_type": "hybrid",
+      "format": "in person",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [
+        {
+          "date": "2026-09-10",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2026 tax sale (in person)",
+          "source_url": "https://co.putnam.in.us/auditor/tax-and-certificate-sale",
+          "quote": "September 10, 2026 at 10:00AM",
+          "note": "The county's sale notice put the sale in the courthouse lobby and said officials could move it online."
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Sept 10) is past. No 2027 tax sale or commissioners' certificate sale date is posted yet.",
+      "how_to_bid": "Register online through SRI about 30 days before the sale, or in person at the courthouse from 8:30 AM on sale day. Winning bids are paid by check, cash or credit/debit card by 2 PM on the day of the sale. SRI posts the certified property list about 60 days ahead; questions go to the Auditor's office at 765-653-5513, option 1.",
+      "sources": [
+        {
+          "url": "https://co.putnam.in.us/auditor/tax-and-certificate-sale",
+          "read_on": "2026-12-03",
+          "terms": "No terms of use or disclaimer link; footer shows only 'Copyright © 2023 Putnam County Indiana' and a web-vendor credit. Nothing restricting reuse.",
+          "terms_url": null
+        },
+        {
+          "url": "https://irp.cdn-website.com/238c8e41/files/uploaded/Putnam+County+2026+Tax+Sale+-+Advertisement.pdf",
+          "read_on": "2026-12-03",
+          "terms": "County's 2026 tax sale notice, linked from the county tax sale page; same site, no terms link.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://irp.cdn-website.com/238c8e41/files/uploaded/Putnam+County+2026+Tax+Sale+-+Advertisement.pdf",
+          "quote": "Such sale will be held on 09/10/2026 at the Lobby of Courthouse"
+        },
+        {
+          "url": "https://co.putnam.in.us/auditor/tax-and-certificate-sale",
+          "quote": "Forms of payment include check, cash, or credit/debit card"
+        }
+      ]
+    },
+    {
+      "county": "Harrison",
+      "slug": "harrison",
+      "office": "Harrison County Auditor",
+      "phone": "812-738-8241",
+      "address": "245 Atwood St NE, Suite 211, Corydon, IN 47112",
+      "website": "https://www.in.gov/counties/harrison/departments/auditor",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://www.in.gov/counties/harrison/departments/auditor",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Harrison County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Knox",
+      "slug": "knox",
+      "office": "Knox County Auditor",
+      "phone": "812-885-2502",
+      "address": "111 North 7th Street, Vincennes, IN 47591",
+      "website": "https://knoxcounty.in.gov",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "schedule_rule": null,
+      "sales": [
+        {
+          "date": "2026-10-07",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2026 tax sale",
+          "source_url": "https://knoxcounty.in.gov",
+          "quote": "Property Tax Sale - October 7, 2026 @ 10am"
+        }
+      ],
+      "next_sale_note": "The 2026 tax sale (Oct 7) is past. No 2027 tax sale or commissioners' certificate sale date is posted yet.",
+      "how_to_bid": "The county homepage posts the tax sale date with a link to the full property list. The Auditor's office in Vincennes runs tax sales and redemptions; the county pages don't spell out registration or deposit rules, so bidders should call the Auditor at 812-885-2502.",
+      "sources": [
+        {
+          "url": "https://knoxcounty.in.gov",
+          "read_on": "2026-12-03",
+          "terms": "No terms of use, disclaimer or privacy link; footer shows only 'Knox County, Indiana ©'. Nothing restricting reuse.",
+          "terms_url": null
+        },
+        {
+          "url": "https://knoxcounty.in.gov/county-departments/auditor",
+          "read_on": "2026-12-03",
+          "terms": "Same county site; no terms link (only a web-vendor credit).",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://knoxcounty.in.gov/county-departments/auditor",
+          "quote": "The Auditor also handles tax sales and sales redemptions."
+        }
+      ]
+    },
+    {
+      "county": "Cass",
+      "slug": "cass",
+      "office": "Cass County Auditor",
+      "phone": "574-753-7720",
+      "address": "200 Court Park, Room 105, Logansport, IN",
+      "website": "https://secure.in.gov/counties/cass/departments/auditor",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://secure.in.gov/counties/cass/departments/auditor",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Cass County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Wabash",
+      "slug": "wabash",
+      "office": "Wabash County Auditor",
+      "phone": "260-563-0661",
+      "address": "1 W Hill St Ste 103, Wabash, IN 46992",
+      "website": "https://www.in.gov/counties/wabash/departments/auditor",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": null,
+      "sales": [],
+      "next_sale_note": null,
+      "sources": [
+        {
+          "url": "https://www.in.gov/counties/wabash/departments/auditor",
+          "read_on": "2026-12-03",
+          "terms": "On IN.gov; IN.gov Terms of Use license content 'solely by you for your own personal use, and not for republication, distribution...' Link only.",
+          "terms_url": "https://www.in.gov/core/terms_of_use.html"
+        }
+      ],
+      "link_only": {
+        "reason": "Wabash County's site is on IN.gov, whose terms allow personal use only."
+      }
+    },
+    {
+      "county": "Whitley",
+      "slug": "whitley",
+      "office": "Whitley County Auditor",
+      "phone": "260-248-3100",
+      "address": "220 W Van Buren St, Columbia City, IN 46725",
+      "website": "https://www.whitleycounty.in.gov/department/division.php?structureid=54",
+      "sale_type": "hybrid",
+      "format": "unknown",
+      "platform": {
+        "name": "SRI",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [],
+      "next_sale_note": "The Auditor's page lists a 2026 Commissioners' Certificate Sale notice and the county's 2026 tax sale notice is posted, but neither notice could be opened, so no dates are listed here. No 2027 sale date was found.",
+      "how_to_bid": "Whitley County's tax sale page sends bidders to SRI's tax sale site for sale details, property lists and registration. The Auditor's office in Columbia City (260-248-3100) handles the tax sale and the commissioners' certificate sale.",
+      "sources": [
+        {
+          "url": "https://www.whitleycounty.in.gov/department/division.php?structureid=54",
+          "read_on": "2026-12-03",
+          "terms": "No terms of use, disclaimer or legal link was found on the county site (plain county CMS); nothing restricting reuse was seen.",
+          "terms_url": null
+        },
+        {
+          "url": "https://www.whitleycounty.in.gov/department/?fDD=14-0",
+          "read_on": "2026-12-03",
+          "terms": "Same county site; no terms link found.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.whitleycounty.in.gov/department/division.php?structureid=54",
+          "quote": "Tax Sale information can be found on the SRI Tax Sale site"
+        },
+        {
+          "url": "https://www.whitleycounty.in.gov/department/?fDD=14-0",
+          "quote": "2026 Commissioners' Certificate Sale Notice"
+        }
+      ]
+    },
+    {
+      "county": "Gibson",
+      "slug": "gibson",
+      "office": "Gibson County Auditor",
+      "phone": "812-385-4927",
+      "address": "Court House, 101 North Main Street, Princeton, IN",
+      "website": "https://gibsoncounty-in.gov/auditor/",
+      "sale_type": "hybrid",
+      "format": "online",
+      "platform": {
+        "name": "SRI / zeusauction.com",
+        "url": null
+      },
+      "schedule_rule": null,
+      "sales": [
+        {
+          "date": "2026-10-05",
+          "end_date": null,
+          "time": "10:00 AM",
+          "label": "2026 tax sale (online)",
+          "source_url": "https://gibsoncounty-in.gov/wp-content/uploads/2026/08/Gibson-County-2026-Tax-Sale-Advertisement-2-of-3-updated-003.pdf",
+          "quote": "The public auction will begin on 10/05/2026 at 10:00 AM local time.",
+          "registration_deadline": "closes on October 02, 2026, at 01:00 PM local time.",
+          "register_by": "2026-10-02"
+        }
+      ],
+      "next_sale_note": "The 2026 online tax sale (Oct 5) is past. No 2027 tax sale or commissioners' certificate sale date is posted yet.",
+      "how_to_bid": "Gibson County's 2026 sale was held online on zeusauction.com, with bidder registration open from early September until the Friday before the sale. The minimum bid includes a $25 postage and publication charge. Questions go to the Auditor's office in the Princeton courthouse at 812-385-4927.",
+      "sources": [
+        {
+          "url": "https://gibsoncounty-in.gov/auditor/",
+          "read_on": "2026-12-03",
+          "terms": "No terms of use or disclaimer link; footer shows only 'Copyright 2023 © GIBSON COUNTY .' Nothing restricting reuse.",
+          "terms_url": null
+        },
+        {
+          "url": "https://gibsoncounty-in.gov/wp-content/uploads/2026/08/Gibson-County-2026-Tax-Sale-Advertisement-2-of-3-updated-003.pdf",
+          "read_on": "2026-12-03",
+          "terms": "County legal notice on the same county site; no terms link.",
+          "terms_url": null
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://gibsoncounty-in.gov/wp-content/uploads/2026/08/Gibson-County-2026-Tax-Sale-Advertisement-2-of-3-updated-003.pdf",
+          "quote": "The period to register for the sale begins on September 04, 2026, at 09:00 AM local time"
+        },
+        {
+          "url": "https://gibsoncounty-in.gov/wp-content/uploads/2026/08/Gibson-County-2026-Tax-Sale-Advertisement-2-of-3-updated-003.pdf",
+          "quote": "Online - www.zeusauction.com"
         }
       ]
     }

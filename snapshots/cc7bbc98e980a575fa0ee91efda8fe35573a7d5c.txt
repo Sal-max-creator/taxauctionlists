@@ -112,12 +112,12 @@ Apply to the Training Academy
 Contact EBRSO
 EBRSO Tax Payments - Frequently Asked Questions
 NOTICE: The answers and explanations to “Frequently Asked Questions” are general in nature and are not designed or intended to be interpreted or construed in any manner as to be legal advice, a legal opinion, legally correct or reflect the actual rights or obligations of property owners, East Baton Rouge Parish Sheriff or their authorized representatives. For specific information of obligations or rights related to property taxes please refer to the appropriate laws of the United States of America and the State of Louisiana as well as seek the legal advice of an attorney.
-NOTICE: The Online payment option is not available until November 24th 2025
+NOTICE: The online option to &#8220;view only&#8221; will be available November 23, 2026. The payment option will be available on December 1, 2026.
 Pay Property Taxes Online
 Does the Sheriff decide how much tax I owe?
 The Sheriff does not decide how much property tax you owe. Your taxes are calculated by multiplying the assessed value of your property times the total millage rates attached to your property. The assessed value is determined by the East Baton Rouge Assessor and the millage rates are voted on by the parish residents. The Assessor’s Office is located in the East Baton Rouge Parish City Hall, Room 126
 Where do I pay my Taxes?
-You may mail your tax payment along with a payment stub to an address below or in person.
+You may mail your tax payment along with a payment stub to an address below or you may pay in person.
 Mail to:
 PARISH OF EAST BATON ROUGE
 Sid J. Gautreaux, III
@@ -141,7 +141,7 @@ The Sheriff is responsible for the collection of all East Baton Rouge Parish pro
 How do I change the mailing address on my tax notice?
 The East Baton Rouge Parish Tax Assessor’s Office should be contacted at (225)389-3920 for all change of address information. The East Baton Rouge Parish Tax Assessor’s Office normally requires the signature of the property owner or authorized agent before a change of address is made to any property tax account. Contact the East Baton Rouge Parish Tax Assessor’s Office at (225) 389-3920 or at www.ebrpa.org for all change of address information.
 If I live in the City of Baton Rouge, Baker, Central or Zachary does my tax notice from the Sheriff include any city taxes?
-Yes, with the exception of Central, all cities within the Parish of East Baton Rouge collect city taxes.
+Yes, with the exception of Central and St. George, all cities within the Parish of East Baton Rouge collect city taxes.
 I purchased this property after January 1st, why did I not receive a tax notice in November?
 Property is assessed by the East Baton Rouge Parish Tax Assessor’s Office on January 1st each year. If you purchased property after January 1st, the property may remain in the prior owners name on the current year tax roll. As the new owner, you are responsible for checking with the East Baton Rouge Parish Sheriff’s Tax Department, the East Baton Rouge Parish Tax Assessor’s Office or online to see if any taxes are owed on your property.
 All taxes, interest, penalties or fees owed on a property tax account remain in effect until paid regardless of ownership. Also, the East Baton Rouge Parish Tax Collector does not pro-rate tax amounts owed between a buyer and seller of property in East Baton Rouge Parish. Any agreement related to property taxes between the buyer and seller is a private matter and has no affect on any taxes owed to East Baton Rouge Parish. Therefore, if taxes are owed and were not paid by the prior owner you are responsible for paying the entire tax bill even if you did not own the property the full year.
@@ -153,9 +153,7 @@ Presently, the Louisiana Constitution allows for a homestead exemption of $75,00
 When do taxes become due and when are property tax notices mailed?
 By law the tax assessor is to provide the tax roll to the tax collector by November 15th each calendar year. Taxes assessed shall be due in same calendar year as soon as the tax roll is delivered to the tax collector, and they shall be paid on or before December thirty-first in each respective year. Tax notices are generally mailed out the last week of November each year.
 Do you accept the postmark on the envelope as evidence of the date paid?
-Yes, The date postmarked will be used to determine the date of payment provided the envelope has actually been postmarked and cancelled by the United States Postal Service and not merely run through a meter machine by a private business. There must be evidence of actual mailing or the decision to accept the postmark will be at the discretion of the East Baton Rouge Parish Tax Collector. However, we do not accept postmark for payments mailed two weeks prior to the tax sale.
-Do you accept the postmark on the envelope as evidence of the date paid?
-Yes, The date postmarked will be used to determine the date of payment provided the envelope has actually been postmarked and cancelled by the United States Postal Service and not merely run through a meter machine by a private business. There must be evidence of actual mailing or the decision to accept the postmark will be at the discretion of the East Baton Rouge Parish Tax Collector. However, we do not accept postmark for payments mailed two weeks prior to the tax sale.
+Yes, The date postmarked will be used to determine the date of payment provided the envelope has actually been postmarked and cancelled by the United States Postal Service and not merely run through a meter machine by a private business. There must be evidence of actual mailing or the decision to accept the postmark will be at the discretion of the East Baton Rouge Parish Tax Collector. However, we do not accept postmark for payments mailed two weeks prior to the tax lien auction.
 How can I find out if my account has any outstanding balances?
 Go online at WWW.EBRSO.ORG or call the East Baton Rouge Parish Sheriff’s Tax Office at (225) 389-4810.
 What happens if I pay the wrong tax account?
@@ -163,18 +161,14 @@ Tax payments are posted to the property tax account that the taxpayer provides. 
 What if I have a mortgage on my property and my mortgage company is collecting money each month and putting it into an escrow account to pay my tax and they have not paid it by December 31st. Do I need to pay the tax before contacting my mortgage company in order to protect my property?
 It is recommended that you contact your mortgage company and ask why they have not paid the tax before you make a payment. The East Baton Rouge Parish Sheriff’s Office accepts and posts the first payment we receive. If you pay first and the mortgage company later mails us payment for your tax account we will have to send the mortgage company their money back. Then you will have to get your money back from the mortgage company which in many instances is very difficult. If this situation occurs, the East Baton Rouge Parish Sheriff’s Office will not reverse this transaction and will not refund the payment to you.
 What happens if I do not pay my property taxes?
-Taxes become delinquent after December 31, with interest accruing at a rate of 1% per month until paid. Taxes that remain unpaid after January 31 will incur a collection fee of $2.00 of taxes due. Taxes that remain unpaid after January will accrue an addition cost for certified notice(s) of Tax Sale and shall be advertised for sale with additional cost added for advertising your property.
+Taxes become delinquent after December 31, with interest accruing at a rate of 1% per month until paid. Taxes that remain unpaid after January 31st will accrue cost for certified notice(s) of Tax Lien Auction and shall be advertised for sale with additional cost added for advertising your property.
 What happens to a property if it is sold at Tax Sale and can I get my property back?
-If your property is sold at tax sale, you are subject to lose your homestead exemption. Property sold at tax sale may be redeemed up to three years from date of recordation. A 5% penalty and 1% interest per month will apply. You must contact the East Baton Rouge Sheriff’s Tax Office to redeem your property.
+If your property taxes are sold at tax lien auction, you are subject to lose your homestead exemption. Property taxes sold at tax lien auction may be redeemed up to three years from the date of recordation. A 5% penalty and 1% interest per month on a non-compounding basis will apply if a third-party tax lien purchaser does not bid on the taxes. However, if a third-party tax lien purchaser wins a bid on the taxes, with a lower interest rate, interest will apply at that rate until the lien is terminated. You must contact the East Baton Rouge Sheriff’s Tax Office to terminate the tax lien.
 What happens to a property if it is not sold to a Tax Buyer at the Tax Sale?
-Any unsold property is adjudicated (transferred) to East Baton Rouge Parish. The Parish acquires the tax assessment rights of the original owner as well as the assessment rights of the property. Under certain circumstances, the Parish may actually sell the property to a third party and the sale transfers all ownership rights in the property to the buyer.
+Any unsold property taxes are transferred to East Baton Rouge Parish. The Parish acquires the tax assessment rights of the original owner as well as the assessment rights of the property. Under certain circumstances, the Parish may actually sell the property to a third party, and the sale transfers all ownership rights in the property to the buyer.
 Who can buy property at a Tax Sale and when is the Tax Sale?
-The East Baton Rouge Parish Tax Sale is a public auction and is open to all who wish to register and participate. To facilitate ease of participation in the tax sale process by more citizens the annual auction is conducted online by means of an electronic bidding process. This web based internet tax sale can be accessed by anyone with a computer and internet access. Citizens can browse available properties from their home, office, library, etc. without having to be physically present during the auction process. For citizens without a computer or internet access, computers will be made available for public use at the East Baton Rouge Parish Sheriff’s Tax Office during normal business hours (8:30 to 4:30).
+The East Baton Rouge Parish Tax Lien Auction is a public auction and is open to all who wish to register and participate. To facilitate ease of participation in the tax lien auction process by more citizens the annual auction is conducted online by means of an electronic bidding process. This web-based internet tax auction can be accessed by anyone with a computer and internet access. Citizens can browse available properties from their home, office, library, etc. without having to be physically present during the auction process. For citizens without a computer or internet access, computers will be made available for public use at the East Baton Rouge Parish Sheriff’s Tax Office during normal business hours (8:30 to 4:30).
 Tax Sale Information
-Advertisement in the Advocate June 3, 2026
-Registration Opens June 17, 2026, at 8am
-Registration Closes July 1, 2026, at 4:30pm
-Tax Lien Auction July 8, 2026 (10am to 2pm)
 Note: The Tax Lien Auction will be conducted online at www.zeusauction.com
 Connect with us
 Facebook-f

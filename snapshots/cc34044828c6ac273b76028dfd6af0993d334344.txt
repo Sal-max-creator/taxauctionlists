@@ -1,5 +1,6 @@
-Tax Deed - Tax Deed
-Citrus County Tax Deeds
+Search - TaxDeed
+Skip to main content
+CITRUS County Tax Deeds
 The Citrus County Clerk of the Circuit Court and Comptroller presents the information on this web site as a service to the public. We have tried to ensure that the information contained in this electronic search system is accurate. The Citrus County Clerk of the Circuit Court and Comptroller makes no warranty or guarantee concerning the accuracy or reliability of the content at this site or at other sites to which we link. Assessing accuracy and reliability of information is the responsibility of the user. The user is advised to search all possible spelling variations of proper names, in order to maximize search results.
 The Citrus County Clerk of the Circuit Court and Comptroller shall not be liable for errors contained herein or for any damages in connection with the use of the information contained herein.
 Tax Deed Sales are held online at www.citrus.realtaxdeed.com . Please send List of Lands Available inquiries to TaxDeeds@CitrusClerk.org , you will need to include the Case # and Certificate # for each case you are inquiring about.
@@ -14,29 +15,29 @@ Status
 Lands Available
 Surplus Funds
 Certificate Search Fields
-Search For:
+Certificate Number:
 Search for Certificate
 Case Search Fields
-Search For:
+Case Number:
 Search for Case #
 Parcel ID Search Fields
-Search For:
+Parcel ID:
 Search for Parcel Id
 Tax Collector Search Fields
-Search For:
+Tax Collector Number:
 Search for Tax Collector #
 Applicant Search Fields
-Search For:
-from
-to
+Applicant Name:
+Start date:
+End date:
 Search for Applicant Name
 Owner Search Fields
-Search For:
-from
-to
+Owner Name:
+Start date:
+End date:
 Search for Owner Name
 Status Search Fields
-Search For:
+Status:
 BANKRUPTCY
 ESCHEATED
 LANDS AVAILABLE
@@ -46,8 +47,8 @@ REDEEMED
 Returned to Tax Collector
 SALE
 SOLD
-from
-to
+Start date:
+End date:
 Search for Status
 Sale Date Search Fields
 From
@@ -901,4 +902,6 @@ Search for Lands Available
 Search for Surplus Funds
 The Official Record images that you may obtain from this Internet site have not been certified as being true and correct copies of the documents filed and recorded with the Clerk of the Circuit Court and County Comptroller. Certified copies of Official Records are available through Clerk E-Certify .
 If you require additional assistance you may contact our Tax Deed Division during business hours at (352) 341-6478 or visit us at 110 N Apopka Ave, Inverness, FL 34450.
-&copy; 2026 Pioneer Technology Group All Rights Reserved. Website Version 1.1.7.0
+&copy; 2026 Catalis Courts & Land Records, LLC.
+All Rights Reserved.
+End of page

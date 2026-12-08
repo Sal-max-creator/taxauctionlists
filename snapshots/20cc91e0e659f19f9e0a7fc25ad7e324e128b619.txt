@@ -192,6 +192,7 @@ Register to Vote
 Text My Gov
 Vote By Mail
 Voter Assistance
+New Page
 Emergency Management
 Access and Functional Needs
 For Kids

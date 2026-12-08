@@ -76,7 +76,7 @@ Foreign Language Brochures
 Forms
 Update Your Name or Mailing Address
 Duplicate or Overpayment Refund
-Property Tax Appeal Board Decisions
+Property Tax Appeal Board (PTAB) Refund
 Certificate of Error Refund
 Third Party Notification Request
 Property Tax Relief for Military Personnel
@@ -176,7 +176,7 @@ Forms
 Forms
 Update Your Name or Mailing Address
 Duplicate or Overpayment Refund
-Property Tax Appeal Board Decisions
+Property Tax Appeal Board (PTAB) Refund
 Certificate of Error Refund
 Third Party Notification Request
 Property Tax Relief for Military Personnel
@@ -341,7 +341,7 @@ Foreign Language Brochures
 Forms
 Update Your Name or Mailing Address
 Duplicate or Overpayment Refund
-Property Tax Appeal Board Decisions
+Property Tax Appeal Board (PTAB) Refund
 Certificate of Error Refund
 Third Party Notification Request
 Property Tax Relief for Military Personnel

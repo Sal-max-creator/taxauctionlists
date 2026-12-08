@@ -1,5 +1,8 @@
-Tax Deed - Tax Deed
+Search - TaxDeed
+Skip to main content
 Martin County Tax Deeds
+ADA Assistance Available.
+If you are a person with a disability and need assistance or an accommodation to access the services or information provided on this website, please contact us at 772-288-5554. You are entitled, at no cost to you, to the provision of certain assistance and accommodations. If you are hearing or speech impaired, please dial 711.
 The Martin County Clerk of the Circuit Court and Comptroller presents the information on this web site as a service to the public. We have tried to ensure that the information contained in this electronic search system is accurate. The Martin County Clerk of the Circuit Court and Comptroller makes no warranty or guarantee concerning the accuracy or reliablility of the content on this site or on other sites to which we link. Assessing accuracy and reliability of information is the reponsibility of the user. The user is advised to search all possible spelling variations of proper names in order to maximize search results.
 The Martin County Clerk of the Circuit Court and Comptroller shall not be liable for errors contained herein or for any damages in connection with the use of the information contained herein.
 Tax Deed Sales are conducted online at https://martin.realtaxdeed.com . Access to the electronic auction is available at public computer terminals located in the Official Records Division, Courthouse Constitutional Building, 100 SE Ocean Boulevard, First Floor, Stuart, FL 34994.
@@ -14,21 +17,30 @@ Owner
 Status
 Lands Available
 Surplus Funds
-Search For:
+Certificate Search Fields
+Certificate Number:
 Search for Certificate
-Search For:
+Case Search Fields
+Case Number:
 Search for Case #
-Search For:
+Parcel ID Search Fields
+Parcel ID:
 Search for Parcel Id
-Search For:
+Tax Collector Search Fields
+Tax Collector Number:
 Search for Tax Collector #
-Search For:
-to
+Applicant Search Fields
+Applicant Name:
+Start date:
+End date:
 Search for Applicant Name
-Search For:
-to
+Owner Search Fields
+Owner Name:
+Start date:
+End date:
 Search for Owner Name
-Search For:
+Status Search Fields
+Status:
 BANKRUPTCY
 ESCHEATED
 LANDS AVAILABLE
@@ -38,8 +50,10 @@ RESCHEDULED
 RETURNED TO TAX COLLECTOR
 SALE
 SOLD
-to
+Start date:
+End date:
 Search for Status
+Sale Date Search Fields
 From
 Wednesday, February 10, 2027 10:00 AM
 Wednesday, December 16, 2026 10:00 AM
@@ -194,4 +208,6 @@ Search
 Search for Lands Available
 Search for Surplus Funds
 For specific information regarding Tax Deed Sales in Martin County, Florida, please contact the Tax Deed Clerk at (772) 288-5554 or by email at TaxDeeds@MartinClerk.com .
-&copy; 2026 Pioneer Technology Group All Rights Reserved. Website Version 1.1.5.0
+&copy; 2026 Catalis Courts & Land Records, LLC.
+All Rights Reserved.
+End of page

@@ -9,6 +9,7 @@ Sample Ballot
 Voter Registration
 Absentee Request Portal
 Candidate Filings
+County map lookup tool
 Records
 Search Land Records Here
 Open Records Policy
@@ -19,6 +20,7 @@ FAQs
 Other Services
 Delinquent Taxes
 Marriage License Application
+DocAlert
 Forms
 About Us
 Delinquent Taxes
@@ -142,6 +144,15 @@ New Year&#039;s Day Thursday, January 1, 2026 Martin Luther King, Jr.&#039;s Bir
 Candidate Filings
 If you would like to download the candidate filings please visit https://web.sos.ky.gov/CandidateFilings/
 The data refreshes once per day. All information displayed will reflect the 9:15 AM EST daily refresh from the Secretary of State&#8217;s website.
+Exciting News: Mortgage and Deed fraud Notifications
+Now Available at the Henry County Clerk’s Office!
+Introducing DOC ALERT brought to you by Software Management, LLC — a FREE powerful tool to help protect you from potential fraud related to mortgages and deeds. You can register to receive email notifications whenever a mortgage or deed is filed in your name or your business name at the County Clerk’s Office.
+How It Works:
+Registration is simple and secure, requiring only your name and email. Once registered, DOC ALERT will send you an alert whenever a mortgage or deed bearing your name is recorded, so you can stay informed and act swiftly in the case of any unauthorized filings.
+Why It Matters:
+DOC ALERT helps safeguard you against property fraud by promptly notifying you of any unexpected activity involving mortgages or deeds in your name. This essential service is provided by Software Management, LLC. , in partnership with the Henry County Clerk’s Office .
+Stay Protected — Sign up for DOC ALERT and take control of your property records today!
+Sign Up Here!
 Skip to content
 Open toolbar
 Accessibility Tools

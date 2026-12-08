@@ -1,4 +1,5 @@
-Tax Deed - Tax Deed
+Search - TaxDeed
+Skip to main content
 Hernando County Tax Deeds
 The Hernando County Clerk of Court presents the information on this web site as a service to the public. We have tried to ensure that the information contained in this electronic search system is accurate. The Hernando County Clerk of Court makes no warranty or guarantee concerning the accuracy or reliablility of the content at this site or at other sites to which we link. Assessing accuracy and reliability of information is the reponsibility of the user. The user is advised to search all possible spelling variations of proper names, in order to maximize search results.
 The Hernando County Clerk of Court shall not be liable for errors contained herein or for any damages in connection with the use of the information contained herein.
@@ -13,21 +14,30 @@ Owner
 Status
 Lands Available
 Surplus Funds
-Search For:
+Certificate Search Fields
+Certificate Number:
 Search for Certificate
-Search For:
-Search for Case
-Search For:
+Case Search Fields
+Case Number:
+Search for Case #
+Parcel ID Search Fields
+Parcel ID:
 Search for Parcel Id
-Search For:
+Tax Collector Search Fields
+Tax Collector Number:
 Search for Tax Collector #
-Search For:
-to
+Applicant Search Fields
+Applicant Name:
+Start date:
+End date:
 Search for Applicant Name
-Search For:
-to
+Owner Search Fields
+Owner Name:
+Start date:
+End date:
 Search for Owner Name
-Search For:
+Status Search Fields
+Status:
 BANKRUPTCY
 CANCELLED
 ESCHEATED
@@ -35,8 +45,10 @@ LANDS AVAILABLE
 REDEEMED
 SALE
 SOLD
-to
+Start date:
+End date:
 Search for Status
+Sale Date Search Fields
 From
 Wednesday, December 9, 2026 10:00 AM
 Wednesday, December 2, 2026 12:00 AM
@@ -458,4 +470,6 @@ Search for Lands Available
 Search for Surplus Funds
 To obtain certified copies of Hernando County documents, you must come to the Clerks office (Tax Deed Division-Rm 161), or you may order certified copies online and search other Florida Counties Official Records by going to: MyFloridaCounty.Com and clicking on the Order Official Records link.
 If you require additional assistance you may contact our Tax Deed Division during business hours at (352) 540-6772 or visit us at 20 N. Main St., Room 161, Brooksville FL 34601.
-&copy; 2026 Pioneer Technology Group All Rights Reserved. Website Version 1.0.0.7
+&copy; 2026 Catalis Courts & Land Records, LLC.
+All Rights Reserved.
+End of page

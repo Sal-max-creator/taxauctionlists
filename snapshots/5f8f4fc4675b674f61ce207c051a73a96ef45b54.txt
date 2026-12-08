@@ -47,9 +47,12 @@ Motor Vehicle Bill of Sale
 Motor Vehicle Power of Attorney
 Motor Vehicle Next of Kin Affidavit
 Exemptions
+Disabled Property Owner Exemption
+Homestead Exemptions
+Over 65 Homestead Exemption
 Helpful Links
 Search site
-text here 11/30/2026
+text here 12/7/2026
 Tax Lien Auction
 Home \
 Property \
@@ -125,7 +128,10 @@ Disability Exemption Claim Affidavit
 Motor Vehicle Bill of Sale
 Motor Vehicle Power of Attorney
 Motor Vehicle Next of Kin Affidavit
-Exemptions
++ Exemptions
+Disabled Property Owner Exemption
+Homestead Exemptions
+Over 65 Homestead Exemption
 Helpful Links
 Locations
 News

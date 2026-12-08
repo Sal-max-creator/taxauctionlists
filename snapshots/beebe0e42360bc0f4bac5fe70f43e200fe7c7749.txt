@@ -1,6 +1,6 @@
 Property Tax - Treasurer's Office - Jasper County, Iowa
 Search
-Cloudy &middot; 43&deg;
+Clear &middot; 39&deg;
 Calendar
 Courts
 Employment
@@ -101,3 +101,11 @@ Closed Holidays
 powered by
 Upcoming Holiday Closure Schedule
 CHRISTMAS HOLIDAY (Thursday & Friday) (December 25, 2026)
+NEW YEAR&#039;S DAY - JANUARY 1, 2027 (Friday) (January 1, 2027)
+PRESIDENT&#039;S DAY - FEBRUARY 15, 2027 (Monday) (February 15, 2027)
+GOOD FRIDAY - MARCH 26, 2027 (Friday) (March 26, 2027)
+MEMORIAL DAY - MAY 31, 2027 (Monday) (May 31, 2027)
+INDEPENDENCE DAY - JULY 4, 2027 (Sunday) *Observed day - Monday, 7/5/27 (July 5, 2027)
+LABOR DAY - SEPTEMBER 6, 2027 (Monday) (September 6, 2027)
+THANKSGIVING HOLIDAY - NOVEMBER 25 & 26, 2027 (Thursday & Friday) (November 25, 2027)
+CHRISTMAS HOLIDAY - DECEMBER 24 & 25, 2027 (Friday & Saturday) (December 24, 2027)

@@ -1,5 +1,9 @@
-Tax Deed - Tax Deed
+Search - TaxDeed
+Skip to main content
 Indian River County Tax Deeds
+ADA Assistance Available. (Setting AdaAnnouncementMessage)
+For assistance call (111) 222-3333.
+County resources and accommodations are available upon request.
 Per F.S. 197.542 (1), Real property advertised for sale to the highest bidder as a result of an application filed under s. 197.502 shall be sold at public auction by the Clerk of the Circuit Court, or his or her deputy, of the county where the property is located on the date, at the time, and at the location as set forth in the published notice, which must be during the regular hours the Clerk's office is open. Tax Deed Sales are held online at www.Indian-River.Realtaxdeed.com Hours of operation are 8:00 AM - 4:00 PM Mon. - Thur. Closed 11:30 - 1 and 2 - 3 Fr. 8 - 4 Closed 11:30 - 1:30 For questions, please call (772) 226-3166 Indian River County Clerk of Circuit Court and Comptroller Website
 Sale Date
 Certificate #
@@ -11,21 +15,30 @@ Owner
 Status
 Lands Available
 Surplus Funds
-Search For:
+Certificate Search Fields
+Certificate Number:
 Search for Certificate
-Search For:
+Case Search Fields
+Case Number:
 Search for Case #
-Search For:
+Parcel ID Search Fields
+Parcel ID:
 Search for Parcel Id
-Search For:
+Tax Collector Search Fields
+Tax Collector Number:
 Search for Tax Collector #
-Search For:
-to
+Applicant Search Fields
+Applicant Name:
+Start date:
+End date:
 Search for Applicant Name
-Search For:
-to
+Owner Search Fields
+Owner Name:
+Start date:
+End date:
 Search for Owner Name
-Search For:
+Status Search Fields
+Status:
 ABANDONED BY CERTIFICATE HOLDER
 BANKRUPTCY
 ESCHEATED
@@ -35,8 +48,10 @@ REDEEMED
 SALE
 SOLD
 STRUCK TO APPLICANT
-to
+Start date:
+End date:
 Search for Status
+Sale Date Search Fields
 From
 Tuesday, December 8, 2026 11:00 AM
 Tuesday, November 17, 2026 11:00 AM
@@ -315,4 +330,6 @@ Search
 Search for Lands Available
 Search for Surplus Funds
 The Indian River County Clerk of Court presents the information on this website as a service to the public. We have tried to ensure that the information contained in this electronic search system is accurate. The Indian River County Clerk makes no warranty or guarantee concerning the accuracy or reliability of the content at this site or at other sites to which we link. Assessing accuracy and reliability of information is the responsibility of the user. The user is advised to search all possible spelling variations of proper names in order to maximize search results.
-&copy; 2026 Pioneer Technology Group All Rights Reserved. Website Version 1.1.5.0
+&copy; 2026 Catalis Courts & Land Records, LLC.
+All Rights Reserved.
+End of page

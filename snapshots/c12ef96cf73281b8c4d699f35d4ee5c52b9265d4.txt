@@ -1,5 +1,5 @@
 Property Tax - Treasurer's Office - Tama County, Iowa
-Cloudy &middot; 41&deg;
+Clear &middot; 39&deg;
 Calendar
 Courts
 Employment
@@ -39,6 +39,7 @@ Courts
 Employment
 FAQ
 Search
+PUBLIC HEALTH SURVEY CLICK HERE
 Treasurer
 Property Tax
 Due Dates

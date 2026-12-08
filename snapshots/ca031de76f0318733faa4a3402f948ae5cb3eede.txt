@@ -55,7 +55,6 @@ Local Business Tax Online Payments
 Vendor Permits
 Duval County Convention/Tourist Development Tax (TDT)
 Public Service Tax (Fuel, Utilities)
-Data Requests & Custom Reports
 Additional Services
 Florida Birth Certificates
 Animal Licenses
@@ -83,6 +82,7 @@ Holiday Schedule
 Important Dates
 Budget & W-9
 Public Records Requests
+Data Requests & Custom Reports
 Home
 Appointments & Queue
 Online Payments
@@ -109,7 +109,6 @@ Local Business Tax Online Payments
 Vendor Permits
 Duval County Convention/Tourist Development Tax (TDT)
 Public Service Tax (Fuel, Utilities)
-Data Requests & Custom Reports
 Additional Services
 Florida Birth Certificates
 Animal Licenses
@@ -137,6 +136,7 @@ Holiday Schedule
 Important Dates
 Budget & W-9
 Public Records Requests
+Data Requests & Custom Reports
 Tax Collector
 Taxes
 Property Taxes

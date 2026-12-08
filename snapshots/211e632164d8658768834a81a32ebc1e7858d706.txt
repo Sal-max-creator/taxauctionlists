@@ -31,7 +31,6 @@ Vendor Vendor
 View
 Bonneville County Code Bonneville County Code
 Commissioner Calendar Commissioner Calendar
-Commissioner Minutes Commissioner Minutes
 County Assistance Programs County Assistance Programs
 Court Records Court Records
 Financial Audits Financial Audits
@@ -138,8 +137,6 @@ Bonneville County Code
 Bonneville County Code
 Commissioner Calendar
 Commissioner Calendar
-Commissioner Minutes
-Commissioner Minutes
 County Assistance Programs
 County Assistance Programs
 Court Records
@@ -154,6 +151,8 @@ Legal Notices
 Legal Notices
 Maps
 Maps
+Sex Offender Registry
+Sex Offender Registry
 Administrations
 Departments
 Courts

@@ -10,6 +10,14 @@ Select a language to translate to
 English (United States) Select this as your preferred language
 Menu
 Search
+Community
+Forestvale Cemetery
+Education
+Superintendent of Schools
+Historic School Districts
+Lewis & Clark Fairgrounds
+Visitors
+Tourism Activities
 Government
 Administration and Finance
 Commission
@@ -118,14 +126,6 @@ Vehicle Maintenance Division
 Noxious Weed Control District
 Mosquito Districts
 Report It
-Community
-Forestvale Cemetery
-Education
-Superintendent of Schools
-Historic School Districts
-Lewis & Clark Fairgrounds
-Visitors
-Tourism Activities
 Sheriff
 Sheriff's Administration
 Meet the Sheriff
@@ -172,10 +172,10 @@ Missouri River Drug Task Force
 Contact Us
 Emergency Management
 Evacuation Assembly Areas/Routes
-Evacuation Information
 Fire Information
 Fire Information
 Fire Preparedness
+Evacuation Information
 Flood Information
 Frequently Asked Questions
 Flood Preparedness

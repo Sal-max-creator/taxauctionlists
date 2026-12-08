@@ -222,6 +222,7 @@ Trust Policy
 Services
 Find
 Animal Services
+HVAC and Home Repair Program Finder
 Health Clinics
 Jobs
 Library Resources
@@ -276,7 +277,7 @@ VFOIA Requests
 More
 News & Events
 Daily Headlines
-Emergency Information Blog
+Emergency Information
 Events Calendar
 NewsCenter
 NotiCentro (Spanish)
@@ -365,7 +366,6 @@ Unclaimed Money
 Surplus Auctions
 State Ratio Studies
 Board of Equalization
-Translate
 Awards
 Site Feedback
 PRIVACY POLICY & COPYRIGHT

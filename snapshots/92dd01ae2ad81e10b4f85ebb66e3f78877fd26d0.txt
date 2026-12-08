@@ -30,7 +30,7 @@ Money, Food, and Transportation Help
 Aid to the Needy, Disabled, &#038; Blind
 Burial Assistance
 Child Care Assistance Program (CCAP)
-Child Care Resources
+Childcare Resources
 Child Support Services
 Colorado Works (TANF)
 Energy Efficiency
@@ -214,7 +214,7 @@ Money, Food, and Transportation Help
 Aid to the Needy, Disabled, &#038; Blind
 Burial Assistance
 Child Care Assistance Program (CCAP)
-Child Care Resources
+Childcare Resources
 Child Support Services
 Colorado Works (TANF)
 Energy Efficiency
@@ -378,6 +378,7 @@ Records
 Tax Lien Sale
 Boulder County / Property and Land / About the Treasurer&#8217;s Office / Property Taxes / Tax Lien Sale
 Certified funds are now required for all delinquent tax payments. Online tax payments have been disabled for the remainder of the year. You may still view tax account information, including copies of receipts, online.
+On Tuesday, Dec. 15, we will be performing maintenance from 10 a.m. to 2 p.m. Access to online tax account information may be unavailable during this time.
 Tax Lien Sale
 2026 Sale Dates
 Real Property Tax Lien Sale

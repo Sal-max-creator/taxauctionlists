@@ -44,6 +44,7 @@ Tax Tables
 GIS Data Files and Tools
 Non-Taxable Transaction Certificates (NTTC)
 Special Events and Vendors
+Streamlined GRT Process
 Other Business Taxes
 Overview
 Cannabis Excise Tax
@@ -265,6 +266,7 @@ Tax Tables
 GIS Data Files and Tools
 Non-Taxable Transaction Certificates (NTTC)
 Special Events and Vendors
+Streamlined GRT Process
 Other Business Taxes
 Overview
 Cannabis Excise Tax

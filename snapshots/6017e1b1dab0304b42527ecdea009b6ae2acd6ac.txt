@@ -104,7 +104,7 @@ stdClass Object
 [post_mime_type] => application/pdf
 [comment_count] => 0
 )
-Surplus Property - Avalable Parcels
+Surplus Property - Available Parcels
 18 KB PDF
 stdClass Object
 (
@@ -133,28 +133,28 @@ stdClass Object
 [comment_count] => 0
 )
 Excess Proceeds List
-216 KB PDF
+125 KB PDF
 stdClass Object
 (
-[ID] => 6527
+[ID] => 18196
 [post_author] => 20
-[post_date] => 2020-02-19 22:29:03
-[post_date_gmt] => 2020-02-19 22:29:03
+[post_date] => 2026-11-23 14:03:39
+[post_date_gmt] => 2026-11-23 22:03:39
 [post_content] =>
-[post_title] => Excess Proceeds Spreadsheet
+[post_title] => Tax Deeded Property - Excess Funds List
 [post_excerpt] =>
 [post_status] => inherit
 [comment_status] => closed
 [ping_status] => closed
 [post_password] =>
-[post_name] => excess-proceeds-spreadsheet-5
+[post_name] => tax-deeded-property-excess-funds-list
 [to_ping] =>
 [pinged] =>
-[post_modified] => 2020-02-19 22:29:03
-[post_modified_gmt] => 2020-02-19 22:29:03
+[post_modified] => 2026-11-23 14:03:39
+[post_modified_gmt] => 2026-11-23 22:03:39
 [post_content_filtered] =>
 [post_parent] => 0
-[guid] => https://shoshonecounty.id.gov/wp-content/uploads/2020/02/Excess-Proceeds-Spreadsheet-1.pdf
+[guid] => https://shoshonecounty.id.gov/wp-content/uploads/2026/11/Tax-Deeded-Property-Excess-Funds-List.pdf
 [menu_order] => 0
 [post_type] => attachment
 [post_mime_type] => application/pdf

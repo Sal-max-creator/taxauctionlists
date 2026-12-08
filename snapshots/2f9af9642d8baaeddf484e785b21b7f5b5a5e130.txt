@@ -402,8 +402,6 @@ Magistrate Forms
 Court forms for Magistrate Court from South Carolina Judicial Branch.
 Magistrates
 View Magistrate Court Judges by location and court information.
-Tax Exemptions
-Review the different qualifications for tax exemptions on real property and vehicles.
 Vehicle Tax
 Vehicle taxes are due each year by the last day of the month your decal expires.
 Business Taxes
@@ -574,8 +572,6 @@ Central Midlands Council of Governments
 Guides area-wide development wit research, planning and technical assistance.
 River Alliance Board
 Creates community benefit from 90 miles of the region’s rivers.
-Board of Zoning Appeals
-Guides development in accordance with existing and future needs, suitability, and the Comprehensive Plan.
 Lexington Richland Alcohol and Drug Abuse Council
 Provides alcohol and drug abuse services to Lexington and Richland Counties.
 East Richland Public Service Commission
@@ -701,8 +697,6 @@ Emergency Solutions Grant
 Helps individuals and families in our community experiencing homelessness or at risk of losing their homes.
 Affordable Housing Development
 Investing in the development, rehabilitation, and preservation of affordable housing in unincorporated areas of Richland County.
-Property Tax
-Learn how three key County offices work together and how to read the tax bill.
 Apply to Serve
 Apply to interview for posted vacancies in citizen service boards, committees, and commissions.
 Delinquent Taxes
@@ -723,10 +717,6 @@ Neighborhood Improvement
 Partner with the County to develop neighborhood plans and coordinate improvement projects.
 Planning Conference
 An annual conference by the Richland County Neighborhood Improvement Program to learn what you can do as an individual to improve your neighborhood.
-Flooding
-Learn about local flood management, safety and property protection.
-Richland Soil and Water Conservation District
-Promotes natural resource conservation through education, demonstrations, technical and financial assistance.
 Hours and Closures
 View business hours, parking information, and holiday closings.
 Food Service Establishments
@@ -737,8 +727,6 @@ Stay Up To Date
 Sign up to receive Richland County Government information.
 Tax Payment Plan
 Request a monthly payment plan to manage your property tax bill.
-Planning Commission
-Plans programs for the physical, social and economic growth, development and redevelopment of the unincorporated area of the County.
 Richland County Transportation Committee (CTC)
 Selects and approves C-fund expenditures and adheres to the limitations prescribed by law, by allocating a minimum of % of the county apportionment on the state highway system and 67% to be expended for local projects, with coordinating among SCDOT, local government entities, for road improvements, to avoid duplication, by utilizing the established technical advisory committee.
 Maps (GIS)
@@ -747,8 +735,6 @@ Richland County Polling Location Precinct List
 All Richland County polling location precincts.
 Roadside Cleanup
 Community clean sweeps and anti-litter enforcement.
-Office of Small Business Opportunity
-Helping small businesses grow and compete through guidance and resources.
 Airport Commission
 Advises County Council on development, maintenance and operation of Jim Hamilton-L.B. Owens Airport (CUB) and promotes aviation in Richland County.
 Board of Voter Registration and Elections
@@ -767,8 +753,6 @@ Tax Sale
 Information, instructions and bidder registration for the annual tax sale and sealed bid auction.
 Legislative Delegation
 Serves as liaison between the various levels of government, individual citizens and the elected Senators and House Representatives of Richland County, in the South Carolina General Assembly.
-Homeownership Assistance
-Provides down payment and closing cost assistance to eligible first-time homebuyers purchasing a home in unincorporated Richland County.
 Auditor
 Applying tax rates, ensuring rates are correctly applied and maintaining public records on local taxes.
 Budget
@@ -781,15 +765,31 @@ Pay Taxes
 Pay your Richland County taxes online, in person, by mail or request a payment plan.
 Community Development Block Grant Disaster Recovery
 Our comprehensive framework for the federal disaster recovery funds received after the impact of Hurricane Joaquin in 2015.
-Reports
-Richland County is a leader in transparent financial reporting.
-Application
-Neighborhood Enrichment Grant application.
-Community Impact Grants
-Financial support for organizations offering innovative and needed services for all citizens.
-Hospitality Grants
-Available financial support to organizations or projects with a mission to attract tourists.
-Accommodation Grants
-Available financial support for tourism-related projects that attract visitors for overnight stays.
 Neighborhood Enrichment Grants
 Provides funds for neighborhood-based groups for beautification, safety, health, leisure, and engagement projects.
+Application
+Neighborhood Enrichment Grant application.
+Homeownership Assistance
+Provides down payment and closing cost assistance to eligible first-time homebuyers purchasing a home in unincorporated Richland County.
+Reports
+Richland County is a leader in transparent financial reporting.
+Planning Commission
+Plans programs for the physical, social and economic growth, development and redevelopment of the unincorporated area of the County.
+Board of Zoning Appeals
+Guides development in accordance with existing and future needs, suitability, and the Comprehensive Plan.
+Tax Exemptions
+Review the different qualifications for tax exemptions on real property and vehicles.
+Richland Soil and Water Conservation District
+Promotes natural resource conservation through education, demonstrations, technical and financial assistance.
+Office of Small Business Opportunity
+Helping small businesses grow and compete through guidance and resources.
+Property Tax
+Learn how three key County offices work together and how to read the tax bill.
+Community Impact Grants
+Financial support for organizations offering innovative and needed services for all citizens.
+Accommodation Grants
+Available financial support for tourism-related projects that attract visitors for overnight stays.
+Hospitality Grants
+Available financial support to organizations or projects with a mission to attract tourists.
+Flooding
+Learn about local flood management, safety and property protection.

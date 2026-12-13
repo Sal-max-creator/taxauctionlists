@@ -49,10 +49,10 @@
       "address": "118 North Clark Street, Room 112, Chicago, Illinois 60602",
       "website": "https://www.cookcountytreasurer.com/taxsalegeneralinformation.aspx",
       "sale_type": "lien",
-      "format": "online",
+      "format": "both",
       "platform": {
-        "name": "cooktaxsale.com (Treasurer's online sale site, named on the TY2022 sale page; not confirmed for the next sale)",
-        "url": null
+        "name": "cooktaxsale.com (online setup; final bids in person)",
+        "url": "https://www.cooktaxsale.com/"
       },
       "schedule_rule": "Scavenger Sales will only be held at the direction of the Cook County Board.",
       "sales": [
@@ -60,17 +60,17 @@
           "date": "2026-12-15",
           "end_date": "2026-12-21",
           "time": "8:30 AM to 5:00 PM each sale day (December 15, 16, 17, 18 and 21)",
-          "label": "2023 Annual Tax Sale (Tax Year 2023 delinquent taxes, online)",
+          "label": "2023 Annual Tax Sale (Tax Year 2023; final bids in person)",
           "deposit": "Collateral deposit (or bond) required; it must be received by the Treasurer's Office by 5:00 p.m. Chicago time on December 4, 2026",
           "registration_deadline": "Register online at www.cooktaxsale.com between November 6 and December 4, 2026; registration and the collateral deposit are due by 5:00 p.m. (Chicago time) on December 4, 2026",
           "register_by": "2026-12-04",
-          "note": "Online, internet-based sale at www.cooktaxsale.com. The sale was delayed from its usual date under Public Act 104-0460. Delinquency lists were published in community newspapers on November 4 and 5, 2026; full rules are posted at cooktaxsale.com.",
+          "note": "Registration, collateral deposits, bid staging, and payment for certificates can be handled online at cooktaxsale.com. Final bids must be placed from a computer in the Treasurer's Sale Room, Room 112, 118 N. Clark St. (Randolph Street entrance). December 21 is a re-offer. The sale was delayed from its usual date under Public Act 104-0460. Delinquency lists were published in community newspapers on November 4 and 5, 2026.",
           "source_url": "https://cookcountytreasurer.com/annualtaxsale.aspx",
           "quote": "The 2023 Annual Tax Sale has been scheduled to commence at 8:30 a.m. on December 15, 2026."
         }
       ],
       "next_sale_note": "After the December 2026 Annual Tax Sale, no later sale date is posted. Scavenger Sales are held only at the direction of the Cook County Board.",
-      "how_to_bid": "Buyers must complete registration and post collateral or a bond before the sale; the full delinquent amount plus interest and penalties is offered. The last posted sale (TY2022) was online, with final bids allowed only from computers in the Treasurer's Sale Room at 118 N. Clark St. Check the Treasurer's page for the current sale's rules.",
+      "how_to_bid": "Registration and collateral were due December 4, 2026. Bid setup and payment can be done online at cooktaxsale.com, but final bids can only be placed from computers in the Treasurer's Sale Room, Room 112, 118 N. Clark St. (Randolph Street entrance).",
       "sources": [
         {
           "url": "https://www.cookcountytreasurer.com/taxsalegeneralinformation.aspx",
@@ -80,8 +80,8 @@
         },
         {
           "url": "https://cookcountytreasurer.com/annualtaxsale.aspx",
-          "read_on": "2026-11-24",
-          "terms": "Same site as above (Disclaimer of Liability; 'All Rights Reserved'). Page content is stale (TY2022 sale, December 2024).",
+          "read_on": "2026-12-13",
+          "terms": "Same site as above (Disclaimer of Liability; 'All Rights Reserved'). Current TY2023 sale schedule and bidding procedures.",
           "terms_url": "https://cookcountytreasurer.com/disclaimer.aspx"
         },
         {

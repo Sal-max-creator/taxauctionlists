@@ -25,8 +25,8 @@ County Clerk / Recorder
 Coroner
 County Board
 Emergency Management
-Highway &#038; Engineering Department
-GIS &#038; Maps
+Highway &#38; Engineering Department
+GIS &#38; Maps
 Health Department
 Probation
 Public Defender
@@ -43,7 +43,7 @@ Public Transportation
 Housing Authority
 Developmental Disabilities
 Mental Health
-News &#038; Announcements
+News &#38; Announcements
 Veterans Assistance
 Courts
 Court Judges
@@ -58,7 +58,7 @@ Public Defender
 States Attorney
 Development
 Economic Development
-Grants &#038; Loans
+Grants &#38; Loans
 Permits
 Education
 Effingham Public Schools
@@ -68,21 +68,21 @@ Election Results
 Election Maps
 Voter Services
 Government
-Boards &#038; Committees
+Boards &#38; Committees
 County Board
-Ordinances &#038; Codes
+Ordinances &#38; Codes
 Public Meetings
 Highways &#038; Roads
-Traffic &#038; Construction Info
-Bids &#038; RFPs
+Traffic &#38; Construction Info
+Bids &#38; RFPs
 Ordinances
 Permits
 Public Safety
 911
 Ambulance Oversight
-Animal Care &#038; Control
+Animal Care &#38; Control
 Coroner
-Dive &#038; Rescue
+Dive &#38; Rescue
 Emergency Management
 Public Health
 Jail and Corrections

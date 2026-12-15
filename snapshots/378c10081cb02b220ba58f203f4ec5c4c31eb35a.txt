@@ -133,7 +133,7 @@ Name *
 First
 Last
 Phone *
-Comment Phone Name
+Email or Message
 Email *
 Comment or Message
 Send

@@ -58,6 +58,32 @@ By clicking on the PIN you may obtain parcel data and the property record card. 
 UPSET BID PERIOD: Interested bidders may place bids at the Forsyth County Courthouse, 1st Floor Civil Department
 PENDING CONFIRMATION: Upset bids are no longer accepted
 NOTE: You will need Adobe Acrobat Reader to do so.
+1425 E 22ND STREET WINSTON SALEM NC 27105
+Case Number: 19 CVD 00797-330
+Status:
+Foreclosure Sale
+PIN:
+6836-74-5516.00
+Block\Lot:
+0427 026
+Tax Value:
+$7,400
+Min Bid:
+$
+Owner:
+JOHN HENRY EDWARDS ET AL
+Description:
+1425 E 22ND STREET WINSTON SALEM NC 27105
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
 31 VINTAGE AVENUE WINSTON SALEM NC 27127
 Case Number: 19 CVD 006753-330
 Status:
@@ -84,6 +110,32 @@ Winston-Salem, NC
 Attorney:
 Mark D. Bardill-
 Note:
+400 W 24TH STREET WINSTON SALEM NC 27105
+Case Number: 20 CVD 001380-330
+Status:
+Foreclosure Sale
+PIN:
+6836-04-1957.00
+Block\Lot:
+1366 087
+Tax Value:
+$3,600
+Min Bid:
+$
+Owner:
+MARGUERITE GILBERT RUFFIN ET AL
+Description:
+400 W 24TH STREET WINSTON SALEM NC 27105
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
 1045 ALLEN ST WINSTON SALEM 27107
 Case Number: 17 CVD 003361-330
 Status:
@@ -102,6 +154,32 @@ Description:
 1045 ALLEN ST WINSTON SALEM 27107
 Sale Date & Time:
 Nov 06 2026 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
+1033 JUNIA AVE WINSTON SALEM NC 27107
+Case Number: 17 CVD 004380-330
+Status:
+Foreclosure Sale
+PIN:
+6844-06-0792.00
+Block\Lot:
+1536 109B
+Tax Value:
+$10,100
+Min Bid:
+$
+Owner:
+THOMAS BRADDY ET AL
+Description:
+1033 JUNIA AVE WINSTON SALEM NC 27107
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
 Sale Location:
 Forsyth County Courthouse - 2nd Floor
 175 N. Chestnut St.
@@ -188,6 +266,32 @@ Winston-Salem, NC
 Attorney:
 Mark D. Bardill-
 Note:
+2209 COLE ROAD WINSTON SALEM NC 27107
+Case Number: 19 CVD 006844-330
+Status:
+Foreclosure Sale
+PIN:
+6844-98-7491.00
+Block\Lot:
+2603 054
+Tax Value:
+$11,000
+Min Bid:
+$
+Owner:
+WANDA J BRENDLE ET AL
+Description:
+2209 COLE ROAD WINSTON SALEM NC 27107
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
 3853 SAWYER STREET WINSTON SALEM NC 27105
 Case Number: 14 CVD 005751-330
 Status:
@@ -214,6 +318,32 @@ Winston-Salem, NC
 Attorney:
 Mark D. Bardill-
 Note:
+0 HEMPHILL DR WINSTON SALEM NC 27105
+Case Number: 21 CVD 000450-330
+Status:
+Foreclosure Sale
+PIN:
+6838-11-3246.00
+Block\Lot:
+3040 035
+Tax Value:
+$13,700
+Min Bid:
+$
+Owner:
+MELISSA KAY SOUTHERN ET AL
+Description:
+0 HEMPHILL DR WINSTON SALEM NC 27105
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
 4595 GARDEN ST WINSTON SALEM NC 27105
 Case Number: 12 CVD 005117-330
 Status:
@@ -232,6 +362,85 @@ Description:
 4595 GARDEN ST WINSTON SALEM NC 27105
 Sale Date & Time:
 Aug 07 2026 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
+4596 GARDEN STREET WINSTON SALEM NC 27105
+Case Number: 11 CVD 007165-330
+Status:
+Foreclosure Sale
+PIN:
+6847-78-5220.00
+Block\Lot:
+3225 203
+Tax Value:
+$31,400
+Min Bid:
+$
+Owner:
+TONY H TEAGUE ET AL
+Description:
+4596 GARDEN STREET WINSTON SALEM NC 27105
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
+FORMERLY PIN 6847-78-5214.000
+4211 SHAMEL STREET WINSTON SALEM NC 27105
+Case Number: 11 CVD 007434-330
+Status:
+Foreclosure Sale
+PIN:
+6827-94-1850.00
+Block\Lot:
+3441 008
+Tax Value:
+$19,100
+Min Bid:
+$
+Owner:
+HASSELL Y C HEGWOOD ET AL
+Description:
+4211 SHAMEL STREET WINSTON SALEM NC 27105
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
+3890 BETHANIA STATION RD WINSTON SALEM NC 27106
+Case Number: 14 CVD 00818-330
+Status:
+Foreclosure Sale
+PIN:
+6818-70-2023.00
+Block\Lot:
+3457 105
+Tax Value:
+$70,700
+Min Bid:
+$
+Owner:
+BAKERS HOUSE INC
+Description:
+3890 BETHANIA STATION RD WINSTON SALEM NC 27106
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
 Sale Location:
 Forsyth County Courthouse - 2nd Floor
 175 N. Chestnut St.
@@ -284,6 +493,84 @@ Description:
 0 WIDE COUNTRY ROAD PFAFFTOWN NC 27040
 Sale Date & Time:
 May 08 2026 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
+9375 LEAK BRANCH RD RURAL HALL NC 27045
+Case Number: 17 CVD 006999-330
+Status:
+Foreclosure Sale
+PIN:
+6911-36-9011.00
+Block\Lot:
+4959 031B
+Tax Value:
+$22,200
+Min Bid:
+$
+Owner:
+GERRI LEE ANDERSON AKA GERRI LEE GILLESPIE ET AL
+Description:
+9375 LEAK BRANCH RD RURAL HALL NC 27045
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
+1728 HANGING VALLEY COURT KERNERSVILLE NC 272884
+Case Number: 19 CVD 000647-330
+Status:
+Foreclosure Sale
+PIN:
+6878-73-1229.00
+Block\Lot:
+5432A 080
+Tax Value:
+$40,000
+Min Bid:
+$
+Owner:
+J3 BUILDERS LLC
+Description:
+1728 HANGING VALLEY COURT KERNERSVILLE NC 272884
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
+Sale Location:
+Forsyth County Courthouse - 2nd Floor
+175 N. Chestnut St.
+Corner of Second and Chestnut Sts
+Winston-Salem, NC
+Attorney:
+Mark D. Bardill-
+Note:
+1628 RIDGESTONE LANE KERNERSVILLE NC 27284
+Case Number: 24 CVD 003825-330
+Status:
+Foreclosure Sale
+PIN:
+6874-00-6033.00
+Block\Lot:
+5618A 250
+Tax Value:
+$270,000
+Min Bid:
+$
+Owner:
+LUCILLE KIRKMAN BARROW ET AL
+Description:
+1628 RIDGESTONE LANE KERNERSVILLE NC 27284
+Sale Date & Time:
+Jan 08 2027 : 12 00 PM
 Sale Location:
 Forsyth County Courthouse - 2nd Floor
 175 N. Chestnut St.

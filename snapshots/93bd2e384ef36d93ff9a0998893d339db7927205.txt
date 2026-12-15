@@ -26,18 +26,22 @@ How do I find out if the property has liens or a clouded title?
 Yamhill County does not offer Title Insurance, and the County makes no warranties or guarantees regarding the title of any property offered for sale. Interested purchasers should thoroughly investigate all aspects of a property prior to bidding. We encourage individuals to contact the Yamhill County Clerk&apos;s Office to find additional information about a specific property.
 How do I find out what the property taxes will be if I purchase a foreclosed property from the County?
 After a property is sold, the Yamhill County Assessment and Tax Department will recalculate the property taxes. For questions regarding property taxes, please contact the Yamhill County Assessment and Tax Department at 503-434-7521.
-Can I submit a sealed bid for any of the available properties?
-No, properties must meet certain qualifications to be sold via sealed bids (i.e., a "private sale"). Properties that do not sell at a public auction may be sold by private sale. Properties may also be sold by private sale if the real market value is less than $15,000 and the property is not buildable. For additional information on the private sale process, please see the "Private Sale Instructions" document.
 I’m interested in performing realtor services for the County. Who do I contact?
 Residential tax foreclosed properties must be listed with a licensed real estate agent or broker for a period of twelve months prior to auctioning the property off. If you are a licensed real estate agent or broker and are interested in doing business with the County, please contact this office at (503) 434-7502 or propertymgt@yamhillcounty.gov
-How long do I have to pay after winning a bid?
-For sealed bids, the winning bidder must include a 10% deposit with their offer form. They will then have ten business days from the date the Board accepts the bid to pay the remaining amount in full. For auctions, all participants should have in hand cash or a cashier&apos;s check equal to 20% of the minimum advertised price for each property they hope to acquire. If they are the winning bidder, they will then need to pay the remaining balance within two business days.
 How do I register for an auction?
 Registration will open at least 30 minutes prior to the beginning of the auction. Registration will require all participants to show valid ID, provide contact information, and accept the County&apos;s auction sale terms and conditions. Once registered, applicants will be issued a bid card.
-What surplus proceeds are currently available from tax-foreclosed properties sold by the county?
-Surplus Proceeds Website Tracker (pdf)
 How do I request the surplus proceeds from my tax foreclosed property that was sold by the County?
 Surplus proceeds are now managed by the Oregon's Unclaimed Property Program. Additional information is available by visiting the following Oregon State Treasury website: https://unclaimed.oregon.gov/app/foreclosuresurplus/faq .
+What warranties or guarantees does the County provide to buyers for its foreclosed properties?
+All property is sold as-is. Yamhill County does not guarantee or warrant that any parcel is usable for any particular purpose, nor does it guarantee the condition of the title. Moreover, the County makes no representations - express or implied - pertaining to any property&apos;s physical condition. Interested buyers should thoroughly investigate all aspects of a property prior to submitting a bid or offer to purchase.
+How is the minimum bid set for a property at auction?
+The minimum bid for tax properties at auction is typically established at 70 percent of the assessed Real Market Value (RMV) for the property.
+Does the County list any properties with a licensed realtor?
+Yes, when required by statute, the County lists all residential properties with a licensed realtor for at least twelve months. For information on all listed and available foreclosed properties, please contact this office at (503) 434-7502 or propertymgt@yamhillcounty.gov.
+What happens to foreclosed property if it doesn’t sell?
+If a foreclosed property does not receive any offers at public auction or through a licensed realtor, the County may, at the discretion of the Board of Commissioners, choose to retain the property for County use, continue to list the property with a licensed realtor (or engage a realtor to list the property if not otherwise required), again offer the property at public auction, or otherwise sell the property via a private sale.
+What type of deed does the County offer for foreclosed property sold at either auction or through a licensed realtor?
+A quitclaim deed is used for all foreclosed properties sold by the County.
 View All FAQs
 /FAQ.aspx
 Yamhill County Counsel's Office
@@ -53,12 +57,11 @@ Instructions to Bidders (PDF)
 Instructions to Offerors (PDF)
 Offer Form (PDF)
 Transactional Disclaimers (PDF)
-Available Properties
 Forms
 Public Auction Instructions (PDF)
-Private Sale Instructions (PDF)
 Tax Foreclosed Property Notification Registration Form (PDF)
 Transactional Disclaimers (PDF)
+Available Surplus Proceeds
 Public Meetings
 Jobs
 Get Notified

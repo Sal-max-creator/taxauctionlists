@@ -270,7 +270,7 @@ Coroner&#x27;s Office
 County Addressing
 County Commissioner&#x27;s Office
 District Court
-District Court Probation and Community Court Services
+District Court Probation and Community Services
 Emergency Management
 Emergency Medical Services
 Fairgrounds
@@ -298,7 +298,7 @@ Upriver Services
 Elections
 Hearing Examiner
 Toggle Section
-Office of Hearing Examiner Decisions and Recommendations Archive
+Office of Hearing Examiner Current Hearings, Decisions and Archives
 What to Expect at a Hearing Examiner Hearing
 Human Resources
 Toggle Section

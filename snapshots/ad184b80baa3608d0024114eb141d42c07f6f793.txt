@@ -20,7 +20,6 @@ Records Request Form
 Real Estate
 Property Search
 Appraisal
-2026 Property Value & Tax FAQ
 Destroyed or Damaged Property
 Board of Revision
 Appeal BOR Decision to BTA | Ohio Revised Code 5717.01
@@ -50,9 +49,7 @@ Taxes
 Abatements & Exemptions
 Forfeited Land Sale
 How to Calculate Taxes
-Inflation Cap Credit Guide
 Payment Information
-Property Tax Reform Guide
 Reports & Publications
 Residential Incentive District & Tax Incentive Financing
 Special Assessments

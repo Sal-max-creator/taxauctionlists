@@ -114,8 +114,6 @@ Antique Automobile Application
 Antique Checklist
 Forms
 Change of Address Form
-Individual Personal Property Listing Form
-Business Personal Property Listing Form
 Physician&#039;s Certificate of Disability
 Power of Attorney
 Present Use Value Forms

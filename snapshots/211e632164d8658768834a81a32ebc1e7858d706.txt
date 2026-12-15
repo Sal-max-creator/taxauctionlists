@@ -2,7 +2,7 @@ Tax Deed and Estate Sales | Bonneville County
 Bonneville County is undergoing internet service upgrades between 8pm-11pm MST
 Employees
 I want to...
-Apply For
+APPLY FOR
 Beer and Alcohol License Beer and Alcohol License
 Building & Zoning Applications Building & Zoning Applications
 Catering Permit Catering Permit
@@ -11,24 +11,24 @@ Employment Opportunities Employment Opportunities
 Marriage License Marriage License
 Passport Passport
 Property Assessment Appeal Property Assessment Appeal
-Find
+FIND
 County Assistance Programs County Assistance Programs
 County Fairgrounds County Fairgrounds
 Eastern Idaho Public Health Eastern Idaho Public Health
 Election Results Election Results
 Transfer Station Transfer Station
-Pay
+PAY
 Building Permit & Zoning Fees Building Permit & Zoning Fees
 Court Fines and Fees Court Fines and Fees
 Make Tax Payments Online Make Tax Payments Online
 Solid Waste Payment Solid Waste Payment
-Register
+REGISTER
 Building Inspection Building Inspection
 Concealed Weapons License Concealed Weapons License
 Juniper Campground Juniper Campground
 Motor Vehicle Motor Vehicle
 Vendor Vendor
-View
+VIEW
 Bonneville County Code Bonneville County Code
 Commissioner Calendar Commissioner Calendar
 County Assistance Programs County Assistance Programs
@@ -41,7 +41,7 @@ Maps Maps
 Sex Offender Registry Sex Offender Registry
 See all
 Directory
-Administrations
+ADMINISTRATIONS
 Assessor
 Assessor
 Clerk, Auditor, and Recorder
@@ -56,7 +56,7 @@ Sheriff
 Sheriff
 Treasurer
 Treasurer
-Departments
+DEPARTMENTS
 3B Detention Center
 3B Detention Center
 Bonneville County Fairgrounds
@@ -84,7 +84,7 @@ Elected Officials
 Courts
 Search
 Menu
-Apply For
+APPLY FOR
 Beer and Alcohol License
 Beer and Alcohol License
 Building & Zoning Applications
@@ -101,7 +101,7 @@ Passport
 Passport
 Property Assessment Appeal
 Property Assessment Appeal
-Find
+FIND
 County Assistance Programs
 County Assistance Programs
 County Fairgrounds
@@ -112,7 +112,7 @@ Election Results
 Election Results
 Transfer Station
 Transfer Station
-pay
+PAY
 Building Permit & Zoning Fees
 Building Permit & Zoning Fees
 Court Fines and Fees
@@ -121,7 +121,7 @@ Make Tax Payments Online
 Make Tax Payments Online
 Solid Waste Payment
 Solid Waste Payment
-Register
+REGISTER
 Building Inspection
 Building Inspection
 Concealed Weapons License
@@ -132,7 +132,7 @@ Motor Vehicle
 Motor Vehicle
 Vendor
 Vendor
-View
+VIEW
 Bonneville County Code
 Bonneville County Code
 Commissioner Calendar
@@ -153,12 +153,12 @@ Maps
 Maps
 Sex Offender Registry
 Sex Offender Registry
-Administrations
-Departments
-Courts
-Elected officials
-Maps
-Employee Access
+ADMINISTRATIONS
+DEPARTMENTS
+COURTS
+ELECTED OFFICIALS
+MAPS
+EMPLOYEE ACCESS
 Treasurer
 Tax Deed and Estate Sales
 Contact Information

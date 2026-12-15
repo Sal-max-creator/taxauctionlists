@@ -246,6 +246,8 @@ Services
 Departments
 About
 Contact Us
+ALERT:
+Many services have been restored to the Kittitas County website, but we are still experiencing some outages. Supporting documents are not displaying with meeting agendas and some links to internal documents may also be nonfunctional.
 Home Treasurer Real Estate Tax Foreclosure Sale
 Treasurer Home
 About
@@ -269,7 +271,7 @@ Unclaimed Property
 Investments
 Real Estate Tax Foreclosure Sale
 Foreclosures
-Current List 2026 - December
+Current List 2026 December
 TAX JUDGMENT SALE BY ELECTRONIC MEDIA
 Public notice is hereby given that pursuant to a tax judgment of the superior court of the county of Kittitas in the state of Washington, and an order of sale duly issued by the court, entered the 19h day of October, 2026, in proceedings for foreclosure of tax liens, I shall on the 11th day of December, 2026, commencing at 8 o'clock a.m., at https://www.publicsurplus.com/sms/browse/search?tm=m sell the property to the highest and best bidder to satisfy the full amount of taxes, interest, and costs adjudged to be due.
 Prospective bidders must deposit $1,000.00 to participate in bidding. A deposit paid by a winning bidder will be applied to the balance due. However, a winning bidder who does not comply with the terms of sale will forfeit the deposit. Deposits paid by nonwinning bidders will be refunded within ten business days of the close of the sale. Payment of deposits and a winning bid must be made by electronic funds transfer. In the case of an online public auction sale by electronic media as provided in RCW 36.16.145 , a winning bidder is allowed no less than forty-eight hours to pay the winning bid by electronic funds transfer.

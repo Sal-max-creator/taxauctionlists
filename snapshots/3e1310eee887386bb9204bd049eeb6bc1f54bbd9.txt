@@ -16,7 +16,9 @@ Owner: Sean Edward Skidmore
 Parcel#: 196765
 Physical Address: 96 Park Drive, Gastonia, NC 28054
 Sale Date: December 9, 2026, at 10 am
-Starting Bid (Subject to Change): $12,000.00
+Current Bid: $16,800.00
+Minimum of Next Upset Bid: $17,640.00
+Last Day to Upset Bid: Bidding is scheduled to end on Sunday, December 20, 2026; the upset bid period will extend to the next business day on Monday, December 21, 2026
 File Number: 26M000354-350
 GIS / Map
 Photo

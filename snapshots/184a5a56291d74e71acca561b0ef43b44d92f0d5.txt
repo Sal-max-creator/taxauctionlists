@@ -1,7 +1,7 @@
 Tax-forfeited land | Hennepin County
 Skip to main content
 An official website of Hennepin County, Minnesota How you know language Translation help
-Services
+Services keyboard_arrow_down
 Assistance chevron_right
 Business support chevron_right
 Elections chevron_right
@@ -11,7 +11,7 @@ Justice and safety chevron_right
 Licenses and certificates chevron_right
 Property chevron_right
 Roads and bridges chevron_right
-Government
+Government keyboard_arrow_down
 About chevron_right
 Board meetings
 Directory chevron_right
@@ -27,7 +27,8 @@ Home chevron_right
 Services chevron_right
 Property chevron_right
 ...
-Services Property chevron_right
+Services
+Property chevron_right
 Tax-forfeited land
 Property
 Tax-forfeited land

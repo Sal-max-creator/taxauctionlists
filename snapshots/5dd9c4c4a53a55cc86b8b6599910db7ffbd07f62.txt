@@ -8,6 +8,7 @@ View Tax Bill
 Balance Due
 Payment History Summary
 Property Tax Management System (Pay Multiple Bills)
+eCheck Troubleshooting FAQs
 Unsecured Property Taxes
 Pay Tax Bill
 View Tax Bill
@@ -185,6 +186,7 @@ View Tax Bill
 Balance Due
 Payment History Summary
 Property Tax Management System (Pay Multiple Bills)
+eCheck Troubleshooting FAQs
 Unsecured Property Taxes
 Pay Tax Bill
 View Tax Bill

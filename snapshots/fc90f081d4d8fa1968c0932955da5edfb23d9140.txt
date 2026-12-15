@@ -74,12 +74,47 @@ Property Listing & Advertising:
 Property to be offered for sale will be advertised in the Seneca Journal Tribune for three consecutive weeks prior to the sale in the name of the defaulting taxpayer, defined by the South Carolina statutes as the owner of record on December 31st of the year preceding the taxable year.
 Tax Sale List:
 Properties on the Tax Sale List can be viewed below, downloaded and/or printed here , or viewed on this GIS Map .
-Item Number Owner Name Map Number Description Total Tax Due
-1 Pursuant to the Code of Laws of South Carolina, the following real estate located in Oconee County, South Carolina will be sold at public auction to satisfy delinquent property taxes, penalties, assessments, and costs. The auction will be held at the Walhalla Performing Arts Center, 101 East North Broad Street, Walhalla, South Carolina, beginning at 10:00 am on Monday, November 9, 2026. All bidders must be registered to participate. Registration must be completed online or in person at the Oconee County Delinquent Tax Office prior to the day of sale. Registration will be open October 29, 2026, through November 5, 2026. Bidder registration will NOT be accepted on the day of sale. Bidders are responsible for conducting their own property research. Opening bid will include delinquent and current taxes, penalties, and applicable costs. Amounts listed are subject to change. Properties are listed alphabetically by the owner of record as of December 31, 2024. Ownership may have changed since that date. For bidder registration and additional information, please visit the Delinquent Tax webpage at www.oconeesc.com.
-Item Number Owner Name Map Number Description Total Tax Due
-Oconee County Delinquent Tax Sale Information
-The 2026 Delinquent Tax Sale has concluded.
-The tax sale property list is no longer available.
+Item Number Owner Name Map Number Description Tax Due
+11 ADKINS PRODUCTIONS LLC 141-00-03-009 21.41+/- ACRES $234.16
+18 ALEXANDER BONNIE B 035-00-01-024 1.95 +/- ACRES $4,430.70
+19 ALEXANDER DANIEL B 312-00-02-037 0.25 +/- ACRES $356.16
+22 ALEXANDER ERNEST E FAM ESTATE 255-04-01-008 0.01 +/- ACRES $240.02
+25 ALLEN LARRY D & GLENDA R 315-08-04-043 LT 186 SEC I MT BAY $336.63
+39 ANGLEY STEPHEN F 315-05-03-008 LT 187 SEC D MT BAY $351.27
+46 ASBAGHI FAEGH & LOURDES 323-10-03-009 LT 561 CHICKASAW PT $336.63
+48 AYERS CLARENCE L & HAZEL S L/E 191-00-02-102 1.00 +/- ACRES $473.27
+55 BANKS ELIZABETH H & FRANK EDWARD J/S 520-33-02-006 0.17 +/- ACRES $1,753.67
+56 BANNERMAN STACIA & REYNOLDSON 177-03-01-027 0.52 +/- ACRES $419.59
+57 BANNON BEATE 306-01-05-009 LOT 22 HATTERAS SEC $248.80
+62 BARNES TABATHA 282-01-01-006 0.57 +/- ACRES $502.55
+63 BARNES-SOUZA AMBER L & THOMAS L JR C/OBARNES-SOUZA AMBER L &SOUZA THOMAS L JR 280-00-02-050 1.12 +/- ACRES $439.10
+71 BINION MARY JO & JEANETTE M 315-08-04-062 LT 205 SEC I MT BAY $336.63
+72 BINION MARY JO & JEANETTE M 315-08-04-063 LT 206 SEC I FOXWOOD HILLS $331.76
+78 BLACKWELL RONALD H 174-00-01-033 3.75 +/- ACRES $12,207.13
+80 BLACKWELL WILLIAM E 315-05-07-009 LT 58 SEC B FOXWOOD HILLS $356.16
+91 BOCK SHELDON 316-02-04-018 LT 119 SEC M FOXWOOD HILLS $292.71
+92 BOCK SHELDON 316-02-04-019 LT 120 SEC M MT BAY $292.71
+93 BOGGS THEO C/OGARY T DUNCAN, CPA 520-56-03-006 0.61 +/- ACRES $711.73
+94 BOGGS THEO V C/O GARY T DUNCAN CPA 254-06-01-020 0.60 +/- ACRES $419.59
+95 BOGGS THEO V C/OGARY T DUNCAN CPA 254-06-01-025 0.52 +/- ACRES $395.19
+97 BOOTH ALBERT J & MINTIE GENEVA 315-01-04-005 LT 79 SEC F FOXWOOD HILLS $361.03
+98 BOOTH ALBERT JOSEPH & MINTIE GENEVA 316-04-02-147 LT 147 SHERANDO SEC $336.63
+100 BOSSELMAN JOHN BOSSELLMAN SARAH HUNTER CORY HUNTER LYNN 323-06-03-045 LOT 2130 CHICKASAW $370.79
+104 BOWEN SAM H BOWEN CORA LEE BOWEN LOYD BOWEN WILLIE C 520-27-05-019 0.30 +/- ACRES $397.28
+106 BOWENS JERMAINE & KELLEE 520-35-05-010 0.09 +/- ACRES $360.30
+113 BREAZEALE JEAN D C/OCHARLES HAWKINS 530-23-01-045 0.06 +/- ACRES $290.38
+117 BREWER MORRIS A & EDITH B 315-11-01-016 LT 16 EDISTO SEC $326.87
+120 BROWN ANDERSON & HATTIE C/OBROWN ROWLAND A 520-35-05-008 0.09 +/- ACRES $360.30
+123 BROWN FAY LORETTA COBB 223-00-04-046 0.94+/- ACRES $1,903.01
+125 BROWN MARY W 323-06-02-011 LOT 2054 CHICKASAW $443.99
+133 BT OF ANDERSON LLC 520-35-14-013 0.25 +/- ACRES $2,401.05
+142 BUNCH ROCKY W 315-11-01-159 LT 159 EDISTO SEC $326.87
+152 BURRELL CHARLES V REV TR 316-04-01-072 LT 72 TIDEWATER $400.07
+158 BURRIS HELEN G TRUST 315-03-03-017 LT 17 SEC A FOXWOOD HILLS $351.27
+165 BYRD JONATHAN D & MCCLAIN RHONDA & MOORE REBECCA 160-00-04-046 0.58 +/- ACRES $2,524.84
+166 BYRNES CRAIGE & ALGER LOIS 316-00-05-017 LOT 101 SEC HS-A MTN BAY ESTS $346.39
+173 CAMP GERALD J & MARTHA ANN 146-02-03-022 0.80 +/- ACRES $238.13
+174 CAMP GERALD J & MARTHA ANN 146-02-03-024 0.59 +/- ACRES $233.36
 Office Information
 Address:
 415 S. Pine St.

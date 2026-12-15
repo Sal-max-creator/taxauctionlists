@@ -51,12 +51,12 @@ Auto Title
 Business Resources - Ohio
 Vendor
 Zoning
-Canton
-Massillon
 Canal Fulton
+Canton
+Louisville
+Massillon
 North Canton
 Regional Planning Commission Zoning
-Louisville
 Government
 Offices
 Auditor
@@ -181,8 +181,8 @@ Lodging Tax
 Meet the Auditor
 Properties Forfeited to the State of Ohio
 Pursuant to Ohio Revised Code Section 5723.01
-Forfeited Properties List 2025
-2025 Auditor's Sale: December 18, 2025 at 10:00 AM Room 100
+Forfeited Properties List 2026
+2026 Auditor's Sale: December 29, 2026 at 10:00 AM Room 100
 Forfeited Land List
 Pursuant to Ohio Revised Code Section 5723.04
 The county auditor shall maintain a list of forfeited lands and shall offer such lands for sale annually, or more frequently if the auditor determines that more frequent sales are necessary.

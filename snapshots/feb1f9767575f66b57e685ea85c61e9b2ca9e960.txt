@@ -32,6 +32,10 @@ Library
 MSU Extension
 Parks & Recreation
 Planning
+Zoning
+Subdivision
+Floodplain
+Planning Board
 Road
 Sanitarian
 Sheriff / Coroner
@@ -74,6 +78,10 @@ Library
 MSU Extension
 Parks & Recreation
 Planning
+Zoning
+Subdivision
+Floodplain
+Planning Board
 Road
 Sanitarian
 Sheriff / Coroner

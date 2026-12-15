@@ -64,7 +64,6 @@ Expand sub pages Residents
 About Mohave County
 Animal Shelter
 Auction Surplus
-Community Notification Enrollment
 Contact Information
 County Encyclopedia
 County Ordinances
@@ -332,6 +331,7 @@ Planning & Zoning Division
 Toggle Section
 Planning and Zoning Commission
 Toggle Section
+2026 Meetings
 2025 Meetings
 2024 Meetings
 2023 Meetings
@@ -361,37 +361,7 @@ Frequently Asked Questions
 Location Information
 Mohave County Water Information
 Water Sustainability
-Economic Development and Film
-Toggle Section
-Locate and Grow Your Company
-Toggle Section
-Transportation
-Industrial Parks
-Incentives
-Licenses and Taxes
-Business Retention and Expansion
-Data
-Partners and Resources
-Live in Our Communities
-Let&#x27;s Talk
-Toggle Section
-Meadview
-Dolan Springs/Chloride
-Beaver Dam/Littlefield
-Valle Vista
-Kingman/Butler
-Golden Valley/Walnut Creek
-Oatman
-Lake Havasu City
-Wikieup
-Bullhead City/Ft Mohave
-Yucca/Havasu Heights
-Peach Springs
-White Hills
-Golden Shores/Topock
-Colorado City/Hildale
-Film Production
-Strategic Plan
+Economic Development
 Elections
 Toggle Section
 Candidate Forms

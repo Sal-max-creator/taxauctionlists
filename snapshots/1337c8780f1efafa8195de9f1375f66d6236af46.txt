@@ -4,7 +4,6 @@ Site Home
 LinkedIn
 Instagram
 Facebook
-Twitter
 Contact Us
 I WANT TO
 FIND RESOURCES
@@ -874,8 +873,10 @@ January 27, 2027
 2298 N. Three B&#8217;s and K Road Sunbury OH 43074
 Vol. 46, Pg. 972
 26-CVE-01-0148
-$420,000.00
-$10,000.00
+Cancelled
+Cancelled
+Cancelled
+Cancelled
 Contact Information
 Administration
 1776 State Route 521
@@ -909,6 +910,5 @@ Social Media
 LinkedIn
 Instagram
 Facebook
-Twitter
 © Delaware County Ohio. All Rights Reserved. Please review our Privacy Policy .
 Admin Login

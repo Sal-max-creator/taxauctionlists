@@ -86,7 +86,7 @@ An annual interest of the annual prime banking rate plus 3% will be added on the
 A five percent (5%) penalty will be added to the unpaid principal 120 days from the due date. An additional 5% penalty (on the unpaid principal) will accrue again every 120 days until a maximum of 20% of the original principal has been charged.
 If remaining balance is not paid in full, a FiFa (tax lien) may be issued against the property and the owner of record as of January 1. For real property, if the owner on January 1 can provide proof of the transfer of ownership and transfer of tax liability to a new owner within 90 days from the due date, the FiFa will be issued in the name of the owner. Once a FiFa has been issued, the property is subject to levy and sale at a tax auction.
 When a property has been selected for to tax sale, additional costs in the form of fees are added to the amount due for title research, advertising and other necessary actions.
-Tax Sale
+Non-Judicial Tax Sale
 A current tax sale list, if scheduled, can be found in the Covington News Legals section every Weekend and Wednesday for four weeks prior to the sale.
 The Newton County Tax Commissioner follows legal procedures prescribed by the Official Code of Georgia Annotated (OCGA) when levying property. We strongly suggest reading those sections of Georgia law which pertain to tax executions and tax sales. OCGA 48-3 and 48-4, contain important information that residents must be aware of.
 Tax sales are held on the first Tuesday of each month (for months in which a tax sale is planned), at 10 AM. Arrive early to fill out a bidder registration form prior to the tax sale. Bidders or a representative must be present to bid. Mail, phone or faxed bids are not acceptable.
@@ -101,6 +101,12 @@ After 12 months from the date of the tax sale, the purchaser at the tax sale may
 Right of Redemption Foreclosed
 After foreclosing the right of redemption, it is recommended that the purchaser seek legal advice regarding the petition to quiet title in land, pursuant to O.C.G.A.§ 23-3-60.
 Under the action, the petitioner (tax deed purchaser) makes a request to the court to take jurisdiction over the matter. The court then appoints a Special Master (third party) to examine the petition and exhibits to determine who is entitled to notice. The petitioner will then ask the court to issue a decree establishing his/her title in the land against “all the world” and that all “clouds to petitioner’s title to the land be removed” and that said decree be recorded as provided by law.
+Judicial In Rem Tax Sale
+Georgia law allows Newton County to use Judicial In Rem tax foreclosure to collect delinquent property taxes on selected properties. The term in rem means the case is brought against the property itself.
+How the sale works. The Tax Commissioner files a petition in Superior Court. After notice and a hearing, the court may order the property sold at a public tax sale. The minimum bid generally includes delinquent property taxes, accrued interest, applicable penalties, and collection costs.
+How an owner can redeem the property. The owners of record or successors in interest have 60 days from the date of sale to redeem the property by paying the full minimum bid amount into Superior Court. Georgia law requires payment of the minimum bid amount without a redemption premium.
+When the purchaser receives a deed. If the owner does not redeem the property within the 60-day period, the purchaser receives a tax deed within 90 days of the sale date.
+Georgia law governing this process appears in O.C.G.A. §§ 48-4-75 through 48-4-81.
 The Newton County Tax Commissioner has pledged to connect with the community, commit to strategic planning of services, promote economic empowerment, and provide quality customer service to the citizens.
 Contact Us
 1113 Usher St NE, Suite 101 Covington, GA 30014

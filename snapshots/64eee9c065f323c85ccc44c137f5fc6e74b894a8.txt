@@ -165,6 +165,6 @@ Bay City, TX 77414
 Accessibility
 Google Map Loading...
 Provided by the Texas Association of Counties Duties & Responsibilities of County Officials
-Copyright &copy; {{YEAR}} {{COUNTY}} {{STATE}}
+MARKAUTH
 powered by
 ezTask Titanium TM

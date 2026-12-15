@@ -9,10 +9,10 @@ Quicklinks
 Toggle main menu visibility
 Menu
 Home
-County Offices
-County Judge
-County Court Forms
+Offices
+AgriLife Extension Office
 Commissioner's Court
+Constables
 County Attorney
 County Auditor
 County Clerk
@@ -24,24 +24,24 @@ Citation By Posting
 County Docket
 Criminal Online Payments
 Miscellaneous Fees Online Payments
-Fees
+Fees (PDF)
 Forms
 Commissioner's Court Minutes
 Foreclosures
 Self Help Resources
 Campaign Finance Reports
+County Judge
+County Court Forms
 County Treasurer
 1095-B Form Request
-Constable
-Justice of the Peace 1
-JP 1 Online Payments
-Self Help Resources
-Rules of Procedure and Evidence (PDF)
-Justice of the Peace 2
-JP 2 Online Payments
-Self Help Resources
-Veterans Services
-Useful Links
+Emergency Management Coordinator
+Indigent Health Care Program
+Justice of the Peace - Pct 1
+Justice of the Peace - Pct 2
+Probation - Adult
+Probation - Juvenile
+Sewage Inspector
+Veteran's Services
 District Court
 District Attorney
 Discovery
@@ -53,21 +53,6 @@ Civil Online Payments
 Criminal Online Payments
 Miscellaneous Fees Online Payments
 District Judge
-Other County Offices
-County Indigent Health Care Program
-Extension Office
-Probation
-Probation - Adult
-Probation - Juvenile
-Sheriff's Office
-Financial Transparency
-Annual Financial Report
-Budgets
-Check Registers
-Proposed Budgets
-Tax Information
-Treasurer Reports
-Utility Reports
 Elections
 Ballot By Mail
 Campaign Finance Reports
@@ -84,6 +69,7 @@ Register To Vote
 Sample Ballots
 Special Needs, Military/Overseas, Student Voters
 Voter ID Requirements
+Sheriff's Office
 Tax Assessor Collector
 Search & Pay Taxes
 Statements & Receipts
@@ -107,21 +93,27 @@ Trailers
 Dealers
 Acceptable IDs
 Truth in Taxation Summary
-Emergency Management Coordinator
+Financial Transparency
+Annual Financial Report
+Budgets
+Check Registers
+Proposed Budgets
+Tax Information
+Treasurer Reports
+Utility Reports
 Safe Room Assistance Program
-Sewage Inspector
 Employment Opportunities
-Job Openings
 Open Records
-Public Notices & News
+Public Notices
 Invitation To Bid
+Notice of Estray
 Public Notices
 Subdivision Plat Revisions
 Title VI
 Court Ordered Policies and Procedures
-Notice of Estray
 Crime Stoppers
 Cross Timbers Resident Notices
+Storm Shelter Registration
 Accessibility Notice
 Montague County Tax Office
 Tax Sales
@@ -155,6 +147,6 @@ Montague County Courthouse
 Montague, TX 76251
 Google Map Loading...
 Provided by the Texas Association of Counties Duties & Responsibilities of County Officials
-Copyright &copy; {{YEAR}} {{COUNTY}} {{STATE}}
+MARKAUTH
 powered by
 ezTask Titanium TM

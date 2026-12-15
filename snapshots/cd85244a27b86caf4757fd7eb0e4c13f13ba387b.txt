@@ -90,7 +90,7 @@ Stormwater Management
 Streets & Roads
 Water Utility
 PFOA/PFOS Information
-Recreation
+&#160;Recreation&#160;&#160;
 About Oakland Recreation
 Recreation Committee
 Meeting Schedule
@@ -121,8 +121,8 @@ Parade and Fever Pitch Event
 Policies & Guidelines
 USABL Page
 Basketball
-2026 Julie Haledjian's Girls Basketball Camp
-2026 Oakland Summer Future Braves Boys Basketball Camp
+&#160;Girls Basketball Camp
+Boys Basketball Camp
 Basketball Links
 Basketball Registration Information
 Travel Basketball TryOut Information&#160;
@@ -134,7 +134,7 @@ Oakland Cheerleading Goals
 Online Registration
 Sideline Cheers
 Football
-2026 Indian Hills Braves Football Camp
+&#160;Football Camp
 2026 Oakland Braves Flag & Tackle Football Registration
 Braves Football News & Events
 Football Information Links

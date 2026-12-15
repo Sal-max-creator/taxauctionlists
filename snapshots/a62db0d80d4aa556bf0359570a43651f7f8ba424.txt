@@ -98,21 +98,21 @@ How to Report a Mapping Problem Affecting GPS Devices, Apps, and Maps
 MS House Districts for Lamar County
 Locale Info
 Local Time
-6:38 pm
+2:46 am
 Today
-December 7, 2026
-&deg;F
-m/h
-Tuesday
-December 8, 2026
+December 15, 2026
 &deg;F
 m/h
 Wednesday
-December 9, 2026
+December 16, 2026
 &deg;F
 m/h
 Thursday
-December 10, 2026
+December 17, 2026
+&deg;F
+m/h
+Friday
+December 18, 2026
 &deg;F
 m/h
 Tax Assessor / Collector - Jack Smith
